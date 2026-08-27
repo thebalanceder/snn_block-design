@@ -1,0 +1,95 @@
+{
+  "0": {
+    "basicblocks": 139,
+    "calls": "3 2 1 5 4",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 547,
+    "instructions": 909,
+    "loads": {
+      "G": 57,
+      "L": 12
+    },
+    "name": "snn_top_hls",
+    "stores": {
+      "G": 68,
+      "L": 29,
+      "T": 36
+    },
+    "total_instructions": 1515
+  },
+  "1": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 323,
+    "instructions": 132,
+    "loads": {
+      "G": 9
+    },
+    "name": "process_post_spike_aer",
+    "stores": {
+      "G": 10
+    },
+    "total_instructions": 132
+  },
+  "2": {
+    "basicblocks": 14,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 236,
+    "instructions": 132,
+    "loads": {
+      "G": 9
+    },
+    "name": "process_pre_spike_aer",
+    "stores": {
+      "G": 10
+    },
+    "total_instructions": 132
+  },
+  "3": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 204,
+    "instructions": 42,
+    "loads": {
+      "G": 2
+    },
+    "name": "decay_all_traces",
+    "stores": {
+      "G": 2
+    },
+    "total_instructions": 42
+  },
+  "4": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 503,
+    "instructions": 21,
+    "loads": {
+      "G": 2
+    },
+    "name": "decay_eligibility_traces",
+    "stores": {
+      "G": 2
+    },
+    "total_instructions": 21
+  },
+  "5": {
+    "basicblocks": 28,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 411,
+    "instructions": 149,
+    "loads": {
+      "G": 9
+    },
+    "name": "apply_rstdp_reward",
+    "stores": {
+      "G": 9
+    },
+    "total_instructions": 149
+  }
+}

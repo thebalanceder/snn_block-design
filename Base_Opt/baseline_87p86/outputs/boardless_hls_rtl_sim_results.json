@@ -1,0 +1,89 @@
+{
+  "run_date": "2026-05-18",
+  "command": "vivado -mode batch -source hardware/scripts/run_boardless_hls_rtl_xsim.tcl -tclargs all",
+  "overall_status": "PASS",
+  "small_learned_weight_test": {
+    "status": "PASS",
+    "pass_count": 18,
+    "fail_count": 0,
+    "hls_to_rtl_spikes": 3,
+    "rtl_to_hls_spikes": 2,
+    "host_spikes": 5091,
+    "checkpoint": {
+      "column_0_weight": 0,
+      "column_0_data": "0x00000000",
+      "column_1_weight": 119,
+      "column_1_data": "0x00770100"
+    },
+    "weak_weight_behavior": "weight 1 did not fire RTL output neuron 1",
+    "learned_weight_behavior": "checkpointed weight 119 fired RTL output neuron 1",
+    "learned_weight_changed_rtl_spike_behavior": true
+  },
+  "mnist_style_stream_benchmark": {
+    "status": "PASS",
+    "pass_count": 9,
+    "fail_count": 0,
+    "images": 10,
+    "input_events": 215,
+    "hls_to_rtl_events": 215,
+    "routed_events": 215,
+    "natural_output_spikes": 9,
+    "host_spikes": 947,
+    "benchmark_cycles": 41278,
+    "clock_mhz_assumption": 100,
+    "throughput_images_per_s_at_100mhz": 24225.979941,
+    "per_image": [
+      {"image": 0, "label": 7, "input_spikes": 21, "output_spikes": 0, "latency_cycles": -1},
+      {"image": 1, "label": 2, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 333},
+      {"image": 2, "label": 1, "input_spikes": 12, "output_spikes": 1, "latency_cycles": 333},
+      {"image": 3, "label": 0, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 332},
+      {"image": 4, "label": 4, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 332},
+      {"image": 5, "label": 1, "input_spikes": 14, "output_spikes": 1, "latency_cycles": 332},
+      {"image": 6, "label": 4, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 333},
+      {"image": 7, "label": 9, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 333},
+      {"image": 8, "label": 5, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 333},
+      {"image": 9, "label": 9, "input_spikes": 24, "output_spikes": 1, "latency_cycles": 332}
+    ],
+    "accuracy_note": "This is a boardless datapath/benchmark demo, not a classifier accuracy result."
+  },
+  "rtl_mnist_accuracy_benchmark": {
+    "run_date": "2026-05-19",
+    "status": "PASS",
+    "images": 10000,
+    "events": 1000000,
+    "hls_to_rtl_events": 1000000,
+    "routed_events": 1000000,
+    "rtl_output_spikes": 1000000,
+    "host_spikes": 2139999,
+    "no_predictions": 0,
+    "correct": 8786,
+    "total": 10000,
+    "accuracy_percent": 87.86,
+    "expected_match": 10000,
+    "expected_match_percent": 100.0,
+    "benchmark_cycles": 93019990,
+    "clock_mhz_assumption": 100,
+    "throughput_images_per_s_at_100mhz": 10750.377419,
+    "avg_input_spikes_per_image": 100.0,
+    "avg_output_spikes_per_image": 100.0,
+    "avg_first_output_latency_cycles": 48.48,
+    "avg_first_output_latency_us_at_100mhz": 0.485,
+    "details": "outputs/rtl_mnist_xsim_accuracy_results.json"
+  },
+  "integrated_blocks": [
+    "hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls.v",
+    "hardware/hdl/rtl/router/spike_router.v",
+    "hardware/hdl/rtl/neurons/lif_neuron_array.v",
+    "hardware/hdl/rtl/top/snn_boardless_hls_rtl_sim_top.v",
+    "hardware/hdl/tb/tb_snn_boardless_hls_rtl_sim.v",
+    "hardware/hdl/tb/tb_snn_boardless_mnist_stream.v"
+  ],
+  "board_only_pieces_replaced": [
+    "Zynq PS",
+    "AXI DMA",
+    "DDR",
+    "design_1_wrapper",
+    "board constraints and bitstream programming"
+  ],
+  "artifact_boundary": "The complete checked-in generated HLS RTL is hls_csim_output. It is older than the current HLS C++ header and does not expose the newer learn_weight_* ports, so checkpointed learned weights are applied to the RTL router by the boardless testbench/host path."
+}

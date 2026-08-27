@@ -1,0 +1,39 @@
+/*
+ * system-user.dtsi - User device tree overlay for KV260 SNN
+ *
+ * Place this in: project-spec/meta-user/recipes-bsp/device-tree/files/
+ * Then enable it in petalinux-config:
+ *   Subsystem AUTO Hardware Settings -> Advanced bootable images storage settings
+ *
+ * This overlay adds the SNN IP to the device tree so it can be
+ * accessed from userspace via /dev/mem or a character driver.
+ */
+
+/include/ "system.dts"
+
+/ {
+
+	aliases {
+		snn = &snn_node;
+	};
+
+	chosen {
+		bootargs = "console=ttyPS0,115200 earlycon=cdns,0xFD200000";
+		stdout-path = "serial:0";
+	};
+
+};
+
+&gpio0 {
+	status = "okay";
+};
+
+&snn_node {
+	compatible = "xlnx,snn-top-hls-1.0";
+	reg = <0x0 0xA0000000 0x0 0x10000>;
+	interrupt-parent = <&gic>;
+	interrupts = <0 89 4>;
+};
+
+/* Alternative: if using /dev/mem approach, no device tree entry is strictly needed,
+   but it helps with documentation and future driver development. */

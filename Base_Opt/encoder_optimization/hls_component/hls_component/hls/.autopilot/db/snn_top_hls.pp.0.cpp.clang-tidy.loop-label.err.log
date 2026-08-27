@@ -1,0 +1,3 @@
+16 errors generated.
+Error while processing C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp.
+clang-tidy applied 6 of 6 suggested fixes.

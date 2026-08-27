@@ -1,0 +1,374 @@
+{
+    "1": {
+        "name": "snn_top_hls_Pipeline_WEIGHT_SUM",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "1136",
+        "instructions": "25",
+        "total_instructions": "25",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "snn_top_hls_Pipeline_RESET_TRACES",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "792",
+        "instructions": "20",
+        "total_instructions": "20",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "G": "2",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "3": {
+        "name": "process_pre_spike_aer",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "236",
+        "instructions": "61",
+        "total_instructions": "159",
+        "calls": "14",
+        "basicblocks": "6",
+        "loads": {
+            "G": "6",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "snn_top_hls_Pipeline_ENCODER_LOOP",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "903",
+        "instructions": "107",
+        "total_instructions": "107",
+        "calls": "",
+        "basicblocks": "16",
+        "loads": {
+            "G": "4",
+            "L": "3"
+        },
+        "stores": {
+            "G": "4",
+            "L": "9"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "decay_all_traces_Pipeline_DECAY_PRE_TRACE",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "210",
+        "instructions": "27",
+        "total_instructions": "27",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "apply_rstdp_reward_Pipeline_RSTDP_INNER",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "450",
+        "instructions": "104",
+        "total_instructions": "104",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "G": "3",
+            "L": "2"
+        },
+        "stores": {
+            "G": "9",
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "7": {
+        "name": "decay_all_traces",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "204",
+        "instructions": "6",
+        "total_instructions": "60",
+        "calls": "5 8",
+        "basicblocks": "1"
+    },
+    "8": {
+        "name": "decay_all_traces_Pipeline_DECAY_POST_TRACE",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "218",
+        "instructions": "27",
+        "total_instructions": "27",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "9": {
+        "name": "snn_top_hls_Pipeline_RESET_ELIG",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "784",
+        "instructions": "20",
+        "total_instructions": "20",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "G": "2",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "snn_top_hls",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "547",
+        "instructions": "677",
+        "total_instructions": "1530",
+        "calls": "9 2 13 19 15 7 4 3 17 10 16 1",
+        "basicblocks": "71",
+        "loads": {
+            "G": "39",
+            "L": "15"
+        },
+        "stores": {
+            "G": "47",
+            "L": "14"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "10": {
+        "name": "apply_rstdp_reward",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "411",
+        "instructions": "77",
+        "total_instructions": "181",
+        "calls": "6",
+        "basicblocks": "11",
+        "loads": {
+            "G": "6",
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "11": {
+        "name": "decay_eligibility_traces_Pipeline_DECAY_PRE",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "507",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "12": {
+        "name": "process_post_spike_aer_Pipeline_LTP_LOOP",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "351",
+        "instructions": "98",
+        "total_instructions": "98",
+        "calls": "",
+        "basicblocks": "8",
+        "loads": {
+            "G": "3",
+            "L": "3"
+        },
+        "stores": {
+            "G": "9",
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "13": {
+        "name": "snn_top_hls_Pipeline_RESET_ENCODER",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "799",
+        "instructions": "25",
+        "total_instructions": "25",
+        "calls": "",
+        "basicblocks": "7",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "G": "2",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "14": {
+        "name": "process_pre_spike_aer_Pipeline_LTD_LOOP",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "264",
+        "instructions": "98",
+        "total_instructions": "98",
+        "calls": "",
+        "basicblocks": "9",
+        "loads": {
+            "G": "3",
+            "L": "2"
+        },
+        "stores": {
+            "G": "9",
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "15": {
+        "name": "snn_top_hls_Pipeline_LOAD_FRAME",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "860",
+        "instructions": "37",
+        "total_instructions": "37",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "G": "4",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "16": {
+        "name": "decay_eligibility_traces",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "503",
+        "instructions": "5",
+        "total_instructions": "47",
+        "calls": "11 18",
+        "basicblocks": "1"
+    },
+    "17": {
+        "name": "process_post_spike_aer",
+        "file": "snn_top_hls.cpp",
+        "fileloc": "323",
+        "instructions": "57",
+        "total_instructions": "155",
+        "calls": "12",
+        "basicblocks": "6",
+        "loads": {
+            "G": "6",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "18": {
+        "name": "decay_eligibility_traces_Pipeline_DECAY_POST",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "517",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "19": {
+        "name": "snn_top_hls_Pipeline_INIT_WEIGHT",
+        "file": "..\/hardware\/hls\/src\/snn_top_hls.cpp",
+        "fileloc": "806",
+        "instructions": "17",
+        "total_instructions": "17",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "G": "1",
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

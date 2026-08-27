@@ -1,0 +1,215 @@
+
+
+================================================================
+== Vitis HLS Report for 'process_pre_spike_aer'
+================================================================
+* Date:           Tue Jun  2 18:07:02 2026
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        baseline
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.526 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+------+---------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval  | Pipeline|
+    |   min   |   max   |    min   |    max    | min |  max |   Type  |
+    +---------+---------+----------+-----------+-----+------+---------+
+    |       27|     8291|  0.270 us|  82.910 us|   27|  8291|       no|
+    +---------+---------+----------+-----------+-----+------+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------+-----------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |                                                    |                                         |  Latency (cycles) |  Latency (absolute)  |  Interval  |                    Pipeline                   |
+        |                      Instance                      |                  Module                 |   min   |   max   |    min   |    max    | min |  max |                      Type                     |
+        +----------------------------------------------------+-----------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+        |grp_process_pre_spike_aer_Pipeline_LTD_LOOP_fu_190  |process_pre_spike_aer_Pipeline_LTD_LOOP  |       14|     1028|  0.140 us|  10.280 us|   11|  1025|  loop auto-rewind stp(delay=0 clock cycles(s))|
+        +----------------------------------------------------+-----------------------------------------+---------+---------+----------+-----------+-----+------+-----------------------------------------------+
+
+        * Loop: 
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                 |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |    Loop Name    |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- LTD_CONN_LOOP  |       24|     8288|  3 ~ 1036|          -|          -|     8|        no|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    1|       -|      -|    -|
+|Expression       |        -|    -|       0|    144|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|     105|    188|    -|
+|Memory           |        0|    -|      56|      9|    -|
+|Multiplexer      |        -|    -|       0|     83|    -|
+|Register         |        -|    -|     178|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    1|     339|    424|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|   ~0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------+-----------------------------------------+---------+----+-----+-----+-----+
+    |                      Instance                      |                  Module                 | BRAM_18K| DSP|  FF | LUT | URAM|
+    +----------------------------------------------------+-----------------------------------------+---------+----+-----+-----+-----+
+    |grp_process_pre_spike_aer_Pipeline_LTD_LOOP_fu_190  |process_pre_spike_aer_Pipeline_LTD_LOOP  |        0|   0|  105|  188|    0|
+    +----------------------------------------------------+-----------------------------------------+---------+----+-----+-----+-----+
+    |Total                                               |                                         |        0|   0|  105|  188|    0|
+    +----------------------------------------------------+-----------------------------------------+---------+----+-----+-----+-----+
+
+    * DSP: 
+    +-------------------------------------+---------------------------------+--------------+
+    |               Instance              |              Module             |  Expression  |
+    +-------------------------------------+---------------------------------+--------------+
+    |mac_muladd_14s_11ns_20ns_24_4_1_U57  |mac_muladd_14s_11ns_20ns_24_4_1  |  i0 + i1 * i2|
+    +-------------------------------------+---------------------------------+--------------+
+
+    * Memory: 
+    +----------------------------------+------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |              Memory              |                              Module                              | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
+    +----------------------------------+------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |CONNECTION_TABLE_dst_id_start_U   |process_pre_spike_aer_CONNECTION_TABLE_dst_id_start_ROM_AUTO_1R   |        0|  13|   2|    0|     8|   13|     1|          104|
+    |CONNECTION_TABLE_dst_size_U       |process_pre_spike_aer_CONNECTION_TABLE_dst_size_ROM_AUTO_1R       |        0|  11|   2|    0|     8|   11|     1|           88|
+    |CONNECTION_TABLE_src_id_start_U   |process_pre_spike_aer_CONNECTION_TABLE_src_id_start_ROM_AUTO_1R   |        0|  12|   2|    0|     8|   12|     1|           96|
+    |CONNECTION_TABLE_weight_offset_U  |process_pre_spike_aer_CONNECTION_TABLE_weight_offset_ROM_AUTO_1R  |        0|  20|   3|    0|     8|   20|     1|          160|
+    +----------------------------------+------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+    |Total                             |                                                                  |        0|  56|   9|    0|    32|   56|     4|          448|
+    +----------------------------------+------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln254_fu_295_p2               |         +|   0|  0|  13|           4|           1|
+    |add_ln265_fu_362_p2               |         +|   0|  0|  31|          24|          24|
+    |new_trace_fu_256_p2               |         +|   0|  0|  14|           9|           8|
+    |src_end_fu_319_p2                 |         +|   0|  0|  14|          13|          13|
+    |local_src_fu_347_p2               |         -|   0|  0|  17|          14|          14|
+    |ap_block_state11_on_subcall_done  |       and|   0|  0|   2|           1|           1|
+    |icmp_ln254_fu_289_p2              |      icmp|   0|  0|  13|           4|           5|
+    |icmp_ln259_1_fu_330_p2            |      icmp|   0|  0|  14|          13|          13|
+    |icmp_ln259_fu_325_p2              |      icmp|   0|  0|  14|          13|          13|
+    |or_ln259_fu_341_p2                |        or|   0|  0|   2|           1|           1|
+    |select_ln246_fu_274_p3            |    select|   0|  0|   8|           1|           2|
+    |xor_ln259_fu_335_p2               |       xor|   0|  0|   2|           1|           2|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0| 144|          98|          97|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------+----+-----------+-----+-----------+
+    |         Name         | LUT| Input Size| Bits| Total Bits|
+    +----------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm             |  65|         12|    1|         12|
+    |c_fu_92               |   9|          2|    4|          8|
+    |learn_bridge_valid_o  |   9|          2|    1|          2|
+    +----------------------+----+-----------+-----+-----------+
+    |Total                 |  83|         16|    6|         22|
+    +----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------+----+----+-----+-----------+
+    |                               Name                              | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------+----+----+-----+-----------+
+    |CONNECTION_TABLE_dst_id_start_load_reg_494                       |  13|   0|   13|          0|
+    |CONNECTION_TABLE_weight_offset_load_reg_483                      |  20|   0|   20|          0|
+    |add_ln254_reg_432                                                |   4|   0|    4|          0|
+    |add_ln265_reg_509                                                |  24|   0|   24|          0|
+    |ap_CS_fsm                                                        |  11|   0|   11|          0|
+    |base_offset_reg_504                                              |  24|   0|   24|          0|
+    |c_fu_92                                                          |   4|   0|    4|          0|
+    |empty_reg_393                                                    |   7|   0|    7|          0|
+    |grp_process_pre_spike_aer_Pipeline_LTD_LOOP_fu_190_ap_start_reg  |   1|   0|    1|          0|
+    |local_src_reg_458                                                |  14|   0|   14|          0|
+    |or_ln259_reg_454                                                 |   1|   0|    1|          0|
+    |pre_id_cast_reg_424                                              |  13|   0|   14|          1|
+    |pre_traces_addr_reg_398                                          |  13|   0|   13|          0|
+    |pre_traces_load_reg_414                                          |   8|   0|    8|          0|
+    |src_group_reg_409                                                |   4|   0|    4|          0|
+    |tmp_20_reg_404                                                   |   2|   0|    2|          0|
+    |zext_ln254_reg_437                                               |   4|   0|   64|         60|
+    |zext_ln262_1_reg_488                                             |  11|   0|   24|         13|
+    +-----------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                            | 178|   0|  252|         74|
+    +-----------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++------------------------------------+-----+-----+------------+---------------------------+--------------+
+|              RTL Ports             | Dir | Bits|  Protocol  |       Source Object       |    C Type    |
++------------------------------------+-----+-----+------------+---------------------------+--------------+
+|ap_clk                              |   in|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|ap_rst                              |   in|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|ap_start                            |   in|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|ap_done                             |  out|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|ap_idle                             |  out|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|ap_ready                            |  out|    1|  ap_ctrl_hs|      process_pre_spike_aer|  return value|
+|pre_id                              |   in|   13|     ap_none|                     pre_id|        scalar|
+|learn_weight_ready                  |   in|    1|     ap_none|         learn_weight_ready|        scalar|
+|pre_traces_address0                 |  out|   13|   ap_memory|                 pre_traces|         array|
+|pre_traces_ce0                      |  out|    1|   ap_memory|                 pre_traces|         array|
+|pre_traces_q0                       |   in|    8|   ap_memory|                 pre_traces|         array|
+|pre_traces_address1                 |  out|   13|   ap_memory|                 pre_traces|         array|
+|pre_traces_ce1                      |  out|    1|   ap_memory|                 pre_traces|         array|
+|pre_traces_we1                      |  out|    1|   ap_memory|                 pre_traces|         array|
+|pre_traces_d1                       |  out|    8|   ap_memory|                 pre_traces|         array|
+|CONNECTION_TABLE_src_size_address0  |  out|    3|   ap_memory|  CONNECTION_TABLE_src_size|         array|
+|CONNECTION_TABLE_src_size_ce0       |  out|    1|   ap_memory|  CONNECTION_TABLE_src_size|         array|
+|CONNECTION_TABLE_src_size_q0        |   in|   11|   ap_memory|  CONNECTION_TABLE_src_size|         array|
+|post_traces_address0                |  out|   13|   ap_memory|                post_traces|         array|
+|post_traces_ce0                     |  out|    1|   ap_memory|                post_traces|         array|
+|post_traces_q0                      |   in|    8|   ap_memory|                post_traces|         array|
+|weight_memory_address0              |  out|   20|   ap_memory|              weight_memory|         array|
+|weight_memory_ce0                   |  out|    1|   ap_memory|              weight_memory|         array|
+|weight_memory_we0                   |  out|    1|   ap_memory|              weight_memory|         array|
+|weight_memory_d0                    |  out|    1|   ap_memory|              weight_memory|         array|
+|learn_bridge_valid_i                |   in|    1|     ap_ovld|         learn_bridge_valid|       pointer|
+|learn_bridge_valid_o                |  out|    1|     ap_ovld|         learn_bridge_valid|       pointer|
+|learn_bridge_valid_o_ap_vld         |  out|    1|     ap_ovld|         learn_bridge_valid|       pointer|
+|learn_bridge_group                  |  out|    4|      ap_vld|         learn_bridge_group|       pointer|
+|learn_bridge_group_ap_vld           |  out|    1|      ap_vld|         learn_bridge_group|       pointer|
+|learn_bridge_src                    |  out|    7|      ap_vld|           learn_bridge_src|       pointer|
+|learn_bridge_src_ap_vld             |  out|    1|      ap_vld|           learn_bridge_src|       pointer|
+|learn_bridge_dst                    |  out|    7|      ap_vld|           learn_bridge_dst|       pointer|
+|learn_bridge_dst_ap_vld             |  out|    1|      ap_vld|           learn_bridge_dst|       pointer|
+|learn_bridge_exc                    |  out|    1|      ap_vld|           learn_bridge_exc|       pointer|
+|learn_bridge_exc_ap_vld             |  out|    1|      ap_vld|           learn_bridge_exc|       pointer|
+|learn_bridge_is_inter               |  out|    1|      ap_vld|      learn_bridge_is_inter|       pointer|
+|learn_bridge_is_inter_ap_vld        |  out|    1|      ap_vld|      learn_bridge_is_inter|       pointer|
+|learn_bridge_dst_group              |  out|    4|      ap_vld|     learn_bridge_dst_group|       pointer|
+|learn_bridge_dst_group_ap_vld       |  out|    1|      ap_vld|     learn_bridge_dst_group|       pointer|
++------------------------------------+-----+-----+------------+---------------------------+--------------+
+

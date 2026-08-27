@@ -1,0 +1,144 @@
+
+
+================================================================
+== Vitis HLS Report for 'decay_eligibility_traces_Pipeline_DECAY_POST'
+================================================================
+* Date:           Tue Jun  2 18:07:06 2026
+
+* Version:        2024.1 (Build 5069499 on May 21 2024)
+* Project:        baseline
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  6.559 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+-----------------------------------------------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  |                    Pipeline                   |
+    |   min   |   max   |    min    |    max    |  min |  max |                      Type                     |
+    +---------+---------+-----------+-----------+------+------+-----------------------------------------------+
+    |     4892|     4892|  48.920 us|  48.920 us|  4891|  4891|  loop auto-rewind stp(delay=0 clock cycles(s))|
+    +---------+---------+-----------+-----------+------+------+-----------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |              |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |   Loop Name  |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- DECAY_POST  |     4890|     4890|         2|          1|          1|  4890|       yes|
+        +--------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|     45|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     36|    -|
+|Register         |        -|    -|      29|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|      29|     81|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------+----------+----+---+----+------------+------------+
+    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------+----------+----+---+----+------------+------------+
+    |add_ln516_fu_75_p2   |         +|   0|  0|  14|          13|           1|
+    |sub_ln521_fu_105_p2  |         -|   0|  0|  15|           8|           8|
+    |icmp_ln516_fu_69_p2  |      icmp|   0|  0|  14|          13|          13|
+    |ap_enable_pp0        |       xor|   0|  0|   2|           1|           2|
+    +---------------------+----------+----+---+----+------------+------------+
+    |Total                |          |   0|  0|  45|          35|          24|
+    +---------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------+----+-----------+-----+-----------+
+    |           Name          | LUT| Input Size| Bits| Total Bits|
+    +-------------------------+----+-----------+-----+-----------+
+    |ap_done_int              |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1  |   9|          2|    1|          2|
+    |ap_sig_allocacmp_j_1     |   9|          2|   13|         26|
+    |j_fu_40                  |   9|          2|   13|         26|
+    +-------------------------+----+-----------+-----+-----------+
+    |Total                    |  36|          8|   28|         56|
+    +-------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------+----+----+-----+-----------+
+    |              Name             | FF | LUT| Bits| Const Bits|
+    +-------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                      |   1|   0|    1|          0|
+    |ap_done_reg                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1        |   1|   0|    1|          0|
+    |j_fu_40                        |  13|   0|   13|          0|
+    |post_eligibility_addr_reg_122  |  13|   0|   13|          0|
+    +-------------------------------+----+----+-----+-----------+
+    |Total                          |  29|   0|   29|          0|
+    +-------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|         RTL Ports         | Dir | Bits|  Protocol  |                 Source Object                |    C Type    |
++---------------------------+-----+-----+------------+----------------------------------------------+--------------+
+|ap_clk                     |   in|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|ap_rst                     |   in|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|ap_start                   |   in|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|ap_done                    |  out|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|ap_idle                    |  out|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|ap_ready                   |  out|    1|  ap_ctrl_hs|  decay_eligibility_traces_Pipeline_DECAY_POST|  return value|
+|post_eligibility_address0  |  out|   13|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_ce0       |  out|    1|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_q0        |   in|    8|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_address1  |  out|   13|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_ce1       |  out|    1|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_we1       |  out|    1|   ap_memory|                              post_eligibility|         array|
+|post_eligibility_d1        |  out|    8|   ap_memory|                              post_eligibility|         array|
++---------------------------+-----+-----+------------+----------------------------------------------+--------------+
+

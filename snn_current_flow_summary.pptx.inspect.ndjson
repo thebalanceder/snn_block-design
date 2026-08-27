@@ -1,0 +1,32 @@
+{"kind":"deck","id":"pr/8ljoa3","name":"Deck"}
+{"kind":"layout","layoutId":"0bd370bd-980b-4150-8673-58dc9e5ed381","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"ae74c275-c41d-460c-871a-94349d27c0a6","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/jtk0xm","slide":1,"title":"KV260 SNN ACCELERATOR","textShapes":17}
+{"kind":"textbox","id":"sh/w7at4fqt","slide":1,"name":"eyebrow","text":"KV260 SNN ACCELERATOR","textPreview":"KV260 SNN ACCELERATOR","textChars":21,"textLines":1,"bbox":[64,42,380,28]}
+{"kind":"textbox","id":"sh/v61cvap8","slide":1,"name":"title","text":"Current Build Flow Works; DMA Is Next","textPreview":"Current Build Flow Works; DMA Is Next","textChars":37,"textLines":1,"bbox":[64,74,920,92]}
+{"kind":"textbox","id":"sh/u5sb258n","slide":1,"name":"subtitle","text":"The existing FPGA design can be packaged, booted in Linux, and accessed by a driver. The remaining gap is moving real image data into the SNN core.","textPreview":"The existing FPGA design can be packaged, booted in Linux, and accessed by a driver. The remaining gap is moving real image data into the...","textChars":147,"textLines":1,"bbox":[64,166,1030,56]}
+{"kind":"shape","id":"sh/5w3u1k7a","slide":1,"name":"divider","bbox":[64,246,1152,2]}
+{"kind":"shape","id":"sh/4vat8fqp","slide":1,"name":"step-1","bbox":[64,302,252,164]}
+{"kind":"textbox","id":"sh/ju1czup4","slide":1,"name":"step-num-1","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[82,318,36,34]}
+{"kind":"textbox","id":"sh/i9sb6p8z","slide":1,"name":"step-title-1","text":"SNN RTL block","textPreview":"SNN RTL block","textChars":13,"textLines":1,"bbox":[126,322,170,34]}
+{"kind":"textbox","id":"sh/l0zap076","slide":1,"name":"step-body-1","text":"Previous SNN design exported into the Vivado block design.","textPreview":"Previous SNN design exported into the Vivado block design.","textChars":58,"textLines":1,"bbox":[84,370,212,78]}
+{"kind":"shape","id":"sh/kzqtwvql","slide":1,"name":"flow-arrow-1","bbox":[326,384,20,0]}
+{"kind":"shape","id":"sh/mpgjqtc3","slide":1,"name":"step-2","bbox":[354,302,252,164]}
+{"kind":"textbox","id":"sh/nqp0jyt8","slide":1,"name":"step-num-2","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[372,318,36,34]}
+{"kind":"textbox","id":"sh/8ry1s3ut","slide":1,"name":"step-title-2","text":"Vivado hardware","textPreview":"Vivado hardware","textChars":15,"textLines":1,"bbox":[416,322,170,34]}
+{"kind":"textbox","id":"sh/9s7il8be","slide":1,"name":"step-body-2","text":"Block design built, bitstream generated, and XSA exported.","textPreview":"Block design built, bitstream generated, and XSA exported.","textChars":58,"textLines":1,"bbox":[374,370,212,78]}
+{"kind":"shape","id":"sh/at0judcz","slide":1,"name":"flow-arrow-2","bbox":[616,384,20,0]}
+{"kind":"shape","id":"sh/vu90nitk","slide":1,"name":"step-3","bbox":[644,302,252,164]}
+{"kind":"textbox","id":"sh/wvi1w3u5","slide":1,"name":"step-num-3","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[662,318,36,34]}
+{"kind":"textbox","id":"sh/xwrip8bq","slide":1,"name":"step-title-3","text":"Linux integration","textPreview":"Linux integration","textChars":17,"textLines":1,"bbox":[706,322,170,34]}
+{"kind":"textbox","id":"sh/ix0jydsv","slide":1,"name":"step-body-3","text":"Driver built and included with the PetaLinux image plus bitstream.","textPreview":"Driver built and included with the PetaLinux image plus bitstream.","textChars":66,"textLines":1,"bbox":[664,370,212,78]}
+{"kind":"shape","id":"sh/jy9kritg","slide":1,"name":"flow-arrow-3","bbox":[906,384,20,0]}
+{"kind":"shape","id":"sh/fmt0fi9o","slide":1,"name":"step-4","bbox":[934,302,252,164]}
+{"kind":"textbox","id":"sh/u1kz6d83","slide":1,"name":"step-num-4","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[952,318,36,34]}
+{"kind":"textbox","id":"sh/1obihsru","slide":1,"name":"step-title-4","text":"Board validation","textPreview":"Board validation","textChars":16,"textLines":1,"bbox":[996,322,170,34]}
+{"kind":"textbox","id":"sh/gn2h8nq9","slide":1,"name":"step-body-4","text":"Driver can access the FPGA design from Linux.","textPreview":"Driver can access the FPGA design from Linux.","textChars":45,"textLines":1,"bbox":[954,370,212,78]}
+{"kind":"shape","id":"sh/7y90bi9s","slide":1,"name":"future-band","bbox":[64,534,1152,108]}
+{"kind":"textbox","id":"sh/6x0z2d87","slide":1,"name":"future-label","text":"Future Work","textPreview":"Future Work","textChars":11,"textLines":1,"bbox":[92,558,190,32]}
+{"kind":"textbox","id":"sh/t0bid8ri","slide":1,"name":"future-copy","text":"Add an AXI DMA block and connect it to the SNN stream inputs so image frames can pass from Linux memory into the FPGA accelerator.","textPreview":"Add an AXI DMA block and connect it to the SNN stream inputs so image frames can pass from Linux memory into the FPGA accelerator.","textChars":130,"textLines":1,"bbox":[300,558,760,58]}
+{"kind":"shape","id":"sh/szih4nqd","slide":1,"name":"future-arrow","bbox":[1084,588,84,0]}
+{"kind":"notes","id":"nt/jtk0xm","slide":1,"text":""}

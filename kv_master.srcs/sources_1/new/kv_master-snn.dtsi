@@ -1,0 +1,38 @@
+/*
+ * kv_master-snn.dtsi - Device Tree overlay for SNN IP on KV260
+ * 
+ * Place this in: components/yocto/layers/meta-custom/recipes-kernel/device-tree/files/
+ * Then reference it in project-spec/meta-user/recipes-bsp/device-tree/files/system-user.dtsi
+ */
+
+/ {
+    snn@A0000000 {
+        compatible = "xlnx,snn-top-hls-1.0";
+        reg = <0x0 0xA0000000 0x0 0x10000>;
+        interrupt-parent = <&gic>;
+        interrupts = <0 89 4>;  /* PL IRQ 0 on Zynq MPSoC GIC */
+        xlnx,base-addr = <0xA0000000>;
+        xlnx,high-addr = <0xA000FFFF>;
+        
+        // Clock configuration (matches your BD)
+        clock-names = "ap_clk";
+        clocks = <&zynq_mp_csu 0>;
+        
+        // Register map documentation
+        // 0x0000  CTRL        - ap_start, ap_done, ap_idle, ap_ready
+        // 0x0004  GIER        - Global Interrupt Enable
+        // 0x0008  IP_IER      - IP Interrupt Enable
+        // 0x000C  IP_ISR      - IP Interrupt Status
+        // 0x0010  ctrl_reg
+        // 0x0018  config_reg
+        // 0x0020  mode_reg
+        // 0x0028  time_steps_reg
+        // 0x0030-0x0040  learning_params (5 registers)
+        // 0x0048-0x0050  encoder_config (3 registers)
+        // 0x0058  status_reg
+        // 0x0068  spike_count_reg
+        // 0x0078  weight_sum_reg
+        // 0x0088  version_reg
+        // 0x0098  reward_signal
+    };
+};

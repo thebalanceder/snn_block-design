@@ -1,0 +1,15 @@
+[
+  {
+    "directory": "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=snn_top_hls",
+      "-c",
+      "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hardware\\hls\\src\\snn_top_hls.cpp"
+    ],
+    "file": "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hardware\\hls\\src\\snn_top_hls.cpp"
+  }
+]

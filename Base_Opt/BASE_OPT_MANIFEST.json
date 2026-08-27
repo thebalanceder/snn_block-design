@@ -1,0 +1,1995 @@
+{
+  "bundle": "Base_Opt",
+  "created_utc": "2026-07-24T08:20:16.753866+00:00",
+  "baseline_source": {
+    "tag": "workflow1-rtl-mnist-87p86",
+    "commit": "8eb25e24021c53d1f53063e7d021466f2ed63a7e",
+    "preservation_commit": "2c13b1a0a4f64e77d7b771eb43d8a7ef9706fff4"
+  },
+  "optimization_source": {
+    "branch": "unroll-array-partition",
+    "commit": "a0db2a349e5c5da74127ec245d271fc21a34a63e"
+  },
+  "comment_removal": {
+    "programming_comments_removed": true,
+    "python_docstrings_removed": true,
+    "shebangs_and_directives_preserved": true,
+    "second_scan_remaining_comments": 0
+  },
+  "verification": {
+    "python_files_parsed": 12,
+    "xml_files_parsed": 108,
+    "rtlacc10_xsim": "PASS",
+    "rtlacc10000_preserved_accuracy_percent": 87.86,
+    "rtlacc10000_reference_match_percent": 100.0,
+    "best_encoder_speedup": 2.99
+  },
+  "file_count": 393,
+  "files": [
+    {
+      "path": "baseline_87p86/config/generated/snn_params.h",
+      "bytes": 5324,
+      "sha256": "17a4a2b454d14b04177937f1cb3514ed9f688cf4adc23b3a57aa3e6dec13edb0"
+    },
+    {
+      "path": "baseline_87p86/config/generated/snn_params.py",
+      "bytes": 4461,
+      "sha256": "309cd4e362bf3a63eb7d447911ed085366e69c942417a57cec49d648e0536111"
+    },
+    {
+      "path": "baseline_87p86/config/generated/snn_params.vh",
+      "bytes": 1836,
+      "sha256": "71dcbe379e6b971daed231df50d72f7057ae4fa2a4e7bd7e4ac5fee1dd1b7384"
+    },
+    {
+      "path": "baseline_87p86/data/cache/mnist_10class_deployment_100n.npz",
+      "bytes": 3225276,
+      "sha256": "85413c5f8a70e93316c065591bb32ee971e2782bc060758ac1014fd1ab31ee31"
+    },
+    {
+      "path": "baseline_87p86/data/cache/mnist_10class_model_100n.npz",
+      "bytes": 317128,
+      "sha256": "9845159cac6ba3805ee81f024138e0edd7e96b36ceb53c5a7b0c681c24eeb75b"
+    },
+    {
+      "path": "baseline_87p86/docs/architecture.md",
+      "bytes": 20517,
+      "sha256": "2e4eb604b678213ca2dbd484277a9f09d63368abfb66a2c0afa912c0b148a01e"
+    },
+    {
+      "path": "baseline_87p86/docs/boardless_hls_rtl_sim_workflow.md",
+      "bytes": 6460,
+      "sha256": "38fa5669704cfc96550e3d24d88d4654a90bd863db079cf17afefdd7a024d7aa"
+    },
+    {
+      "path": "baseline_87p86/docs/developer_guide.md",
+      "bytes": 9490,
+      "sha256": "f6911abacda72da84ea8bbd47401bee04e20de1655976699babb057dd150276a"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/rtl/common/fifo.v",
+      "bytes": 2766,
+      "sha256": "fab1f8db4d3683f5045f10af256585de3f0bd3feb69403131bcc027cd2f0e51a"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/rtl/neurons/lif_neuron_array.v",
+      "bytes": 19198,
+      "sha256": "59cb66c26c826384271f5d5e23686eb192e678148ac0bd711e6d8fba1356291f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/rtl/router/spike_router.v",
+      "bytes": 12424,
+      "sha256": "00366c4f6cc4db57ac961ac42ba7d93b14211847be4b54cc9507eb411870961e"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/rtl/top/snn_boardless_hls_rtl_sim_top.v",
+      "bytes": 18436,
+      "sha256": "4aa3039de69817623aa753aa1772cead6316669499be70659fff2e8fd28ce028"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist14_labels_10.txt",
+      "bytes": 50,
+      "sha256": "3c902b6a0360f3745b8d90b68fff6a731a4480df753018a86e8bbdaf622163ee"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist14_spikes_10.mem",
+      "bytes": 3498,
+      "sha256": "1d903f8d394b3a8d906abb4d3eada79106e26877b17c2a584c821f31e71f92fe"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_10.json",
+      "bytes": 1788,
+      "sha256": "7a6057da088a1fd4682353cc28f04c6903660726e4ffc9dde1287d4cd3642ec7"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_10.mem",
+      "bytes": 21847,
+      "sha256": "165aca96206dca3442266f047b9a75da5f1e558c9cd90339996a5d6258403159"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_100.json",
+      "bytes": 1797,
+      "sha256": "32178c6c10f270794369ed918e697073c23ce7be1dd701e448807d386966519f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_100.mem",
+      "bytes": 227556,
+      "sha256": "746878a926f1ed29da215d34e15644ba1f637f790eff06b959ff453b0d85b61b"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_1000.json",
+      "bytes": 1811,
+      "sha256": "b6419cf6497f8f2e8d101d0dc18fe829ca9fe61a6255f824d12faad5b545ba3d"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_1000.mem",
+      "bytes": 2374682,
+      "sha256": "388f9ee744675b2b16d0252ed3549160ef2561907b4978d3ca57ef0d02f4846c"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_10000.json",
+      "bytes": 1871,
+      "sha256": "6ee323ba665886c08be69711b9f9e0e07e6f598bfd77b5530362e0362dd137b6"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/data/boardless_mnist_rtl_accuracy_10000.mem",
+      "bytes": 24755789,
+      "sha256": "408a37c5da02245a57a2375f0cdb41ee238967ad3a8a7fda5f202e864a06b3f5"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/tb_snn_boardless_hls_rtl_sim.v",
+      "bytes": 23828,
+      "sha256": "6b2f665d658e511ef7ba4807dcebedab72f9cb8547c335e20d1571ef2aa4ce9f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/tb_snn_boardless_mnist_rtl_accuracy.v",
+      "bytes": 25087,
+      "sha256": "2b20ec85016a579d7ad49701dfe3c17c54c245dc6ccca3931fd413c0117a8bae"
+    },
+    {
+      "path": "baseline_87p86/hardware/hdl/tb/tb_snn_boardless_mnist_stream.v",
+      "bytes": 21847,
+      "sha256": "7ab2689c6ba1b589a7553b962cb0403d16c64e55be671a95270e971cf575cda7"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls.v",
+      "bytes": 250530,
+      "sha256": "85226a1d7801b7b0ed274dd57ec84d80f17b391f8b5dfc829c0d99fd8c59c6b8"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_apply_rstdp_reward.v",
+      "bytes": 18228,
+      "sha256": "d46b5cb285575d1df70d37996364bf743962468e1765a893bc92b32f766f4084"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_apply_rstdp_reward_Pipeline_RSTDP_INNER.v",
+      "bytes": 19489,
+      "sha256": "7180fef8296b7b05599bab268fd8497cf313da4633b581d7044e230ae1f473a2"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_ctrl_s_axi.v",
+      "bytes": 22445,
+      "sha256": "6a4185b90fd8c6fab5ae9669ffc9871259a407b55e44a65ab4ff425973f7358f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_decay_eligibility_traces.v",
+      "bytes": 17070,
+      "sha256": "2b688d45e5e2b09b8ef6f3cf911d7b7fa9cdb5d4ab934004e96a2f73beab913e"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_decay_eligibility_traces_Pipeline_DECAY_POST.v",
+      "bytes": 11603,
+      "sha256": "fe9204a695a2fe6738989708314169c65dc393d5f4e83bc869a9037dc22a7b55"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_decay_eligibility_traces_Pipeline_DECAY_PRE.v",
+      "bytes": 11522,
+      "sha256": "2ad83378d05633cc0f520e5a9779356fbc5ee0d775d539fadcb93948b850a388"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_encoder_reset_temporal_state.v",
+      "bytes": 10255,
+      "sha256": "ac659ea361f51b23a53752e4cd64f8f5f7130dafc458ac0379a456fca908462f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_fifo_w41_d32_A.v",
+      "bytes": 5104,
+      "sha256": "4f4bc5e9f6c74e5f89838df55d7239bd0419ed73e368c39807fea48a8c0575d5"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_flow_control_loop_pipe_sequential_init.v",
+      "bytes": 1811,
+      "sha256": "2c85a95f32a6f0353bc961a02ab6690d0831e841673427caf5e3984839fbf39f"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_hls_deadlock_idx0_monitor.v",
+      "bytes": 1119,
+      "sha256": "55e4e76e3487a29ddf04c31f2a6a13b5abb03a2db7996ad3113df9cb4a034ce0"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_hls_deadlock_kernel_monitor_top.vh",
+      "bytes": 1335,
+      "sha256": "ac1b7f745146177f596d5b22d605d60a76872929568ded78b80ae6ff131bc437"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_mul_16ns_8ns_24_1_1.v",
+      "bytes": 637,
+      "sha256": "37ba2ddf53a6d891527b3fb45dd372d68f3ee04394f4f44071fb168eed3d93bd"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_mul_8ns_16ns_24_1_1.v",
+      "bytes": 637,
+      "sha256": "79219c6a792196282d2ab51e7399550855714e0bb871d5fa6e2b2a995dc3dec4"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_mul_8ns_8ns_16_1_1.v",
+      "bytes": 636,
+      "sha256": "5d2cef2f63c6b39e9e5d606d3857ca2bc61916e3e37fcbec359140b7f4df34fd"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_mul_8s_8s_16_1_1.v",
+      "bytes": 618,
+      "sha256": "6ca8beee480d1fbb118453a2ecfae8830dbaecb2b1db6093b1e6152036f11922"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL13encoder_frame_0_RAM_AUTO_1R1W.dat",
+      "bytes": 1176,
+      "sha256": "03319f696e2cf0535b9d624c4574d939a5da0732f74ebcf4663d3936d1a5e390"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL13encoder_frame_0_RAM_AUTO_1R1W.v",
+      "bytes": 1017,
+      "sha256": "86a38d8bcac46938cf2bb76f1a37189110139ffbca23026fbabf154e59d273e8"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL13weight_memory_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 98304,
+      "sha256": "54033ffd85e5fa3db318395f75a3a7ee3f126a50c48d2137316b272cac6a7fe9"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL13weight_memory_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 993,
+      "sha256": "67b80f02f70736f0309a3faf01eb734b942795e3f3228712a565a5165de9a9d9"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL15pre_eligibility_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 384,
+      "sha256": "47543633e8a986d8ff8196e77287900359dd70c66c52ed530299526894aa4ecb"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL15pre_eligibility_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 921,
+      "sha256": "dbcffa4877e929c343cd02654d7db59b7f1c43ba0b5f5642f381c9a93dc101bc"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL17encoder_phase_acc_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 1176,
+      "sha256": "03319f696e2cf0535b9d624c4574d939a5da0732f74ebcf4663d3936d1a5e390"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL17encoder_phase_acc_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 926,
+      "sha256": "7d11b5757a67df25b370062a80d3b4310fdbbd83ec3464e6ea0b99d7ee307c03"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL22encoder_temporal_fired_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 1176,
+      "sha256": "03319f696e2cf0535b9d624c4574d939a5da0732f74ebcf4663d3936d1a5e390"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL22encoder_temporal_fired_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 1008,
+      "sha256": "797ae5d4de05b7d6cf2d2854d19fd8c9e6870aadef6548695aeb5e98fef60018"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL22encoder_temporal_start_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 1176,
+      "sha256": "03319f696e2cf0535b9d624c4574d939a5da0732f74ebcf4663d3936d1a5e390"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_p_ZL22encoder_temporal_start_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 936,
+      "sha256": "8f2e23517516cbe19c3fbf013fb55fd21678b9fde273154f0a1b05921491e440"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_pre_traces_last_spike_time_0_RAM_2P_BRAM_1R1W.dat",
+      "bytes": 384,
+      "sha256": "47543633e8a986d8ff8196e77287900359dd70c66c52ed530299526894aa4ecb"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_pre_traces_last_spike_time_0_RAM_2P_BRAM_1R1W.v",
+      "bytes": 932,
+      "sha256": "417772a3e11a6550cdd34cf21b676f763879cc411abe949a23312a21c88c255b"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_post_spike_aer.v",
+      "bytes": 27405,
+      "sha256": "d3b115bf34b7c8ea608423472288dfe5433c005fa86eabaca8e8c5baa4dd9d53"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_post_spike_aer_Pipeline_LTP_LOOP.v",
+      "bytes": 36136,
+      "sha256": "0fa1d58eaf0fcec6c64f06e954750826148ead74d858cc2abe907d223b5e0ed5"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_pre_spike_aer.v",
+      "bytes": 27105,
+      "sha256": "e70cc57da3c3c6b71173278ebb81686a985b30c680ce78970b916e982554dfa2"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_pre_spike_aer_Pipeline_LTD_LOOP.v",
+      "bytes": 30716,
+      "sha256": "a75bddfb1a8d94679a60366f62f7c922133df7f895aa1aea9032b2f3875e6230"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_pre_spike_aer_Pipeline_LTD_LOOP_EXP_DECAY_LUT_ROM_AUTO_1R.dat",
+      "bytes": 64,
+      "sha256": "d4e9a8f5d509ec88bba0a1c2f0ec860b82da7cbaedda5bf20b336f2f19824a12"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_process_pre_spike_aer_Pipeline_LTD_LOOP_EXP_DECAY_LUT_ROM_AUTO_1R.v",
+      "bytes": 719,
+      "sha256": "5966bbebb26dba018eccf6856c66bb3a3fd64acaa9948881fe9f5f822e3025cb"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_regslice_both.v",
+      "bytes": 2802,
+      "sha256": "e8c3745b96ab685089f84eaa3f4e45a77591871bc8b67517005724056fc89cdc"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_run_encoder_once.v",
+      "bytes": 30680,
+      "sha256": "cdfea30ca07e2f8e4724968ea0d1e9750cf3cda4ffaf8e26d0704ea4c1d42dc1"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_run_encoder_once_Pipeline_ENCODER_LOOP.v",
+      "bytes": 165360,
+      "sha256": "51d46d64ac3db25f816c53ce5e2e87917b7e23c4f027b28c0217293b53c6e492"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_INIT_WEIGHT_OUTER_INIT_WEIGHT_INNER.v",
+      "bytes": 9890,
+      "sha256": "6bb529a8507ec1f41dd660c56d904cfe662a2c820c38814fb2a71765494f63da"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_LOAD_FRAME.v",
+      "bytes": 11175,
+      "sha256": "5d6aa38944580ef0b3c3d457f18b942a3020eb686cc55cd7dd3a997d141a875a"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_RESET_ELIG.v",
+      "bytes": 9706,
+      "sha256": "f39857c1f90f53a2f69e34ee3c84f0a3af640243e5f172f06f2484b2497767c6"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_RESET_ENCODER.v",
+      "bytes": 7281,
+      "sha256": "2436401c08cd66369098d84ae10020c1b9851ab3b49612f9c8e155f6100627c8"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_RESET_TRACES.v",
+      "bytes": 14703,
+      "sha256": "245a0dbcf0f6e1dc6373f9a1390c5f865f66a7f105973d35e27a17ecfd2cdbf4"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_snn_top_hls_Pipeline_WEIGHT_SUM.v",
+      "bytes": 17541,
+      "sha256": "1b03297513fa8cff4a80881beada08e0b4a586fde48365c4816776c11d6588ca"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_sparsemux_7_2_2_1_1.v",
+      "bytes": 972,
+      "sha256": "5de51ed004cc4e6d8de9bd563475e1c3c65a2b69e99fc6a23b7e4aad492c03e6"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/hls_csim_output/hls/impl/verilog/snn_top_hls_sparsemux_9_3_7_1_1.v",
+      "bytes": 1114,
+      "sha256": "8190d6c49ac6337fe0a759dc60c82ab03422955441761cc371c75b54f5d9e424"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/include/snn_params.h",
+      "bytes": 5324,
+      "sha256": "17a4a2b454d14b04177937f1cb3514ed9f688cf4adc23b3a57aa3e6dec13edb0"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "baseline_87p86/hardware/hls/src/snn_top_hls.cpp",
+      "bytes": 37046,
+      "sha256": "dbf866cd6ce380e63d756abd03e17ff357c86e4b71861566c69cf4391be9a206"
+    },
+    {
+      "path": "baseline_87p86/hardware/scripts/run_boardless_hls_rtl_xsim.tcl",
+      "bytes": 6161,
+      "sha256": "5fcd6828a5b87c70a2c0f174d5dea37124b3980284fbe48005b3ce711c34381d"
+    },
+    {
+      "path": "baseline_87p86/LICENSE",
+      "bytes": 1088,
+      "sha256": "049d2c3e1116f6ece7e27c5d73acfe007ac08732136c1f6f3143d848ac56476f"
+    },
+    {
+      "path": "baseline_87p86/logs/analysis_existing.txt",
+      "bytes": 5174,
+      "sha256": "bbeb6a09219e85724b5831bcbba91dff2d1089306196fb5e5fd2930a295ae54f"
+    },
+    {
+      "path": "baseline_87p86/outputs/author_mnist_boardless_benchmark.json",
+      "bytes": 15697,
+      "sha256": "5002001a44059f92037b0c9ba86b8b8a2d3e74386b472c8cc1a07629d6937ca2"
+    },
+    {
+      "path": "baseline_87p86/outputs/author_mnist_boardless_benchmark.md",
+      "bytes": 3367,
+      "sha256": "de554c451b150f6e8507a1756c1ff45a7fbe072bfe4f67959ffde09df14ba3df"
+    },
+    {
+      "path": "baseline_87p86/outputs/boardless_hls_rtl_sim_results.json",
+      "bytes": 3851,
+      "sha256": "a971201a4c0675f734e2be75e6186d3b5857a732e2a3d821fe25477ffb9cacc8"
+    },
+    {
+      "path": "baseline_87p86/outputs/boardless_hls_rtl_sim_results.md",
+      "bytes": 3811,
+      "sha256": "acbc05e1b43ea12ac159c43225ae49da9b4d329aedea868d6fe816a5ef623244"
+    },
+    {
+      "path": "baseline_87p86/outputs/evidence/rtlacc10000_xsim.log",
+      "bytes": 1631472,
+      "sha256": "17b93423882b0483e2cf0377853700eb83b6bd44cbfbcb5e084062b9493b3a9d"
+    },
+    {
+      "path": "baseline_87p86/outputs/rtl_mnist_xsim_accuracy_results.json",
+      "bytes": 14338,
+      "sha256": "db82f122eb4992dc4a6d9d21f1102c2a7bd5d5b8b4bc171cb2fcbc1f4a67f0b8"
+    },
+    {
+      "path": "baseline_87p86/outputs/rtl_mnist_xsim_accuracy_results.md",
+      "bytes": 2981,
+      "sha256": "0c97e84368b0034041ad3061f7d5f2f76f2c1b83771b4035586b49bc4d01a1be"
+    },
+    {
+      "path": "baseline_87p86/README.md",
+      "bytes": 2258,
+      "sha256": "becdba3e4f6b4161a1cd7d59e2feaea2ca94b08f0fd491760435d32dbfd5cf01"
+    },
+    {
+      "path": "baseline_87p86/requirements.txt",
+      "bytes": 652,
+      "sha256": "3b797facaac329393eb82323b0e158636f3117f19bd297f43250589a8c4ccf41"
+    },
+    {
+      "path": "baseline_87p86/software/python/author_mnist_boardless_benchmark.py",
+      "bytes": 15000,
+      "sha256": "84d56d208b1af66fdcc4f4b0ddbc937fae96ea5a0e0a92f3e1479e5ae2ec4108"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/t10k-images-idx3-ubyte",
+      "bytes": 7840016,
+      "sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/t10k-images-idx3-ubyte.gz",
+      "bytes": 1648877,
+      "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/t10k-labels-idx1-ubyte",
+      "bytes": 10008,
+      "sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/t10k-labels-idx1-ubyte.gz",
+      "bytes": 4542,
+      "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/train-images-idx3-ubyte",
+      "bytes": 47040016,
+      "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/train-images-idx3-ubyte.gz",
+      "bytes": 9912422,
+      "sha256": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/train-labels-idx1-ubyte",
+      "bytes": 60008,
+      "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+    },
+    {
+      "path": "baseline_87p86/software/python/data/MNIST/raw/train-labels-idx1-ubyte.gz",
+      "bytes": 28881,
+      "sha256": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+    },
+    {
+      "path": "baseline_87p86/software/python/generate_author_rtl_mnist_accuracy_data.py",
+      "bytes": 5297,
+      "sha256": "d7f7aeaaf68ce58e0fe56a1cb6bdfc6bb63da43dbde90cfb3d52062a6e8b2eae"
+    },
+    {
+      "path": "baseline_87p86/software/python/generate_boardless_mnist_spikes.py",
+      "bytes": 3798,
+      "sha256": "4b15e01c658be4cd36035227101b5fd770f0f5837833815951d89931880e8951"
+    },
+    {
+      "path": "baseline_87p86/software/python/parse_boardless_rtl_mnist_accuracy.py",
+      "bytes": 10421,
+      "sha256": "94f9ee0628878edeb6e611bb7d5e01b3987fdf8274fa9eedd7e64937b72de768"
+    },
+    {
+      "path": "baseline_87p86/tests/fpga_10class_inference.py",
+      "bytes": 69777,
+      "sha256": "16da2cc4349b1895feee31fb7b8801feb253f3a8dd2ed6106a22fe18cc3efeab"
+    },
+    {
+      "path": "baseline_87p86/tests/mnist_10class_train.py",
+      "bytes": 30239,
+      "sha256": "c26619713f021dab5677f6d17e4d20833338a8ba2692a0ec5b55b174fbdd380c"
+    },
+    {
+      "path": "encoder_optimization/config/generated/snn_params.h",
+      "bytes": 5324,
+      "sha256": "17a4a2b454d14b04177937f1cb3514ed9f688cf4adc23b3a57aa3e6dec13edb0"
+    },
+    {
+      "path": "encoder_optimization/config/generated/snn_params.py",
+      "bytes": 4461,
+      "sha256": "309cd4e362bf3a63eb7d447911ed085366e69c942417a57cec49d648e0536111"
+    },
+    {
+      "path": "encoder_optimization/config/generated/snn_params.vh",
+      "bytes": 1836,
+      "sha256": "71dcbe379e6b971daed231df50d72f7057ae4fa2a4e7bd7e4ac5fee1dd1b7384"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_frames_10.json",
+      "bytes": 566,
+      "sha256": "2bebb1aa7d48c9011681a471ae9140968c16f92e786b23e138659b17ea81215a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_frames_10.mem",
+      "bytes": 19600,
+      "sha256": "3bb1de94141f5dacab593ddba7563c62f887c64f9bb004a7c1a2c92f1e9da648"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_frames_100.json",
+      "bytes": 572,
+      "sha256": "a01ed659ec82909184983f530caaaaabfc9a9af467ced601d122a0dde6de3bf0"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_frames_100.mem",
+      "bytes": 196000,
+      "sha256": "dbd9b0c4599e0c55c5bd8430a212e4f06cfaf23067971ff9b2dddff62ecd3112"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_labels_10.mem",
+      "bytes": 30,
+      "sha256": "366c0e98afe532e4967eca93efc53cb7460247a95f8811a4a096c2a4084cd056"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/data/hls_encoder_mnist_labels_100.mem",
+      "bytes": 300,
+      "sha256": "84767d26ed8e08d5909efcdcee1e33b1b3e3f952e1d8baab3b0d31fe2bf79f24"
+    },
+    {
+      "path": "encoder_optimization/hardware/hdl/tb/tb_hls_encoder_mnist_frames.v",
+      "bytes": 19817,
+      "sha256": "f49c808e0f4a83b1a60afc06dc9ecd79f3300840246c9fce737c2312fd8535ee"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/baseline/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/baseline/src/snn_top_hls.cpp",
+      "bytes": 37046,
+      "sha256": "dbf866cd6ce380e63d756abd03e17ff357c86e4b71861566c69cf4391be9a206"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/baseline/synth.tcl",
+      "bytes": 1056,
+      "sha256": "cf2d31fb0bdb0567b51acdda7cfab796795a31c30359c8483f65197ebc76e532"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2/src/snn_top_hls.cpp",
+      "bytes": 37083,
+      "sha256": "2ddf80d540c18151b3677b17937187ff189b5b007e4ab8d0a16af6ffb668f2fb"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2/synth.tcl",
+      "bytes": 1049,
+      "sha256": "069c537af1aefac1755f4ed38e03a9db7df8ab7372ce83d0be2092c71f04e82c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2_partition/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2_partition/src/snn_top_hls.cpp",
+      "bytes": 37162,
+      "sha256": "9443564be12d2b12b54815a86cba91608dd28dd25aee769fe2e12bcc8773950a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll2_partition/synth.tcl",
+      "bytes": 1119,
+      "sha256": "3c61b85e8c61378d4d5b49aafb1eee9af29919949758d2f01ca6f7cfc115a272"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4/src/snn_top_hls.cpp",
+      "bytes": 37083,
+      "sha256": "830b171e37f20eeb349f0b91da4b11f86d5fcf69557e7619ea3f91e850b59c64"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4/synth.tcl",
+      "bytes": 1049,
+      "sha256": "076c72ddd3bf595d739882506a06386d525e09b8ca83e119048f60ba2f5b2015"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4_partition/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4_partition/src/snn_top_hls.cpp",
+      "bytes": 37162,
+      "sha256": "9db82ed129a631af4d6f65894b1aa2d7628e306f04a4fbc9b73929e44fea98e9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/encoder_sweep_sources/unroll4_partition/synth.tcl",
+      "bytes": 1119,
+      "sha256": "cb937f32dd940a8ce5fff06d4bbc841101c8cad5f39a2211efb352dccbe20179"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/apply_rstdp_reward_csynth.rpt",
+      "bytes": 17380,
+      "sha256": "c9b3dfb4e4a0e5d78eb5f1e976d7866190b8ebf5adb3c5856309012eb86725fd"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/apply_rstdp_reward_csynth.xml",
+      "bytes": 12499,
+      "sha256": "418f1c11f0ede714dc9e8cecdbe79336142defd2a18fb9358007cc7fc46a4041"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.rpt",
+      "bytes": 12206,
+      "sha256": "688fe5f3692952b51987a95b533752da8fb2f460f3b84141e336103e48f2e434"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.xml",
+      "bytes": 11391,
+      "sha256": "8928fe7b1592bb8897d5169b6773b7a1dc527c40e58296e6b9d1319317e001f7"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/csynth.rpt",
+      "bytes": 91813,
+      "sha256": "289778d168339c6db641bffc987e8b2392e70f04f4b0389899da0f24647be0b3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/csynth.xml",
+      "bytes": 299617,
+      "sha256": "f60591618e978019843203a4c0bb5a774f1b6f50c8b8111c0bee7277ea2d536d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/csynth_design_size.rpt",
+      "bytes": 8731,
+      "sha256": "d29411c11a60ea7d15e2272bd467c48b8a8e95540158d31ed912f72760e759cb"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/csynth_design_size.xml",
+      "bytes": 6423,
+      "sha256": "d04f118b4032511e2bcf84b2adf64baa5ebc26036f11bec902f2d07b5d80982c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_csynth.rpt",
+      "bytes": 9866,
+      "sha256": "dff64fdf2011591996d68b950289df8726e73cba6d5630cb87b8fd820beaf5d3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_csynth.xml",
+      "bytes": 6845,
+      "sha256": "5d7c0de833a54de39b8f546c234fa3acf2a1285b07a9ed178088eb7017b946b6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.rpt",
+      "bytes": 9235,
+      "sha256": "4dfd785ac4d984bb0e9d0fd7c99e1a35d757a2ed6bdd7eb67a36c777858f81ec"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.xml",
+      "bytes": 5864,
+      "sha256": "62212d916f16c4404811bff65455eeff6533f146f70f450073000cb635894fde"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.rpt",
+      "bytes": 9192,
+      "sha256": "94c7e2c6a3d4fc6abc78bbf6eeea8e72714ed53bfe6daf8cebcc96e82bf36911"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.xml",
+      "bytes": 5838,
+      "sha256": "e6cc9c875b1848b1861c69324c99a997df558fde0ce700f47f3d60e1094c94fe"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_csynth.rpt",
+      "bytes": 9963,
+      "sha256": "ae6649f3ab194dc9cdf870e4b36d04bf4f909bdb03c5c523d40b1fc7733f062a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_csynth.xml",
+      "bytes": 6782,
+      "sha256": "d6060d089dc309e20e703e07b580e0cbc51ad71349a3fa29bc3ac3c3be2e8f54"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.rpt",
+      "bytes": 8044,
+      "sha256": "16d0bb0d2be6b73d5f4f971e70c16a0a04ee07a429db49417d218e8adbdb18fc"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.xml",
+      "bytes": 5682,
+      "sha256": "b2cf1ca813d6f0e0b96612e964886cece7712a40b9ee06112d316da9ecae512b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.rpt",
+      "bytes": 7992,
+      "sha256": "77b4e00355afe5e286e29106fe629ab19ab3c8decf05bc5a391fc2a215712b03"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.xml",
+      "bytes": 5656,
+      "sha256": "7efe27ad961b012ee8371f1425b079d500469a9c7584fda741135dc87e6990f9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_post_spike_aer_csynth.rpt",
+      "bytes": 16799,
+      "sha256": "6edef8f5aa77daa5877017988dd55885ca129448d6e92292666865991f158d29"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_post_spike_aer_csynth.xml",
+      "bytes": 12573,
+      "sha256": "025fc49b672b3e2b788d697b11ea8c25353deb55111edde9f070fae9859181a4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.rpt",
+      "bytes": 12480,
+      "sha256": "e49366686379aa27621357036a992b5fe4af287e0a5da4f1a21b8bd71922fd25"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.xml",
+      "bytes": 11409,
+      "sha256": "d157e8a21023b352dd92c2054e9dc52a5ee18eaf31c0513d5b9142a0ac82bd1b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_pre_spike_aer_csynth.rpt",
+      "bytes": 17336,
+      "sha256": "00d6f0128703b012d906838d32270b27dfbec4e960e1651a461b5a21fa93cd98"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_pre_spike_aer_csynth.xml",
+      "bytes": 12556,
+      "sha256": "718ac77a90906597ad57b6c5b1028ccd30d90cb1ac06ea96ba47214ea2ed46bd"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.rpt",
+      "bytes": 12190,
+      "sha256": "6caa78b4ef0b134bda800d53ab1d51f851ee32859bc078a8260ff5d6af7f8527"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.xml",
+      "bytes": 11351,
+      "sha256": "fadd8e4215a539b0016c640246710b1954e9a4ee94e6b494b2421b8a250003ed"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_csynth.rpt",
+      "bytes": 68434,
+      "sha256": "088899a8332367d19ebab2de6702d3279e48c63a7f6cd60c1d51ca47d40a6fc6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_csynth.xml",
+      "bytes": 26702,
+      "sha256": "1375274d395cd22522a286b3190ea23ffd297a2cf97ef6fdb2919926cd7cb416"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.rpt",
+      "bytes": 15706,
+      "sha256": "fe9225b28096121892a5bc272a470318e0d0228472122ea1fdee98ff6fc3e3f0"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.xml",
+      "bytes": 13778,
+      "sha256": "3b67a2d2c21ae9a5f1a8e4a0e22901929d4c0f2971702cfd892f8cbbe7167a23"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.rpt",
+      "bytes": 7291,
+      "sha256": "0879c2e8075eb08bcd6b5f5882a97f5049c8185e3bd54d5bb5f738811d6f6e16"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.xml",
+      "bytes": 4808,
+      "sha256": "aa942dccfdc71e2f38b06f932a8e00dc57a763245a0bad3bfff870868a65b861"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.rpt",
+      "bytes": 9886,
+      "sha256": "60cbe0ecc976b8ee9a79359adc64879aace5962c7ae7beb98ea39cea90bb4b9c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.xml",
+      "bytes": 10478,
+      "sha256": "dc8f3f96b96e5c0482b5dbfed59042ded20ad795dbda0eff5f81625d0a0cf2d2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.rpt",
+      "bytes": 7364,
+      "sha256": "588b2e588b2ed3d3a4c3ba2bba139bc96715586409c2dde34a7de6e88c0b6e31"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.xml",
+      "bytes": 5845,
+      "sha256": "ed4e2c6755257a7e1d8e6218db040736ca2bdd89833db652cea80832da756685"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.rpt",
+      "bytes": 7577,
+      "sha256": "a48ea6e5783386cbb2347a5059078fd8b8aee78e9f7ea42659c72eb49ce9995d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.xml",
+      "bytes": 6022,
+      "sha256": "7c416f12d74198650ad0010d5cd9f89d8ebb8b810dfb73edc8da72783d319e59"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.rpt",
+      "bytes": 7306,
+      "sha256": "d5542d1ffa0acef4ce12daa43b9760a7315539d132956d1668db43ed625f66fd"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.xml",
+      "bytes": 5789,
+      "sha256": "7cda0467bd047f66cc2bda9df76249247167f333f9778ef08a61a0ca459deb71"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.rpt",
+      "bytes": 8082,
+      "sha256": "c09be6d6d2626258129f003888f715c9c370f40bd366be085732ddb5f940387c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/baseline/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.xml",
+      "bytes": 5006,
+      "sha256": "9b91419163bcc7368dd1f62c1c88ffed25d4164ece58e068ef52a2bca5d7ed24"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/apply_rstdp_reward_csynth.rpt",
+      "bytes": 17379,
+      "sha256": "cc3e819672c03f549fe9f604c260ac0e1234b1fa45abbbd3964408e5691c800b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/apply_rstdp_reward_csynth.xml",
+      "bytes": 12496,
+      "sha256": "9ca776e99f218402800473b8a159d25bcd7c2ef80ed945ab29fd90898496638b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.rpt",
+      "bytes": 12205,
+      "sha256": "169dd40513d3c2615e58df2c8bfbee07ed6176a6b679e1ca66206db499d44bdc"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.xml",
+      "bytes": 11389,
+      "sha256": "86e901342f4b42b9af0359fb4e27a9f8ccb6082b6468b5fc319353f71ed75dee"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/csynth.rpt",
+      "bytes": 92632,
+      "sha256": "d2f274935c813eb6c8a2467ea8f7960282debcafb250de32dce2f8256992cfb6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/csynth.xml",
+      "bytes": 301423,
+      "sha256": "a0fc44d6008082954a2d3f75af37aade51c3310aed958a25f14148b3175c4676"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/csynth_design_size.rpt",
+      "bytes": 8731,
+      "sha256": "01f0e125d61e6b3869c8c6bb9b3042784b15e15e1d5a855bf15c39d7fc72bd2a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/csynth_design_size.xml",
+      "bytes": 6419,
+      "sha256": "4189b812b0c4dfd10884c3fc3eabe484e7ee5d8b2f37cc8eb5d62f0bb9934d4d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_csynth.rpt",
+      "bytes": 9865,
+      "sha256": "8c831e7058672b085f1c33e2c40109aa5b7382de0eef123a6586f29b8546b0e8"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_csynth.xml",
+      "bytes": 6844,
+      "sha256": "a9e87e602e58418a825204b094922bb01f0487a919b9e89eb1d86c93090bdde9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.rpt",
+      "bytes": 9234,
+      "sha256": "a3b7d4182aa7738ecbce2368f8c3fce009166474f2d00444865e7e33460d178f"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.xml",
+      "bytes": 5862,
+      "sha256": "1b5e36e0f3b0f3cd842b4094adf2ae012758e07d965a1a682d1bc521031ce6b4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.rpt",
+      "bytes": 9191,
+      "sha256": "deb7243ffdd96d346a5fbe1dafe05d0f46cb33e36dc8d892c66807658d008d47"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.xml",
+      "bytes": 5836,
+      "sha256": "854a7da848d89344e463c3c89f9c5d538bfa751305a6d2eb1d2c1bdd676641d2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_csynth.rpt",
+      "bytes": 9962,
+      "sha256": "6a0836f8137336f663b8764b7d1bd1e885f0e6f9d4f3b18efc26b4ebba8533c1"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_csynth.xml",
+      "bytes": 6781,
+      "sha256": "df6b5b396fb78fce7a6a573770babceefe41f27ad25b812b616d69a408d2067a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.rpt",
+      "bytes": 8043,
+      "sha256": "1be805b2f7f7cd66fb77a89c238d86acc9356c66eaf38601e6419993082e21da"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.xml",
+      "bytes": 5680,
+      "sha256": "c016ceb80c8d339d8f18902076e3ac5f27888b5e84ee13917947140595e61bdf"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.rpt",
+      "bytes": 7991,
+      "sha256": "720581fe8488594b66e70dc66b968dfa25195d911215fdb901b93dd7782bc4ed"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.xml",
+      "bytes": 5654,
+      "sha256": "b6001fe88f6be935fd0632c831642338ac3d82c5dcb5e6b51fa5002ba6bfb846"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_post_spike_aer_csynth.rpt",
+      "bytes": 16798,
+      "sha256": "6f3b84bac0d4a523e6be668e5e9efc2438a9815b6b3f83664909c9351f200b12"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_post_spike_aer_csynth.xml",
+      "bytes": 12571,
+      "sha256": "f3c094af49d60a9a8c351ea3807b2bf84d881ec5c702c5d53c0fb19bfa940572"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.rpt",
+      "bytes": 12479,
+      "sha256": "f00aa9044cad89bc8223b9a4df9d676c40cff88c3e1a19df9203cc71caa186c3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.xml",
+      "bytes": 11407,
+      "sha256": "b4ac205f6591d8010a6a9408e9c23f3a727810c42b8082ed229d7fb5c6010fff"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_pre_spike_aer_csynth.rpt",
+      "bytes": 17335,
+      "sha256": "1e0f184c398054800ea4061f19ef25a7544bff0407204487a413a913c105831c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_pre_spike_aer_csynth.xml",
+      "bytes": 12554,
+      "sha256": "de52551c026d1c249c276e0334de5f07bc46ff7493f4a74ee20f5ef0da596ee6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.rpt",
+      "bytes": 12189,
+      "sha256": "61f36c655206839108bceac9eb8066bf3f143d68730728910b31caa12de9d262"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.xml",
+      "bytes": 11349,
+      "sha256": "e852349709eb606cc1cd9c80437a5ca55537532d940eabb7b0de645039ce554c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_csynth.rpt",
+      "bytes": 68920,
+      "sha256": "bb40d2c2abd12ae8bf77ba801445a996bd27093a5565307c63acb9e794d5c053"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_csynth.xml",
+      "bytes": 26700,
+      "sha256": "ade4108c6d51e7126c0e66bea590a1c7b71be49eeb41cdc89f42dc71b50a9202"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.rpt",
+      "bytes": 20123,
+      "sha256": "d054ad3af60efa49441924424c89e5d1b3ef0b25645c9c1c53714a968c1254c8"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.xml",
+      "bytes": 14339,
+      "sha256": "7d76c83a385954eb1818628e09614da62486b240cd8f60d5f0f96a73bad4a67a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.rpt",
+      "bytes": 7290,
+      "sha256": "1b4bac9cd22909a46cc470c960d0c51998fdf9952bc97ec773d4349dac780a05"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.xml",
+      "bytes": 4806,
+      "sha256": "cd54042f6d4eec657c724513172d7683bbe3d8847229bf19e97da9002b7bfb23"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.rpt",
+      "bytes": 9885,
+      "sha256": "a53e8b05c3cf276023077b910170688cde8bb902081ef8fe7d769477209feac9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.xml",
+      "bytes": 10476,
+      "sha256": "163d41f3b273dfa8cf39b688cd1f3eac97d926e5dd9b7e38c085e21f0a7c2cd9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.rpt",
+      "bytes": 7363,
+      "sha256": "5f8a893dc726cf225a385f75f0d7aa6d9e58d8de9729a7851459d763d055e2ce"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.xml",
+      "bytes": 5843,
+      "sha256": "18f7889a7cfa64d7d714f26308bc5bf88fea30b77e0b51594d81b31c46e2aaf6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.rpt",
+      "bytes": 7576,
+      "sha256": "71f7566b209fd7db6ebb5195f995b0e9e1693a237e0752fa5d48bd9ca4515ef3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.xml",
+      "bytes": 6020,
+      "sha256": "b9bd6c10446555571cc3cee339ed12420652732bb87cfee20ef825fd95138803"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.rpt",
+      "bytes": 7305,
+      "sha256": "b311952eea9d381087c40b4fbd50eeeef1c538e8c4c762a14840438c3cc477ac"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.xml",
+      "bytes": 5787,
+      "sha256": "8aa5d26051a5cf6a32da64fadfc7a1e3b15f7c90a97e4e3d0a1c647b0bc2364b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.rpt",
+      "bytes": 8081,
+      "sha256": "45899ceb8473a62e4cb6dae74bb8e3440cd39baac8f967b64eff71f74e10ba1c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.xml",
+      "bytes": 5004,
+      "sha256": "ba9b89fdf9141214619af2b73e15c699e17e567c76e98b0c0268e0ac2f05f9c6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/apply_rstdp_reward_csynth.rpt",
+      "bytes": 17389,
+      "sha256": "93df3cfd91c2824fe605e5b72abb3748abfeb30ff1e7863a4bc9d65994f50962"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/apply_rstdp_reward_csynth.xml",
+      "bytes": 12526,
+      "sha256": "51bfe3059250514973a7a54e38468b52856c9ace13416d27737a1062942ec15c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.rpt",
+      "bytes": 12215,
+      "sha256": "d639cd178f283671995ede566a2ea9887f9233072943fe3be19b872fd9171d16"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.xml",
+      "bytes": 11409,
+      "sha256": "4ed732509836c64f4836823fef01e5ac279f961c0a614b0ff278d7ba5196d913"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/csynth.rpt",
+      "bytes": 9436,
+      "sha256": "bd48fa7047ebf73493d9270dce4e408c72917f7bd15de0bac09d005b5920f5b4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt",
+      "bytes": 8731,
+      "sha256": "63804d6cea022b3183c411243eb2e0bc562e9ab00e4dae0ee0861f0e6c7d1617"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.xml",
+      "bytes": 6426,
+      "sha256": "edc6473a4a0e6c6196a33a933c3f931030dd9be5b3746d9a4b509c4671796091"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_csynth.rpt",
+      "bytes": 9875,
+      "sha256": "7247db4c8382c70c839673b5e2c5000dc4daebca60c7cb99fc0d25ffa244e645"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_csynth.xml",
+      "bytes": 6854,
+      "sha256": "603e15ce86fd37a0ddcfe40fdaccf18eede9fbcbb181752fbb7adeda4b9b3617"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.rpt",
+      "bytes": 9244,
+      "sha256": "a381e9a8cfe6e299531b3a8e87c62d64c064f1cbcc01625335a9c595cbb177b4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.xml",
+      "bytes": 5882,
+      "sha256": "2466014da490f7ac05510bf48794f638d919fd48fe4c2d5c03ee6b0534d3d31c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.rpt",
+      "bytes": 9201,
+      "sha256": "3646a9f441c965d6f9ac7a2bd959699f37babb73d8de88d97235aa8024eb45c0"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.xml",
+      "bytes": 5856,
+      "sha256": "57ed0d5940dee2ebdd5c720a4eecdbf268243ff22ab17a5ba2fa7c4114b7a40b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_csynth.rpt",
+      "bytes": 9972,
+      "sha256": "9095d3f5271c35838ec6dc5ccc9fd79064079443378b4d8eb273595e486389be"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_csynth.xml",
+      "bytes": 6791,
+      "sha256": "60311391325ff0f474698d693cdcf1dfdd0de97db82343425459ee9aa6907a4d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.rpt",
+      "bytes": 8053,
+      "sha256": "1de87760c00e16cef88a6a282f0492b8091d1353dbcb061745a155c5b641c4f7"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.xml",
+      "bytes": 5700,
+      "sha256": "8572cda3028ca662d4f51bf7f81cff812102ecdc518bb199741d004653b21aaf"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.rpt",
+      "bytes": 8001,
+      "sha256": "1a376e9ebc076c6e14cf89869a86724039d5d3b34dc2baa2b83d40253ef3350b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.xml",
+      "bytes": 5674,
+      "sha256": "b3ffc140a064c719d54b958355d0024237fe873a00bc4450fe78d62f0fe2d1e1"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_post_spike_aer_csynth.rpt",
+      "bytes": 16808,
+      "sha256": "27599c819ec47a8806d8c2a3b49636b241ec400eef38030919c2a82283955b44"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_post_spike_aer_csynth.xml",
+      "bytes": 12591,
+      "sha256": "48cd359711db0ce42613093efa171cb9d09afcd84d27da44bd7c02d0dda97e48"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.rpt",
+      "bytes": 12489,
+      "sha256": "63aecb7c14f5f500d98e6864cdc021cbf07870052d08bb4e6934c2578a60f4de"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.xml",
+      "bytes": 11427,
+      "sha256": "c4426393d97b27feb60e936fb1331496a91b6bf276517594226e291dc953ea1d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_pre_spike_aer_csynth.rpt",
+      "bytes": 17345,
+      "sha256": "61d1ac3e4723cde239925e8186ccb195bc4f7bba45ae2cb2f9a60da62d750977"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_pre_spike_aer_csynth.xml",
+      "bytes": 12574,
+      "sha256": "ee8968ff73665328a66f814a89598eccac3538123db40cddd2d6fe3f320c3c32"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.rpt",
+      "bytes": 12199,
+      "sha256": "8c78f673e58109a2672641a8b377357891f88e657dacaa19319f70a3e40f7653"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.xml",
+      "bytes": 11369,
+      "sha256": "e33615c255da2b0c00ca5fd7c1c84f98991f02bc33671f54e9b418cb6c551b3c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_csynth.rpt",
+      "bytes": 68930,
+      "sha256": "b762de3e7eef64f4580a620bc3d34b15b953db341a4e0ae30a37c5aa31161ef3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_csynth.xml",
+      "bytes": 26720,
+      "sha256": "86208afe6a9b0978f057612a5d0745ac4814919da46a744a780a44b10cef0e27"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.rpt",
+      "bytes": 20133,
+      "sha256": "db2fe39d71d281dd97bd901f1e702fd6d45009a090b086665c34dd79a578a097"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.xml",
+      "bytes": 14399,
+      "sha256": "4ff06e0544b12c45c1f5ea2276cd124ade85aaf73cc5fe75bcb87723de05a89a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.rpt",
+      "bytes": 7300,
+      "sha256": "12a8e27241515d4cb110e7a6222c2f69201cd1769a8d072c79ed46cc39a2044b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.xml",
+      "bytes": 4826,
+      "sha256": "8a2f2aa10fa590fd36505c680ed71857608b1421c763ff58e090d548ab865cd1"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.rpt",
+      "bytes": 9895,
+      "sha256": "0be04d4785bb071d02bf4391d6b559d516537f891ee882555a3bf3fdd95c80a7"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.xml",
+      "bytes": 10496,
+      "sha256": "782b07dbbb678caa45b55e15b1c586e6ffaa9f332b8095122989e31cf3dc36af"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.rpt",
+      "bytes": 7373,
+      "sha256": "5dfdc6ac32c8c9996619b5e8c17c055e03f2a5f431535df99cd369400f8148bc"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.xml",
+      "bytes": 5863,
+      "sha256": "3deeb81ae0b1d03fd23f2658d0ffcac0a5db8ee245c9b8000fa35785d04ec7ed"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.rpt",
+      "bytes": 7586,
+      "sha256": "e065a46b3a3ee28e07a8130104ae952602f4ae17854a3ee4e99f9a960224a8c9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.xml",
+      "bytes": 6040,
+      "sha256": "17d3740b8bcc2fa915e04b39459bb95c6a2434b0263ca32d3bacc6486d63b690"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.rpt",
+      "bytes": 7315,
+      "sha256": "35152b1b4868758061ebdb6c39fbc85280e50ae655eb4c518d3f9ee0848b6fd8"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.xml",
+      "bytes": 5807,
+      "sha256": "1cdaa83477a718c0e38e39c85a9c5c20dfbd75694c8bc302d91adf2dbedb3b52"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.rpt",
+      "bytes": 8091,
+      "sha256": "e01285b8b1ace033e37eccb09120400c1374f24869f07e9605e9010a01ab4a12"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll2_partition/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.xml",
+      "bytes": 5024,
+      "sha256": "73a68792fc23fc79a7d4922c0a98b8a17adcc9e349c4c39c1a41389625aca317"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/apply_rstdp_reward_csynth.rpt",
+      "bytes": 17379,
+      "sha256": "f586a1337076d55f8b048847d820c1fb404198a34b000c6617e13787a6ed3113"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/apply_rstdp_reward_csynth.xml",
+      "bytes": 12496,
+      "sha256": "048875af863a2862d9bcdd70cdf5b9de5bb9d025f6861403a48dd01b14ad2a60"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.rpt",
+      "bytes": 12205,
+      "sha256": "b40b26cc574426288aff3ea924bd0128679ffd1f7fdc7852714520ee8c98b565"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.xml",
+      "bytes": 11389,
+      "sha256": "ed7acbf3ff53b4d1953c65af8a4a0520f2730bd9c4358c4883ab06ccb05a59ec"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/csynth.rpt",
+      "bytes": 94772,
+      "sha256": "b6bca09cf06fc8f2e9418be3c2e54a8176a55a4267547306852dd2218a02e802"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/csynth.xml",
+      "bytes": 306696,
+      "sha256": "7eb22ef764db73f241e940fea654b24dc8dd71bbd7cd315271f2eefd9a4b76f9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/csynth_design_size.rpt",
+      "bytes": 8731,
+      "sha256": "627ab45a3b9bded20f0e604a466062974338eb9ed960a6bcf1af48b13c5582cd"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/csynth_design_size.xml",
+      "bytes": 6422,
+      "sha256": "a3f2e5ea37d1f5dc38f96430e9ffdd511ce37d093f482954f73db8832d7c3707"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_csynth.rpt",
+      "bytes": 9865,
+      "sha256": "52a772d9b13f8e379fe691fe7e503680437c700cab00ce8537aada8e68ddbb86"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_csynth.xml",
+      "bytes": 6844,
+      "sha256": "63d857a324b60ae5b5f2699aa9b6edd1adfa8b6570264691c82f68f6a363cb5a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.rpt",
+      "bytes": 9234,
+      "sha256": "1dcc75c0f27f738d36cb20057af78b8762f663df01e46e36e41a9f45b8b96c4e"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.xml",
+      "bytes": 5862,
+      "sha256": "18d79e5795beefdf053bb463169a71737ea1865771ab35396030f8606348d090"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.rpt",
+      "bytes": 9191,
+      "sha256": "86cbdee0ae6784b64682344b54fac0a7b3f2b532e6876c5a098628c508b9cfec"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.xml",
+      "bytes": 5836,
+      "sha256": "da93a87e9cfe7ae511520eb83d98e55549145113f48a35137593b8957956393b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_csynth.rpt",
+      "bytes": 9962,
+      "sha256": "12dda8634d60072af4f025c564ab4de2de64c5bd0f3fd83cfcf1f1df87b052ca"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_csynth.xml",
+      "bytes": 6781,
+      "sha256": "155a0628fae19d5033c093b07361940a76d5c204107d1cf4ffb85511457e6bdf"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.rpt",
+      "bytes": 8043,
+      "sha256": "0504c3b2c25825f89d317398ee13b4e45251e9b6070cd5ef769d51e9c5fb5e28"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.xml",
+      "bytes": 5680,
+      "sha256": "6d527bfcb3006832c16dc5085aac1b948d857cfa51ad7bb005fb064c27aae873"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.rpt",
+      "bytes": 7991,
+      "sha256": "dc8b822dbd4a8afd891a63374c7d36d9d03bbe3d248627183d973e28c77b59e2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.xml",
+      "bytes": 5654,
+      "sha256": "4d224127ef86dbf63181d83a8f714cdf6925e28a460b5c2a04f0f15476120ff4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_post_spike_aer_csynth.rpt",
+      "bytes": 16798,
+      "sha256": "21b11af7e0b8a65512b819699b0b917e029b2c2fcc688f95eaa0bce497424ed6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_post_spike_aer_csynth.xml",
+      "bytes": 12571,
+      "sha256": "2ced30b271449fe322c1bb18075319865444266161a54f2aa3db2cacac9656b0"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.rpt",
+      "bytes": 12479,
+      "sha256": "acde3465be6c911d9f2cda91828055b5c688865d77c024e64a30a4bef35518b5"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.xml",
+      "bytes": 11407,
+      "sha256": "4a86986774604c0eb9c0a1cf3120e5061e9b0981edddf4a0f32a779c216ca9f6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_pre_spike_aer_csynth.rpt",
+      "bytes": 17335,
+      "sha256": "32852a2011130ee3babc55b8419d9435b52e72a0e54fceaee26989608d5ab589"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_pre_spike_aer_csynth.xml",
+      "bytes": 12554,
+      "sha256": "83e07e09f2c3d263fc8acbc8f210caa1e6ca45bda54e7b06d9c8e165b258aed4"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.rpt",
+      "bytes": 12189,
+      "sha256": "91c9f1397a0c63f9a80dc12d410560a53b269c0ddc87c896fe964d48cbe48dec"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.xml",
+      "bytes": 11349,
+      "sha256": "7dc7f948d2611760a5a5c90b5e1a1ed79b2c154e4f9b567a178673cf2a00f91e"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_csynth.rpt",
+      "bytes": 69116,
+      "sha256": "1d8e237624746b7f97c758605fc1fe8d413aa5966843bdd99f108a6e16e5d22b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_csynth.xml",
+      "bytes": 26701,
+      "sha256": "cb69c0a8958cbe4f217ba52fce34c75a4c870edbfe94be4e4e1984bc00db9771"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.rpt",
+      "bytes": 26564,
+      "sha256": "62ddcf19d8021f0b22fb4833eddb6ab2799cdb34c674dc8c7972e962de14f6cc"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.xml",
+      "bytes": 16476,
+      "sha256": "032f8019ed03b91f291976170b43795b8f9e015c689c558d890ad005179a3350"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.rpt",
+      "bytes": 7290,
+      "sha256": "b3d50b9a189f235922569a1444b64f99b6ca10c455f5fbd708a9b49670f8225c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.xml",
+      "bytes": 4806,
+      "sha256": "ce7cfe35ed6bfb44fe94ae2d3ce4cd9889b2fa48e0b7dfad2b7a1bf4d1ccb087"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.rpt",
+      "bytes": 9885,
+      "sha256": "607d8ae6ee947e3c3274eb4279b76448b0c23e7b0de40d05955931baa4789e80"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.xml",
+      "bytes": 10476,
+      "sha256": "95c5488c5dd1255f818e9cfabb331794b9817d45ae43d7e61bb45dd2f1086eae"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.rpt",
+      "bytes": 7363,
+      "sha256": "fea47248b2a74c706a8923fe77f0901f34f43f5b0b16bde5af8c60873ec379f2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.xml",
+      "bytes": 5843,
+      "sha256": "7574222fc1134180aa3e9d837296eba3235700b8ab05f4f71b55c48cc0c0430a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.rpt",
+      "bytes": 7576,
+      "sha256": "2f99fb20d524753dbf3edd3ccbbf7b6a058fd4763d2d68526ddf9c3478366b94"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.xml",
+      "bytes": 6020,
+      "sha256": "8be03daaf915f60b1b6e4ce8e4a64b01c4a0e7c986edc19d02740386fd6960ca"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.rpt",
+      "bytes": 7305,
+      "sha256": "620da99dc499bc5caa0af56e891173b68dd6469b1e1dbe43493694fa120ab0db"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.xml",
+      "bytes": 5787,
+      "sha256": "14d8795b15bbcd82390373502aec1c0d6c158fb2229244d5226b9d9d3deac037"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.rpt",
+      "bytes": 8081,
+      "sha256": "94edf3ddfb02bd8af5f31e276b4e7020912bb5083bfd2e2308830ebc59964739"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.xml",
+      "bytes": 5004,
+      "sha256": "4be5aaf74a90622ef3009e2e83c9486622cea71a0129c0fec2050f60a6b71037"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/apply_rstdp_reward_csynth.rpt",
+      "bytes": 17389,
+      "sha256": "c3d39385b919fc777326c746a16f1f0c9244149266d994568109d19e4aaf7283"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/apply_rstdp_reward_csynth.xml",
+      "bytes": 12526,
+      "sha256": "1255b7d970f2c29f7588201049d933413b9e2c9857cdb94f21bf3209755fb614"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.rpt",
+      "bytes": 12215,
+      "sha256": "2c4c6b14a403dcfc876418c3faaf36bec46454abb3fe76773c642b6bc982851f"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/apply_rstdp_reward_Pipeline_RSTDP_INNER_csynth.xml",
+      "bytes": 11409,
+      "sha256": "d21f4057318c9b12af4667fabb5da22e78c47e45c26fcf1d54fed5808e498061"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/csynth.rpt",
+      "bytes": 9480,
+      "sha256": "f22ea07f089f652bd878e222b45b5adcfa5a6a8f6341730644a420b4e09afa61"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/csynth_design_size.rpt",
+      "bytes": 8731,
+      "sha256": "9e121e001358602dff38bd98eba2c3785d414f2e409ba5e52dc4726630892261"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/csynth_design_size.xml",
+      "bytes": 6422,
+      "sha256": "13b127d160e1eaac00c3613dbb467894ddc961d34c735933b22c70cb6ffb8353"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_csynth.rpt",
+      "bytes": 9875,
+      "sha256": "144e88d0e86fbcc47075f9fbd02066b02e2f1b62e5758f3d61ef793eaf2a2a7a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_csynth.xml",
+      "bytes": 6854,
+      "sha256": "9208974c69ad572e88fdf86ac73bd4e9a5aef9c718055c5b5e27586375cb9141"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.rpt",
+      "bytes": 9244,
+      "sha256": "9bcc8974b1deafa4e07d77f449f0aee91b91e0b26d2e71ca56e841f493ecfdce"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_POST_TRACE_csynth.xml",
+      "bytes": 5882,
+      "sha256": "e933468d4dec59c7e7026ae5bf68dbd5f716f81d7c4205980008a3cbe0f630b0"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.rpt",
+      "bytes": 9201,
+      "sha256": "d301c289ba9867161abd8c6f9a06bca62303de99c1cc893c6776c5c48068e0e3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_all_traces_Pipeline_DECAY_PRE_TRACE_csynth.xml",
+      "bytes": 5856,
+      "sha256": "e3786b42152bc78e97fd7db08420e132ed61305bac444cbd7f2ef363d9b2616d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_csynth.rpt",
+      "bytes": 9972,
+      "sha256": "cbdaa65811fb0bc75a2362b0920ddb194b98f1ab1268d02d84825dbf6dbfe03b"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_csynth.xml",
+      "bytes": 6791,
+      "sha256": "4dabe3c3c4f8b1938fe9701bc93deff026367d6187c393e04bbd70b8576ad65d"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.rpt",
+      "bytes": 8053,
+      "sha256": "ae56d9853bb86299b4fc2485808b5f6fdd997df18f08767a1efddca772895edf"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_POST_csynth.xml",
+      "bytes": 5700,
+      "sha256": "55aae110a9be4dfa81e3cf666d2ba1690a91eb0f035c68f6ef0afb757b8c984e"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.rpt",
+      "bytes": 8001,
+      "sha256": "db80a88b4d559e32419f4ff6cbceaebed8cf0839972b06fa772d0dbe14d83ecb"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/decay_eligibility_traces_Pipeline_DECAY_PRE_csynth.xml",
+      "bytes": 5674,
+      "sha256": "bc249b82ceb51f3d3cfffceab57cf634c4e8a570a1a3cb43f7acab552185cf97"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_post_spike_aer_csynth.rpt",
+      "bytes": 16808,
+      "sha256": "224a3e7782dca123ba282ff8e2be947dddb4a606a5b5035f2737ec4d3635f180"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_post_spike_aer_csynth.xml",
+      "bytes": 12591,
+      "sha256": "559b4c87bfddd8edb85d86764514b8f3daeb01f0dcfcc542186dd4b51c31e0b7"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.rpt",
+      "bytes": 12489,
+      "sha256": "ac9449eee35633c51914fc6074d90e39b3bb301d1af3c673d9e143f7aba192bc"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_post_spike_aer_Pipeline_LTP_LOOP_csynth.xml",
+      "bytes": 11427,
+      "sha256": "b0880fa9f1683c245471880ed5c326dcdb67646523e53359fcbf51927f8f928c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_pre_spike_aer_csynth.rpt",
+      "bytes": 17345,
+      "sha256": "64b5bffb56d779f28371655f0d2630b66a47711cf0a7610917431a2b5bc69d8a"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_pre_spike_aer_csynth.xml",
+      "bytes": 12574,
+      "sha256": "50b884f0076f2827d5908dda826ab0d0a325eeb2b00fbf7b2a59894f4692cbc5"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.rpt",
+      "bytes": 12199,
+      "sha256": "07a5b5a6dcd8fb5a3b4056f5d7816eaee8effa3fe0506e18a0eabb5c78c48495"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/process_pre_spike_aer_Pipeline_LTD_LOOP_csynth.xml",
+      "bytes": 11369,
+      "sha256": "4a36118d133698f2e4eaed921cdd14f3937985baf2221467db9f7c981a4211e1"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_csynth.rpt",
+      "bytes": 70794,
+      "sha256": "7deda086285f7a33d69346ce16e6d395799c175e0cf5afe1911f7d3ab5669044"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_csynth.xml",
+      "bytes": 26721,
+      "sha256": "4063d3c5375f636d1f485c59bb4de31666d527f877c0f9ac5269ee1bab7540b2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.rpt",
+      "bytes": 27059,
+      "sha256": "aabe267080292bed0f91ed016472573d565a4a8bb3b42a09c39edbabda0b1ae3"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_ENCODER_LOOP_csynth.xml",
+      "bytes": 19938,
+      "sha256": "39c961b0b83f94c4a24d72e474072e77db13a6d57a698d2938cedbad5430c9a8"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.rpt",
+      "bytes": 7300,
+      "sha256": "c8fcc232ae09995ba77f9b6bb3c48d0761f8fd6ffab42e3fe8a8aee473a0569f"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_INIT_WEIGHT_csynth.xml",
+      "bytes": 4826,
+      "sha256": "9ed8f26315f7fa0f416b30423fd05de825a264ce3fb2e414ec792c43eee0f239"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.rpt",
+      "bytes": 9895,
+      "sha256": "5c7798782486099c5bbd52714376248886280c5c45d32a9c6029fe06459878c6"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_LOAD_FRAME_csynth.xml",
+      "bytes": 10496,
+      "sha256": "095c3ff3675328809cfee142e745b2d62efdd5528a824f6291475104fa94f315"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.rpt",
+      "bytes": 7373,
+      "sha256": "195a87d2c69b9123774c2eda7ce19caf3656e6d076d960066ba1c23f7fcedba9"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ELIG_csynth.xml",
+      "bytes": 5863,
+      "sha256": "0b57c33b908399ff691dd2053bac3780aef4107e369071249537c9026df54791"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.rpt",
+      "bytes": 8530,
+      "sha256": "87512292bc034e8da711320fc83addaa243fdcddd101fe9ee09f870a4849b0c5"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_ENCODER_csynth.xml",
+      "bytes": 8276,
+      "sha256": "b3343eef95cdf512eb0c7086898ff335a9cf6bd604247390761355c198ed3dae"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.rpt",
+      "bytes": 7315,
+      "sha256": "adda711879a9af8bd6348339e64dec9be3860d7a4dbef700b31091c52091343c"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_RESET_TRACES_csynth.xml",
+      "bytes": 5807,
+      "sha256": "f35d703f949f17fde7317a5040a90dd68a79f2c9a5e83de255cf3c010a140b09"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.rpt",
+      "bytes": 8091,
+      "sha256": "0e9c1eeb1951edaca89cb26ec0caee0dd131bafd85e08296e632847b5131d300"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/hls_output_encoder_sweep/unroll4_partition/solution1/syn/report/snn_top_hls_Pipeline_WEIGHT_SUM_csynth.xml",
+      "bytes": 5024,
+      "sha256": "16c54883b23d1ef07cb6fa6ab0072b15f735d43f264de4acfccb182dd9ebfb67"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/include/snn_top_hls.h",
+      "bytes": 9683,
+      "sha256": "3f1e6d5081890b8299eb6e27d17171c189bfd281f9ba0c0766417b429246e9c2"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/scripts/synth_hls_2024_encoder_unroll.tcl",
+      "bytes": 239,
+      "sha256": "edbe544df3409c7b4de7c5fc7a9c047f417522d6cba1bb6087d4e1e015194519"
+    },
+    {
+      "path": "encoder_optimization/hardware/hls/src/snn_top_hls.cpp",
+      "bytes": 37162,
+      "sha256": "9443564be12d2b12b54815a86cba91608dd28dd25aee769fe2e12bcc8773950a"
+    },
+    {
+      "path": "encoder_optimization/hardware/scripts/run_hls_encoder_mnist_xsim.tcl",
+      "bytes": 4770,
+      "sha256": "345102b9e0eec2a22185f5d8ee6cedaf583faaa6825d86e0eb35130a0ed4ba2e"
+    },
+    {
+      "path": "encoder_optimization/LICENSE",
+      "bytes": 1088,
+      "sha256": "049d2c3e1116f6ece7e27c5d73acfe007ac08732136c1f6f3143d848ac56476f"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_mnist_benchmark.json",
+      "bytes": 3995,
+      "sha256": "69812743eec0e1a8318b2e815ab95a532644f303930adb76b03f31280315d812"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_mnist_benchmark.md",
+      "bytes": 1426,
+      "sha256": "f62f4ed229afcec4407f2a08cd3af855dfb14f65457da90cd33a869794dbaab3"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_sweep_baseline.log",
+      "bytes": 71082,
+      "sha256": "b49dabff4a98c62caff5473ebb293722741321d0b9095aa23d6933987063d141"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_sweep_unroll2.log",
+      "bytes": 74952,
+      "sha256": "199571b66655adc0fae29cb1e3c8230d370eb3c7101c04992842f30fdb50ec4d"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_sweep_unroll2_partition.log",
+      "bytes": 76801,
+      "sha256": "9c24f00a31f93b4fcaa14820bac68309a4d89a681443e269419d06c00cae447b"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_sweep_unroll4.log",
+      "bytes": 79204,
+      "sha256": "523c4a20bfbbc7b93bda978c3f387d393c406947363d1e3ff46e3289666d43f8"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_sweep_unroll4_partition.log",
+      "bytes": 81019,
+      "sha256": "ca4031f6cce80aed174252bc37086432292f6af91e874ae841bd47d69d20bc7a"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_unroll_partition_sweep.csv",
+      "bytes": 953,
+      "sha256": "2ef7ec8c6bc7654ed8784fb6deda927898df23c2f58204a9e5fdec07f49ea52c"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_unroll_partition_sweep.json",
+      "bytes": 10347,
+      "sha256": "6e4cfc78c1ae394c58fe35bde28ea7533e1f35f23daa37ebf62d8d3bb1954e34"
+    },
+    {
+      "path": "encoder_optimization/outputs/hls_encoder_unroll_partition_sweep.md",
+      "bytes": 4734,
+      "sha256": "aaa901a62cbef6be26ed997c601022910b376fb01879aaa4d60d543b94157d2e"
+    },
+    {
+      "path": "encoder_optimization/outputs/python_encoder_baseline_results.csv",
+      "bytes": 660,
+      "sha256": "ab96723349fd9d75225fc1d15f2f495fed1932dccfff10129e2561cbd16e324c"
+    },
+    {
+      "path": "encoder_optimization/outputs/python_encoder_baseline_results.json",
+      "bytes": 3859,
+      "sha256": "a044f054f3d62418c3465d007f9ea244f3ca8ac2b8ebe22bd425ca6f2c591b93"
+    },
+    {
+      "path": "encoder_optimization/outputs/python_encoder_baseline_results.md",
+      "bytes": 1094,
+      "sha256": "c49225277b2b7866911f8a75bd0fb4cc1268ebbb6caafcacd2ad2b31fe6dc320"
+    },
+    {
+      "path": "encoder_optimization/README.md",
+      "bytes": 2258,
+      "sha256": "becdba3e4f6b4161a1cd7d59e2feaea2ca94b08f0fd491760435d32dbfd5cf01"
+    },
+    {
+      "path": "encoder_optimization/requirements.txt",
+      "bytes": 652,
+      "sha256": "3b797facaac329393eb82323b0e158636f3117f19bd297f43250589a8c4ccf41"
+    },
+    {
+      "path": "encoder_optimization/software/python/benchmark_python_encoder_baseline.py",
+      "bytes": 8595,
+      "sha256": "d0fd0cdff088ab7ffd84db09f223cfb03a44f9f41e54a4ea68943fd9753e78b6"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/t10k-images-idx3-ubyte",
+      "bytes": 7840016,
+      "sha256": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/t10k-images-idx3-ubyte.gz",
+      "bytes": 1648877,
+      "sha256": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/t10k-labels-idx1-ubyte",
+      "bytes": 10008,
+      "sha256": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/t10k-labels-idx1-ubyte.gz",
+      "bytes": 4542,
+      "sha256": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/train-images-idx3-ubyte",
+      "bytes": 47040016,
+      "sha256": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/train-images-idx3-ubyte.gz",
+      "bytes": 9912422,
+      "sha256": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/train-labels-idx1-ubyte",
+      "bytes": 60008,
+      "sha256": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+    },
+    {
+      "path": "encoder_optimization/software/python/data/MNIST/raw/train-labels-idx1-ubyte.gz",
+      "bytes": 28881,
+      "sha256": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+    },
+    {
+      "path": "encoder_optimization/software/python/generate_hls_encoder_mnist_frames.py",
+      "bytes": 3649,
+      "sha256": "47161fa029762ff9a3c568c1db4c9fb6871eac81c33c23ec380997e588a9a875"
+    },
+    {
+      "path": "encoder_optimization/software/python/parse_hls_encoder_mnist_benchmark.py",
+      "bytes": 5956,
+      "sha256": "6464c72c8cc2386901f639d684892cf1bf002a514421b8e037f3ffa4b048bc5f"
+    },
+    {
+      "path": "encoder_optimization/software/python/run_hls_encoder_unroll_partition_sweep.py",
+      "bytes": 20271,
+      "sha256": "cb611f4897bb4003a815e9f479c2d7ba63e71d5686a690cf598fbee21413c83c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2698,
+      "sha256": "0c53cfa9a158e65b9f0c3045722b1600f5ef2adf6f31b5591da0863cf7c887b1"
+    },
+    {
+      "path": "thesis_assets/chapters/Chapter 3.pdf",
+      "bytes": 277371,
+      "sha256": "987fc87061fa5b2c9ce1125fbce38065da74401b2584b6ddabbcbd0d800bb313"
+    },
+    {
+      "path": "thesis_assets/chapters/Chapter 4.pdf",
+      "bytes": 496073,
+      "sha256": "c7a2fd4a9397699ba7566dc1c6b9480297b66299b2ab2e70de9d9745f0e498df"
+    },
+    {
+      "path": "thesis_assets/figures/baseline_modules_beginner_diagram.png",
+      "bytes": 170440,
+      "sha256": "bc5530c3bd9b007b6fa792b2b27631032af6523146583fde141c343b07008fa7"
+    },
+    {
+      "path": "thesis_assets/figures/baseline_modules_beginner_diagram.svg",
+      "bytes": 8396,
+      "sha256": "b317eb3a5bc975f12fb961f9df4678708ae3ba42c7d618acf555cb4ed1afa16e"
+    },
+    {
+      "path": "thesis_assets/figures/boardless_hls_rtl_snn_inference_overview.png",
+      "bytes": 1795215,
+      "sha256": "a1af1a5bf869c5abd7db9d626b0b9c68f018fc47091b3360a17995a6840f5b79"
+    },
+    {
+      "path": "thesis_assets/figures/delta_sigma_01_memory_scan.png",
+      "bytes": 1207284,
+      "sha256": "8ad1ee6d980a49ef558ff9bbbc5fbcb58ef2fc7445ef79743cb24957a5404abb"
+    },
+    {
+      "path": "thesis_assets/figures/delta_sigma_02_one_pixel_operation.png",
+      "bytes": 1019480,
+      "sha256": "481a2ee883ff3df3d054308a1b8924604eb7b5636c0efaac6b089ddc1165129a"
+    },
+    {
+      "path": "thesis_assets/figures/delta_sigma_03_pixel203_worked_trace.png",
+      "bytes": 1097247,
+      "sha256": "91784ae10c7d368ce440e4db7d80a10bba4cbda44e889ba75501583b1bd1f5ab"
+    },
+    {
+      "path": "thesis_assets/figures/delta_sigma_04_intensity_to_spikes.png",
+      "bytes": 1147588,
+      "sha256": "26bc5fb53370f0d226e5f03846497b0197c60ecbecf12e1738f08b3e0a13a3b7"
+    },
+    {
+      "path": "thesis_assets/figures/fpga_snn_beginner_architecture_corrected.png",
+      "bytes": 1464331,
+      "sha256": "27110975a8f30356e5b227955bd1719669731ae010e77f1f6d5f33a79f69d951"
+    },
+    {
+      "path": "thesis_assets/figures/hls_dense_784x100_weighted_projection.png",
+      "bytes": 1354104,
+      "sha256": "c1962c738479735b74bcd8c76454a16d1fa5bc81117f0e0d9c6aed7fbaaa6f6f"
+    },
+    {
+      "path": "thesis_assets/figures/hls_to_rtl_temporal_current_interface.png",
+      "bytes": 1173483,
+      "sha256": "441284db62f79623b9938571dd6ce71950016093899848099b73342d8f1f9e5e"
+    },
+    {
+      "path": "thesis_assets/figures/rtl_output_spike_return_digit_decoding.png",
+      "bytes": 1522342,
+      "sha256": "051e0c83493b685196f74950eb0da6372be2533cfcc7f607d9cf41c9e2c5bf9c"
+    },
+    {
+      "path": "thesis_assets/figures/rtl_spike_router_one_to_one_path.png",
+      "bytes": 1235522,
+      "sha256": "7285d08218794b7eca5845a5f2050f0fe20946ebc97de6bf42e209f25985d511"
+    },
+    {
+      "path": "thesis_assets/figures/rtl_temporal_lif_100_neuron_array.png",
+      "bytes": 1592525,
+      "sha256": "9e66087eef32c37a6b3523bb6933805f226e32f793ebad5c21a651ae0628ab95"
+    },
+    {
+      "path": "thesis_assets/figures/rtl_temporal_lif_wta_process.png",
+      "bytes": 1415569,
+      "sha256": "ef23b5f305c7d16762e3f630d19a3e2ffcbdea22e6d4ed8a263331a3ab55c60a"
+    }
+  ]
+}

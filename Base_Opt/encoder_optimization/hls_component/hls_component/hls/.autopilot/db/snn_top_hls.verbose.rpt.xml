@@ -1,0 +1,695 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'snn_top_hls'" level="0">
+<item name = "Date">Fri Jul 31 13:07:51 2026
+</item>
+<item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
+<item name = "Project">hls_component</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplus</item>
+<item name = "Target device">xck26-sfvc784-2LV-c</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 5.977 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">5, 564955081163, 50.000 ns, 5.6e+03 sec, 6, 564955081164, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_snn_top_hls_Pipeline_RESET_ELIG_fu_1414">snn_top_hls_Pipeline_RESET_ELIG, 4892, 4892, 48.920 us, 48.920 us, 4891, 4891, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_TRACES_fu_1422">snn_top_hls_Pipeline_RESET_TRACES, 4892, 4892, 48.920 us, 48.920 us, 4891, 4891, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_ENCODER_fu_1430">snn_top_hls_Pipeline_RESET_ENCODER, 786, 786, 7.860 us, 7.860 us, 785, 785, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_snn_top_hls_Pipeline_INIT_WEIGHT_fu_1438">snn_top_hls_Pipeline_INIT_WEIGHT, 843778, 843778, 8.438 ms, 8.438 ms, 843777, 843777, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_snn_top_hls_Pipeline_LOAD_FRAME_fu_1444">snn_top_hls_Pipeline_LOAD_FRAME, 2, 198, 20.000 ns, 1.980 us, 1, 197, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_decay_all_traces_fu_1466">decay_all_traces, 4895, 4895, 48.950 us, 48.950 us, 4895, 4895, no</column>
+<column name="grp_snn_top_hls_Pipeline_WEIGHT_SUM_fu_1475">snn_top_hls_Pipeline_WEIGHT_SUM, 68, 68, 0.680 us, 0.680 us, 65, 65, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_snn_top_hls_Pipeline_ENCODER_LOOP_fu_1482">snn_top_hls_Pipeline_ENCODER_LOOP, 788, 788, 7.880 us, 7.880 us, 786, 786, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_process_pre_spike_aer_fu_1507">process_pre_spike_aer, 26, 8370, 0.260 us, 83.700 us, 26, 8370, no</column>
+<column name="grp_process_post_spike_aer_fu_1547">process_post_spike_aer, 26, 98362, 0.260 us, 0.984 ms, 26, 98362, no</column>
+<column name="grp_apply_rstdp_reward_fu_1587">apply_rstdp_reward, 1, 8503321, 10.000 ns, 85.033 ms, 1, 8503321, no</column>
+<column name="grp_decay_eligibility_traces_fu_1627">decay_eligibility_traces, 4893, 4893, 48.930 us, 48.930 us, 4893, 4893, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- TIME_LOOP">0, 564954232215, 8 ~ 8620649, -, -, 0 ~ 65535, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, 1, -, -, -</column>
+<column name="Expression">-, -, 0, 1423, -</column>
+<column name="FIFO">3, -, 153, 45, -</column>
+<column name="Instance">0, 12, 3198, 5200, 0</column>
+<column name="Memory">208, -, 195, 2655, 0</column>
+<column name="Multiplexer">-, -, 0, 1775, -</column>
+<column name="Register">-, -, 1102, -, -</column>
+<specialColumn name="Available">288, 1248, 234240, 117120, 64</specialColumn>
+<specialColumn name="Utilization (%)">73, 1, 1, 9, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="grp_apply_rstdp_reward_fu_1587">apply_rstdp_reward, 0, 3, 692, 884, 0</column>
+<column name="ctrl_s_axi_U">ctrl_s_axi, 0, 0, 590, 1016, 0</column>
+<column name="grp_decay_all_traces_fu_1466">decay_all_traces, 0, 2, 246, 266, 0</column>
+<column name="grp_decay_eligibility_traces_fu_1627">decay_eligibility_traces, 0, 0, 62, 202, 0</column>
+<column name="grp_process_post_spike_aer_fu_1547">process_post_spike_aer, 0, 3, 379, 675, 0</column>
+<column name="grp_process_pre_spike_aer_fu_1507">process_pre_spike_aer, 0, 4, 829, 802, 0</column>
+<column name="grp_snn_top_hls_Pipeline_ENCODER_LOOP_fu_1482">snn_top_hls_Pipeline_ENCODER_LOOP, 0, 0, 299, 778, 0</column>
+<column name="grp_snn_top_hls_Pipeline_INIT_WEIGHT_fu_1438">snn_top_hls_Pipeline_INIT_WEIGHT, 0, 0, 23, 92, 0</column>
+<column name="grp_snn_top_hls_Pipeline_LOAD_FRAME_fu_1444">snn_top_hls_Pipeline_LOAD_FRAME, 0, 0, 10, 74, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_ELIG_fu_1414">snn_top_hls_Pipeline_RESET_ELIG, 0, 0, 15, 67, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_ENCODER_fu_1430">snn_top_hls_Pipeline_RESET_ENCODER, 0, 0, 12, 61, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_TRACES_fu_1422">snn_top_hls_Pipeline_RESET_TRACES, 0, 0, 15, 67, 0</column>
+<column name="grp_snn_top_hls_Pipeline_WEIGHT_SUM_fu_1475">snn_top_hls_Pipeline_WEIGHT_SUM, 0, 0, 26, 93, 0</column>
+<column name="sparsemux_17_7_3_1_1_U184">sparsemux_17_7_3_1_1, 0, 0, 0, 37, 0</column>
+<column name="sparsemux_19_8_4_1_1_U182">sparsemux_19_8_4_1_1, 0, 0, 0, 43, 0</column>
+<column name="sparsemux_19_8_4_1_1_U183">sparsemux_19_8_4_1_1, 0, 0, 0, 43, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+<column name="mac_muladd_14s_11ns_14s_24_4_1_U185">mac_muladd_14s_11ns_14s_24_4_1, i0 + i1 * i2</column>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="CONNECTION_TABLE_src_size_U">CONNECTION_TABLE_src_size_ROM_AUTO_1R, 0, 11, 2, 0, 8, 11, 1, 88</column>
+<column name="p_ZL13encoder_frame_0_U">p_ZL13encoder_frame_0_RAM_AUTO_1R1W, 1, 0, 0, 0, 392, 8, 1, 3136</column>
+<column name="p_ZL13encoder_frame_1_U">p_ZL13encoder_frame_0_RAM_AUTO_1R1W, 1, 0, 0, 0, 392, 8, 1, 3136</column>
+<column name="p_ZL17encoder_phase_acc_0_U">p_ZL17encoder_phase_acc_0_RAM_2P_LUTRAM_1R1W, 0, 32, 98, 0, 392, 16, 1, 6272</column>
+<column name="p_ZL17encoder_phase_acc_1_U">p_ZL17encoder_phase_acc_0_RAM_2P_LUTRAM_1R1W, 0, 32, 98, 0, 392, 16, 1, 6272</column>
+<column name="pre_eligibility_U">pre_eligibility_RAM_2P_LUTRAM_1R1W, 0, 16, 612, 0, 4890, 8, 1, 39120</column>
+<column name="post_eligibility_U">pre_eligibility_RAM_2P_LUTRAM_1R1W, 0, 16, 612, 0, 4890, 8, 1, 39120</column>
+<column name="pre_traces_U">pre_eligibility_RAM_2P_LUTRAM_1R1W, 0, 16, 612, 0, 4890, 8, 1, 39120</column>
+<column name="post_traces_U">pre_eligibility_RAM_2P_LUTRAM_1R1W, 0, 16, 612, 0, 4890, 8, 1, 39120</column>
+<column name="CONNECTION_TABLE_dst_id_start_U">process_pre_spike_aer_CONNECTION_TABLE_dst_id_start_ROM_AUTO_1R, 0, 13, 2, 0, 8, 13, 1, 104</column>
+<column name="CONNECTION_TABLE_dst_size_U">process_pre_spike_aer_CONNECTION_TABLE_dst_size_ROM_AUTO_1R, 0, 11, 2, 0, 8, 11, 1, 88</column>
+<column name="CONNECTION_TABLE_src_id_start_U">process_pre_spike_aer_CONNECTION_TABLE_src_id_start_ROM_AUTO_1R, 0, 12, 2, 0, 8, 12, 1, 96</column>
+<column name="CONNECTION_TABLE_weight_offset_U">process_pre_spike_aer_CONNECTION_TABLE_weight_offset_ROM_AUTO_1R, 0, 20, 3, 0, 8, 20, 1, 160</column>
+<column name="weight_memory_U">weight_memory_RAM_T2P_BRAM_3R2W, 206, 0, 0, 0, 843776, 4, 1, 3375104</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+<column name="encoder_spikes_fifo_U">3, 153, 0, -, 32, 41, 1312</column>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln1069_fu_3538_p2">+, 0, 0, 27, 20, 1</column>
+<column name="add_ln1081_fu_3594_p2">+, 0, 0, 39, 32, 1</column>
+<column name="add_ln406_1_fu_2855_p2">+, 0, 0, 31, 24, 24</column>
+<column name="add_ln950_fu_3322_p2">+, 0, 0, 39, 32, 1</column>
+<column name="grp_fu_1665_p2">+, 0, 0, 39, 32, 1</column>
+<column name="new_elig_1_fu_3436_p2">+, 0, 0, 16, 9, 6</column>
+<column name="new_elig_fu_3287_p2">+, 0, 0, 16, 9, 6</column>
+<column name="next_pos_fu_3510_p2">+, 0, 0, 23, 16, 1</column>
+<column name="t_2_fu_3137_p2">+, 0, 0, 23, 16, 1</column>
+<column name="local_dst_fu_2839_p2">-, 0, 0, 21, 14, 14</column>
+<column name="local_src_fu_2825_p2">-, 0, 0, 21, 14, 14</column>
+<column name="and_ln1030_fu_3471_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln1108_fu_3190_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_10_fu_2373_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_11_fu_2385_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_12_fu_2397_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_13_fu_2409_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_1_fu_2127_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_2_fu_2139_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_3_fu_2151_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_4_fu_2163_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_5_fu_2175_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_6_fu_2187_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_7_fu_2337_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_8_fu_2349_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_9_fu_2361_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln371_fu_2115_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_10_fu_2647_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_11_fu_2665_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_12_fu_2683_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_13_fu_2701_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_14_fu_2719_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_15_fu_2803_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_16_fu_2809_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_1_fu_2521_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_2_fu_2539_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_3_fu_2557_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_4_fu_2575_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_5_fu_2587_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_6_fu_2599_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_7_fu_2611_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_8_fu_2617_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_9_fu_2629_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln384_fu_2503_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln875_fu_2992_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln890_fu_3143_p2">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state10_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state12_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state14_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state16_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state17">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state18">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state20">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state21_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state25_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state3">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state30">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state3_on_subcall_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op258_call_state3">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op269_read_state3">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op444_call_state10">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op564_read_state15">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op611_write_state18">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op695_write_state30">and, 0, 0, 2, 1, 1</column>
+<column name="brmerge68_demorgan_fu_3059_p2">and, 0, 0, 2, 1, 1</column>
+<column name="chunk_last_1_fu_3527_p2">and, 0, 0, 2, 1, 1</column>
+<column name="not_brmerge71_fu_3100_p2">and, 0, 0, 2, 1, 1</column>
+<column name="stdp_active_fu_1845_p2">and, 0, 0, 2, 1, 1</column>
+<column name="tmp_2_nbreadreq_fu_958_p3">and, 0, 0, 2, 1, 0</column>
+<column name="tmp_3_nbreadreq_fu_965_p9">and, 0, 0, 2, 1, 0</column>
+<column name="tmp_4_nbreadreq_fu_888_p9">and, 0, 0, 2, 1, 0</column>
+<column name="tmp_nbreadreq_fu_822_p9">and, 0, 0, 2, 1, 0</column>
+<column name="checkpoint_mode_fu_1833_p2">icmp, 0, 0, 10, 2, 3</column>
+<column name="cmp_i_i_not_fu_3095_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="full_last_fu_3500_p2">icmp, 0, 0, 27, 20, 19</column>
+<column name="icmp_ln1061_fu_3516_p2">icmp, 0, 0, 23, 16, 16</column>
+<column name="icmp_ln1070_fu_3544_p2">icmp, 0, 0, 27, 20, 19</column>
+<column name="icmp_ln132_fu_2888_p2">icmp, 0, 0, 10, 3, 1</column>
+<column name="icmp_ln133_fu_2894_p2">icmp, 0, 0, 15, 8, 5</column>
+<column name="icmp_ln371_10_fu_2275_p2">icmp, 0, 0, 20, 13, 9</column>
+<column name="icmp_ln371_11_fu_2281_p2">icmp, 0, 0, 20, 13, 10</column>
+<column name="icmp_ln371_12_fu_2287_p2">icmp, 0, 0, 20, 13, 10</column>
+<column name="icmp_ln371_13_fu_2293_p2">icmp, 0, 0, 20, 13, 11</column>
+<column name="icmp_ln371_14_fu_2299_p2">icmp, 0, 0, 20, 13, 12</column>
+<column name="icmp_ln371_15_fu_2305_p2">icmp, 0, 0, 20, 13, 12</column>
+<column name="icmp_ln371_16_fu_2311_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln371_17_fu_2317_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln371_1_fu_2053_p2">icmp, 0, 0, 20, 13, 9</column>
+<column name="icmp_ln371_2_fu_2059_p2">icmp, 0, 0, 20, 13, 10</column>
+<column name="icmp_ln371_3_fu_2065_p2">icmp, 0, 0, 20, 13, 10</column>
+<column name="icmp_ln371_4_fu_2071_p2">icmp, 0, 0, 20, 13, 11</column>
+<column name="icmp_ln371_5_fu_2077_p2">icmp, 0, 0, 20, 13, 12</column>
+<column name="icmp_ln371_6_fu_2083_p2">icmp, 0, 0, 20, 13, 12</column>
+<column name="icmp_ln371_7_fu_2089_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln371_8_fu_2095_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln371_9_fu_2269_p2">icmp, 0, 0, 20, 13, 8</column>
+<column name="icmp_ln371_fu_2047_p2">icmp, 0, 0, 20, 13, 8</column>
+<column name="icmp_ln384_1_fu_2509_p2">icmp, 0, 0, 12, 5, 1</column>
+<column name="icmp_ln384_2_fu_2527_p2">icmp, 0, 0, 12, 5, 2</column>
+<column name="icmp_ln384_3_fu_2545_p2">icmp, 0, 0, 12, 5, 2</column>
+<column name="icmp_ln384_4_fu_2563_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln384_5_fu_2581_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln384_6_fu_2593_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln384_7_fu_2605_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln384_fu_2491_p2">icmp, 0, 0, 12, 5, 1</column>
+<column name="icmp_ln385_1_fu_2515_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln385_2_fu_2533_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln385_3_fu_2551_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln385_4_fu_2569_p2">icmp, 0, 0, 12, 5, 4</column>
+<column name="icmp_ln385_fu_2497_p2">icmp, 0, 0, 12, 5, 3</column>
+<column name="icmp_ln534_fu_3303_p2">icmp, 0, 0, 9, 2, 1</column>
+<column name="icmp_ln541_fu_3452_p2">icmp, 0, 0, 9, 2, 1</column>
+<column name="icmp_ln740_fu_1851_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln875_fu_2987_p2">icmp, 0, 0, 9, 2, 2</column>
+<column name="icmp_ln886_1_fu_3132_p2">icmp, 0, 0, 23, 16, 16</column>
+<column name="icmp_ln886_fu_3016_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="stdp_mode_fu_1839_p2">icmp, 0, 0, 9, 2, 1</column>
+<column name="ap_block_state15">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state2_on_subcall_done">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state32">or, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_328">or, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op579_call_state16">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge14_fu_3078_p2">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge60_fu_3031_p2">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge63_fu_3042_p2">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge65_fu_3053_p2">or, 0, 0, 2, 1, 1</column>
+<column name="brmerge69_fu_3069_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln1108_fu_3184_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln132_fu_2916_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_1_fu_2653_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_2_fu_2671_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_3_fu_2689_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_4_fu_2707_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_5_fu_2791_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_6_fu_2797_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln384_fu_2635_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln759_fu_1903_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln859_fu_2981_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln902_fu_3090_p2">or, 0, 0, 2, 1, 1</column>
+<column name="post_eligibility_we1">or, 0, 0, 2, 1, 1</column>
+<column name="pre_eligibility_we1">or, 0, 0, 2, 1, 1</column>
+<column name="w_pkt_last_fu_3532_p2">or, 0, 0, 2, 1, 1</column>
+<column name="weight_memory_we0">or, 0, 0, 2, 1, 1</column>
+<column name="dst_g_fu_2483_p3">select, 0, 0, 5, 1, 5</column>
+<column name="g_0_i23_i6_fu_2435_p18">select, 0, 0, 5, 1, 5</column>
+<column name="g_0_i_i8_fu_2213_p18">select, 0, 0, 5, 1, 5</column>
+<column name="select_ln1070_fu_3550_p3">select, 0, 0, 19, 1, 1</column>
+<column name="select_ln1073_fu_3564_p3">select, 0, 0, 16, 1, 1</column>
+<column name="select_ln132_1_fu_2908_p3">select, 0, 0, 5, 1, 3</column>
+<column name="select_ln132_fu_2922_p3">select, 0, 0, 4, 1, 4</column>
+<column name="select_ln534_fu_3313_p3">select, 0, 0, 8, 1, 7</column>
+<column name="select_ln541_fu_3462_p3">select, 0, 0, 8, 1, 7</column>
+<column name="src_g_fu_2261_p3">select, 0, 0, 5, 1, 5</column>
+<column name="time_steps_1_fu_1861_p3">select, 0, 0, 16, 1, 1</column>
+<column name="widx_fu_2860_p3">select, 0, 0, 24, 1, 24</column>
+<column name="brmerge68_fu_3063_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="chunk_last_fu_3521_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="learning_params_6_not_fu_3073_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="p_not59_fu_3021_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="p_not62_fu_3037_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="spike_in_ready_0_0_0_not_fu_3026_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="spike_out_valid_0_0_0_not_fu_3048_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln1013_fu_3415_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_10_fu_2367_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_11_fu_2379_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_12_fu_2391_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_13_fu_2403_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_1_fu_2121_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_2_fu_2133_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_3_fu_2145_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_4_fu_2157_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_5_fu_2169_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_6_fu_2181_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_7_fu_2331_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_8_fu_2343_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_9_fu_2355_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln371_fu_2109_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_1_fu_2641_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_2_fu_2659_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_3_fu_2677_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_4_fu_2695_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_5_fu_2713_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln384_fu_2623_p2">xor, 0, 0, 2, 2, 1</column>
+<column name="xor_ln759_fu_1897_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln859_fu_2976_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln902_fu_3084_p2">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="CONNECTION_TABLE_src_size_address0">20, 4, 3, 12</column>
+<column name="CONNECTION_TABLE_src_size_ce0">20, 4, 1, 4</column>
+<column name="ap_NS_fsm">152, 33, 1, 33</column>
+<column name="ap_phi_mux_empty_87_phi_fu_1382_p6">9, 2, 1, 2</column>
+<column name="ap_phi_mux_encoder_frame_loaded_loc_1_phi_fu_1327_p6">9, 2, 1, 2</column>
+<column name="ap_phi_mux_in_pkt_data_1_ph_phi_fu_1342_p4">14, 3, 21, 63</column>
+<column name="ap_phi_mux_storemerge_phi_fu_1407_p4">14, 3, 4, 12</column>
+<column name="ap_sig_allocacmp_first_spike_pending_load_2">9, 2, 1, 2</column>
+<column name="ap_sig_allocacmp_weight_sum_shadow_load">9, 2, 10, 20</column>
+<column name="checkpoint_chunk_pos">9, 2, 16, 32</column>
+<column name="checkpoint_idx">9, 2, 20, 40</column>
+<column name="conv3_i_i66025_reg_1363">9, 2, 11, 22</column>
+<column name="empty_83_fu_650">14, 3, 1, 3</column>
+<column name="empty_86_reg_1348">9, 2, 8, 16</column>
+<column name="encoder_frame_loaded_flag_1_reg_1292">9, 2, 1, 2</column>
+<column name="encoder_frame_loaded_loc_0_reg_1257">9, 2, 1, 2</column>
+<column name="encoder_frame_loaded_loc_1_reg_1323">14, 3, 1, 3</column>
+<column name="encoder_spike_counter_flag_1_reg_1268">9, 2, 1, 2</column>
+<column name="encoder_spike_counter_flag_2_fu_662">9, 2, 1, 2</column>
+<column name="encoder_spike_counter_loc_0_reg_1235">9, 2, 32, 64</column>
+<column name="encoder_spike_counter_loc_1_reg_1280">9, 2, 32, 64</column>
+<column name="encoder_spike_counter_loc_2_fu_654">9, 2, 32, 64</column>
+<column name="encoder_spike_counter_new_2_fu_658">9, 2, 32, 64</column>
+<column name="encoder_spikes_write">9, 2, 1, 2</column>
+<column name="first_spike_pending_id">9, 2, 11, 22</column>
+<column name="first_spike_pending_weight">9, 2, 8, 16</column>
+<column name="grp_load_fu_1652_p1">14, 3, 1, 3</column>
+<column name="last_mode_loc_0_reg_1246">9, 2, 2, 4</column>
+<column name="leak_rate_out">9, 2, 16, 32</column>
+<column name="learn_bridge_data">20, 4, 4, 16</column>
+<column name="learn_bridge_dst">20, 4, 7, 28</column>
+<column name="learn_bridge_dst_group">20, 4, 4, 16</column>
+<column name="learn_bridge_exc">20, 4, 1, 4</column>
+<column name="learn_bridge_group">20, 4, 4, 16</column>
+<column name="learn_bridge_is_inter">20, 4, 1, 4</column>
+<column name="learn_bridge_src">20, 4, 7, 28</column>
+<column name="learn_bridge_valid">20, 4, 1, 4</column>
+<column name="learn_weight_data">14, 3, 4, 12</column>
+<column name="learn_weight_data_preg">9, 2, 4, 8</column>
+<column name="learn_weight_dst">14, 3, 7, 21</column>
+<column name="learn_weight_dst_group">14, 3, 4, 12</column>
+<column name="learn_weight_dst_group_preg">9, 2, 4, 8</column>
+<column name="learn_weight_dst_preg">9, 2, 7, 14</column>
+<column name="learn_weight_exc">14, 3, 1, 3</column>
+<column name="learn_weight_exc_preg">9, 2, 1, 2</column>
+<column name="learn_weight_group">14, 3, 4, 12</column>
+<column name="learn_weight_group_preg">9, 2, 4, 8</column>
+<column name="learn_weight_is_inter">14, 3, 1, 3</column>
+<column name="learn_weight_is_inter_preg">9, 2, 1, 2</column>
+<column name="learn_weight_src">14, 3, 7, 21</column>
+<column name="learn_weight_src_preg">9, 2, 7, 14</column>
+<column name="learn_weight_valid">14, 3, 1, 3</column>
+<column name="learn_weight_valid_preg">9, 2, 1, 2</column>
+<column name="m_axis_spikes_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="m_axis_spikes_TDATA_int_regslice">14, 3, 32, 96</column>
+<column name="m_axis_weights_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="p_0_0_0152728_reg_1393">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_0_address0">14, 3, 9, 27</column>
+<column name="p_ZL13encoder_frame_0_ce0">14, 3, 1, 3</column>
+<column name="p_ZL13encoder_frame_0_ce1">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_0_we0">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_0_we1">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_1_address0">14, 3, 9, 27</column>
+<column name="p_ZL13encoder_frame_1_ce0">14, 3, 1, 3</column>
+<column name="p_ZL13encoder_frame_1_ce1">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_1_we0">9, 2, 1, 2</column>
+<column name="p_ZL13encoder_frame_1_we1">9, 2, 1, 2</column>
+<column name="p_ZL17encoder_phase_acc_0_address1">14, 3, 9, 27</column>
+<column name="p_ZL17encoder_phase_acc_0_ce0">9, 2, 1, 2</column>
+<column name="p_ZL17encoder_phase_acc_0_ce1">14, 3, 1, 3</column>
+<column name="p_ZL17encoder_phase_acc_0_d1">14, 3, 16, 48</column>
+<column name="p_ZL17encoder_phase_acc_0_we1">14, 3, 1, 3</column>
+<column name="p_ZL17encoder_phase_acc_1_address1">14, 3, 9, 27</column>
+<column name="p_ZL17encoder_phase_acc_1_ce0">9, 2, 1, 2</column>
+<column name="p_ZL17encoder_phase_acc_1_ce1">14, 3, 1, 3</column>
+<column name="p_ZL17encoder_phase_acc_1_d1">14, 3, 16, 48</column>
+<column name="p_ZL17encoder_phase_acc_1_we1">14, 3, 1, 3</column>
+<column name="post_eligibility_address0">14, 3, 13, 39</column>
+<column name="post_eligibility_address1">14, 3, 13, 39</column>
+<column name="post_eligibility_ce0">14, 3, 1, 3</column>
+<column name="post_eligibility_ce1">14, 3, 1, 3</column>
+<column name="post_eligibility_d1">14, 3, 8, 24</column>
+<column name="post_eligibility_we1">14, 3, 1, 3</column>
+<column name="post_traces_address0">20, 4, 13, 52</column>
+<column name="post_traces_address1">20, 4, 13, 52</column>
+<column name="post_traces_ce0">20, 4, 1, 4</column>
+<column name="post_traces_ce1">20, 4, 1, 4</column>
+<column name="post_traces_d1">20, 4, 8, 32</column>
+<column name="post_traces_we1">20, 4, 1, 4</column>
+<column name="pre_eligibility_address0">14, 3, 13, 39</column>
+<column name="pre_eligibility_address1">14, 3, 13, 39</column>
+<column name="pre_eligibility_ce0">14, 3, 1, 3</column>
+<column name="pre_eligibility_ce1">14, 3, 1, 3</column>
+<column name="pre_eligibility_d1">14, 3, 8, 24</column>
+<column name="pre_eligibility_we1">14, 3, 1, 3</column>
+<column name="pre_traces_address0">20, 4, 13, 52</column>
+<column name="pre_traces_address1">20, 4, 13, 52</column>
+<column name="pre_traces_ce0">20, 4, 1, 4</column>
+<column name="pre_traces_ce1">20, 4, 1, 4</column>
+<column name="pre_traces_d1">20, 4, 8, 32</column>
+<column name="pre_traces_we1">20, 4, 1, 4</column>
+<column name="s_axis_data_TREADY_int_regslice">9, 2, 1, 2</column>
+<column name="s_axis_spikes_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="s_axis_weights_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="snn_enable">9, 2, 1, 2</column>
+<column name="snn_reset">9, 2, 1, 2</column>
+<column name="spike_counter">9, 2, 32, 64</column>
+<column name="spike_in_neuron_id">9, 2, 11, 22</column>
+<column name="spike_in_valid">9, 2, 1, 2</column>
+<column name="spike_in_weight">9, 2, 8, 16</column>
+<column name="spike_out_ack_toggle">9, 2, 1, 2</column>
+<column name="spike_out_ready">9, 2, 1, 2</column>
+<column name="t_fu_646">9, 2, 16, 32</column>
+<column name="threshold_out">9, 2, 16, 32</column>
+<column name="timestamp">9, 2, 32, 64</column>
+<column name="update_counter">9, 2, 32, 64</column>
+<column name="weight_memory_address0">31, 6, 20, 120</column>
+<column name="weight_memory_address0_local">14, 3, 20, 60</column>
+<column name="weight_memory_address1">14, 3, 20, 60</column>
+<column name="weight_memory_ce0">31, 6, 1, 6</column>
+<column name="weight_memory_ce1">14, 3, 1, 3</column>
+<column name="weight_memory_d0">26, 5, 4, 20</column>
+<column name="weight_memory_we0">26, 5, 1, 5</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="CONNECTION_TABLE_weight_offset_load_reg_3974">20, 0, 20, 0</column>
+<column name="and_ln384_16_reg_3959">1, 0, 1, 0</column>
+<column name="ap_CS_fsm">32, 0, 32, 0</column>
+<column name="apply_reward_reg_3834">1, 0, 1, 0</column>
+<column name="brmerge14_reg_4127">1, 0, 1, 0</column>
+<column name="brmerge60_reg_4106">1, 0, 1, 0</column>
+<column name="brmerge63_reg_4110">1, 0, 1, 0</column>
+<column name="brmerge65_reg_4114">1, 0, 1, 0</column>
+<column name="brmerge68_reg_4118">1, 0, 1, 0</column>
+<column name="brmerge69_reg_4123">1, 0, 1, 0</column>
+<column name="checkpoint_chunk_pos">16, 0, 16, 0</column>
+<column name="checkpoint_chunk_words_reg_3856">16, 0, 16, 0</column>
+<column name="checkpoint_idx">20, 0, 20, 0</column>
+<column name="checkpoint_idx_load_reg_4253">20, 0, 20, 0</column>
+<column name="checkpoint_mode_reg_3868">1, 0, 1, 0</column>
+<column name="clear_counters_reg_3825">1, 0, 1, 0</column>
+<column name="col_reg_3929">13, 0, 13, 0</column>
+<column name="conv3_i_i66025_phi_fu_634">11, 0, 11, 0</column>
+<column name="conv3_i_i66025_reg_1363">11, 0, 11, 0</column>
+<column name="empty_83_fu_650">1, 0, 1, 0</column>
+<column name="empty_84_reg_4177">11, 0, 11, 0</column>
+<column name="empty_86_reg_1348">8, 0, 8, 0</column>
+<column name="empty_87_reg_1378">1, 0, 1, 0</column>
+<column name="enable_reg_3814">1, 0, 1, 0</column>
+<column name="encoder_config_default_weight_reg_3809">8, 0, 8, 0</column>
+<column name="encoder_config_delta_decay_reg_3799">16, 0, 16, 0</column>
+<column name="encoder_config_delta_threshold_reg_3794">16, 0, 16, 0</column>
+<column name="encoder_config_encoding_type_reg_3789">4, 0, 4, 0</column>
+<column name="encoder_config_num_channels_reg_3804">16, 0, 16, 0</column>
+<column name="encoder_enable_reg_3862">1, 0, 1, 0</column>
+<column name="encoder_frame_loaded">1, 0, 1, 0</column>
+<column name="encoder_frame_loaded_flag_1_reg_1292">1, 0, 1, 0</column>
+<column name="encoder_frame_loaded_loc_0_reg_1257">1, 0, 1, 0</column>
+<column name="encoder_frame_loaded_loc_1_reg_1323">1, 0, 1, 0</column>
+<column name="encoder_frame_loaded_new_1_reg_1307">1, 0, 1, 0</column>
+<column name="encoder_spike_counter">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_flag_0_reg_1222">1, 0, 1, 0</column>
+<column name="encoder_spike_counter_flag_1_reg_1268">1, 0, 1, 0</column>
+<column name="encoder_spike_counter_flag_2_fu_662">1, 0, 1, 0</column>
+<column name="encoder_spike_counter_flag_2_load_reg_4172">1, 0, 1, 0</column>
+<column name="encoder_spike_counter_loc_0_reg_1235">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_loc_1_reg_1280">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_loc_2_fu_654">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_loc_2_load_reg_4162">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_new_2_fu_658">32, 0, 32, 0</column>
+<column name="encoder_spike_counter_new_2_load_reg_4167">32, 0, 32, 0</column>
+<column name="first_spike_only_reg_3843">1, 0, 1, 0</column>
+<column name="first_spike_pending">1, 0, 1, 0</column>
+<column name="first_spike_pending_id">11, 0, 11, 0</column>
+<column name="first_spike_pending_load_1_reg_4217">1, 0, 1, 0</column>
+<column name="first_spike_pending_weight">8, 0, 8, 0</column>
+<column name="first_spike_sent">1, 0, 1, 0</column>
+<column name="grp_apply_rstdp_reward_fu_1587_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_decay_all_traces_fu_1466_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_decay_eligibility_traces_fu_1627_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_process_post_spike_aer_fu_1547_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_process_pre_spike_aer_fu_1507_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_ENCODER_LOOP_fu_1482_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_INIT_WEIGHT_fu_1438_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_LOAD_FRAME_fu_1444_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_ELIG_fu_1414_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_ENCODER_fu_1430_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_RESET_TRACES_fu_1422_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_snn_top_hls_Pipeline_WEIGHT_SUM_fu_1475_ap_start_reg">1, 0, 1, 0</column>
+<column name="icmp_ln886_reg_4102">1, 0, 1, 0</column>
+<column name="initialized">1, 0, 1, 0</column>
+<column name="initialized_load_reg_3897">1, 0, 1, 0</column>
+<column name="last_mode">2, 0, 2, 0</column>
+<column name="last_mode_loc_0_reg_1246">2, 0, 2, 0</column>
+<column name="leak_rate_out_preg">16, 0, 16, 0</column>
+<column name="leak_rate_reg_3892">16, 0, 16, 0</column>
+<column name="learn_bridge_data">4, 0, 4, 0</column>
+<column name="learn_bridge_dst">7, 0, 7, 0</column>
+<column name="learn_bridge_dst_group">4, 0, 4, 0</column>
+<column name="learn_bridge_exc">1, 0, 1, 0</column>
+<column name="learn_bridge_group">4, 0, 4, 0</column>
+<column name="learn_bridge_is_inter">1, 0, 1, 0</column>
+<column name="learn_bridge_src">7, 0, 7, 0</column>
+<column name="learn_bridge_valid">1, 0, 1, 0</column>
+<column name="learn_weight_data_preg">4, 0, 8, 4</column>
+<column name="learn_weight_dst_group_preg">4, 0, 4, 0</column>
+<column name="learn_weight_dst_preg">7, 0, 7, 0</column>
+<column name="learn_weight_exc_preg">1, 0, 1, 0</column>
+<column name="learn_weight_group_preg">4, 0, 4, 0</column>
+<column name="learn_weight_is_inter_preg">1, 0, 1, 0</column>
+<column name="learn_weight_ready_read_reg_3706">1, 0, 1, 0</column>
+<column name="learn_weight_src_preg">7, 0, 7, 0</column>
+<column name="learn_weight_valid_preg">1, 0, 1, 0</column>
+<column name="learning_params_a_minus_reg_3761">16, 0, 16, 0</column>
+<column name="learning_params_a_plus_reg_3756">16, 0, 16, 0</column>
+<column name="learning_params_learning_rate_reg_3766">16, 0, 16, 0</column>
+<column name="learning_params_reward_scale_reg_3784">16, 0, 16, 0</column>
+<column name="learning_params_rstdp_enable_reg_3772">1, 0, 1, 0</column>
+<column name="learning_params_trace_decay_cast1_reg_3779">8, 0, 8, 0</column>
+<column name="local_dst_reg_3969">14, 0, 14, 0</column>
+<column name="not_brmerge71_reg_4140">1, 0, 1, 0</column>
+<column name="op_mode_reg_3849">2, 0, 2, 0</column>
+<column name="or_ln759_reg_3910">1, 0, 1, 0</column>
+<column name="or_ln859_reg_4008">1, 0, 1, 0</column>
+<column name="or_ln902_reg_4136">1, 0, 1, 0</column>
+<column name="p_0_0_01500_phi_fu_630">1, 0, 1, 0</column>
+<column name="p_0_0_0152728_phi_fu_626">1, 0, 1, 0</column>
+<column name="p_0_0_0152728_reg_1393">1, 0, 1, 0</column>
+<column name="p_phi6_fu_622">1, 0, 1, 0</column>
+<column name="p_phi_fu_638">8, 0, 8, 0</column>
+<column name="post_eligibility_addr_reg_4096">11, 0, 13, 2</column>
+<column name="post_id_reg_4091">11, 0, 13, 2</column>
+<column name="pre_eligibility_addr_reg_4205">13, 0, 13, 0</column>
+<column name="pre_id_reg_4190">13, 0, 13, 0</column>
+<column name="reset_reg_3820">1, 0, 1, 0</column>
+<column name="reward_signal_read_reg_3738">8, 0, 8, 0</column>
+<column name="row_reg_3924">13, 0, 13, 0</column>
+<column name="snn_busy_read_reg_3696">1, 0, 1, 0</column>
+<column name="snn_enable_preg">1, 0, 1, 0</column>
+<column name="snn_ready_read_reg_3701">1, 0, 1, 0</column>
+<column name="snn_reset_preg">1, 0, 1, 0</column>
+<column name="spike_counter">32, 0, 32, 0</column>
+<column name="spike_in_neuron_id_preg">11, 0, 11, 0</column>
+<column name="spike_in_ready_read_reg_3733">1, 0, 1, 0</column>
+<column name="spike_in_valid_preg">1, 0, 1, 0</column>
+<column name="spike_in_weight_preg">8, 0, 8, 0</column>
+<column name="spike_out_ack_toggle">1, 0, 1, 0</column>
+<column name="spike_out_ack_toggle_load_reg_4211">1, 0, 1, 0</column>
+<column name="spike_out_neuron_id_read_reg_3720">11, 0, 11, 0</column>
+<column name="spike_out_ready_preg">1, 0, 1, 0</column>
+<column name="spike_out_valid_read_reg_3728">1, 0, 1, 0</column>
+<column name="spike_out_weight_read_reg_3714">8, 0, 8, 0</column>
+<column name="stdp_active_reg_3875">1, 0, 1, 0</column>
+<column name="storemerge_phi_fu_642">4, 0, 4, 0</column>
+<column name="t_2_reg_4148">16, 0, 16, 0</column>
+<column name="t_fu_646">16, 0, 16, 0</column>
+<column name="threshold_out_preg">16, 0, 16, 0</column>
+<column name="threshold_reg_3887">16, 0, 16, 0</column>
+<column name="time_steps_1_reg_3881">16, 0, 16, 0</column>
+<column name="timestamp">32, 0, 32, 0</column>
+<column name="tmp_2_reg_4182">1, 0, 1, 0</column>
+<column name="tmp_3_reg_4186">1, 0, 1, 0</column>
+<column name="tmp_4_reg_4012">1, 0, 1, 0</column>
+<column name="tmp_5_reg_4249">1, 0, 1, 0</column>
+<column name="tmp_s_reg_4221">1, 0, 1, 0</column>
+<column name="trunc_ln935_reg_4200">11, 0, 11, 0</column>
+<column name="update_counter">32, 0, 32, 0</column>
+<column name="w_pkt_data_reg_3918">32, 0, 32, 0</column>
+<column name="w_pkt_last_reg_4263">1, 0, 1, 0</column>
+<column name="weight_load_mode_reg_3839">1, 0, 1, 0</column>
+<column name="weight_read_mode_reg_3829">1, 0, 1, 0</column>
+<column name="weight_reg_4195">8, 0, 8, 0</column>
+<column name="weight_sum_shadow">10, 0, 10, 0</column>
+<column name="weight_val_reg_3934">8, 0, 8, 0</column>
+<column name="xor_ln1013_reg_4244">1, 0, 1, 0</column>
+<column name="xor_ln859_reg_4003">1, 0, 1, 0</column>
+<column name="xor_ln902_reg_4131">1, 0, 1, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="s_axi_ctrl_AWVALID">in, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_AWREADY">out, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_AWADDR">in, 8, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_WVALID">in, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_WREADY">out, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_WDATA">in, 32, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_WSTRB">in, 4, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_ARVALID">in, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_ARREADY">out, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_ARADDR">in, 8, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_RVALID">out, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_RREADY">in, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_RDATA">out, 32, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_RRESP">out, 2, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_BVALID">out, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_BREADY">in, 1, s_axi, ctrl, scalar</column>
+<column name="s_axi_ctrl_BRESP">out, 2, s_axi, ctrl, scalar</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, snn_top_hls, return value</column>
+<column name="ap_rst_n">in, 1, ap_ctrl_hs, snn_top_hls, return value</column>
+<column name="interrupt">out, 1, ap_ctrl_hs, snn_top_hls, return value</column>
+<column name="s_axis_spikes_TDATA">in, 32, axis, s_axis_spikes_V_data_V, pointer</column>
+<column name="s_axis_spikes_TVALID">in, 1, axis, s_axis_spikes_V_dest_V, pointer</column>
+<column name="s_axis_spikes_TREADY">out, 1, axis, s_axis_spikes_V_dest_V, pointer</column>
+<column name="s_axis_spikes_TDEST">in, 1, axis, s_axis_spikes_V_dest_V, pointer</column>
+<column name="s_axis_spikes_TKEEP">in, 4, axis, s_axis_spikes_V_keep_V, pointer</column>
+<column name="s_axis_spikes_TSTRB">in, 4, axis, s_axis_spikes_V_strb_V, pointer</column>
+<column name="s_axis_spikes_TUSER">in, 1, axis, s_axis_spikes_V_user_V, pointer</column>
+<column name="s_axis_spikes_TLAST">in, 1, axis, s_axis_spikes_V_last_V, pointer</column>
+<column name="s_axis_spikes_TID">in, 1, axis, s_axis_spikes_V_id_V, pointer</column>
+<column name="s_axis_data_TDATA">in, 32, axis, s_axis_data_V_data_V, pointer</column>
+<column name="s_axis_data_TVALID">in, 1, axis, s_axis_data_V_dest_V, pointer</column>
+<column name="s_axis_data_TREADY">out, 1, axis, s_axis_data_V_dest_V, pointer</column>
+<column name="s_axis_data_TDEST">in, 1, axis, s_axis_data_V_dest_V, pointer</column>
+<column name="s_axis_data_TKEEP">in, 4, axis, s_axis_data_V_keep_V, pointer</column>
+<column name="s_axis_data_TSTRB">in, 4, axis, s_axis_data_V_strb_V, pointer</column>
+<column name="s_axis_data_TUSER">in, 1, axis, s_axis_data_V_user_V, pointer</column>
+<column name="s_axis_data_TLAST">in, 1, axis, s_axis_data_V_last_V, pointer</column>
+<column name="s_axis_data_TID">in, 1, axis, s_axis_data_V_id_V, pointer</column>
+<column name="s_axis_weights_TDATA">in, 32, axis, s_axis_weights_V_data_V, pointer</column>
+<column name="s_axis_weights_TVALID">in, 1, axis, s_axis_weights_V_dest_V, pointer</column>
+<column name="s_axis_weights_TREADY">out, 1, axis, s_axis_weights_V_dest_V, pointer</column>
+<column name="s_axis_weights_TDEST">in, 1, axis, s_axis_weights_V_dest_V, pointer</column>
+<column name="s_axis_weights_TKEEP">in, 4, axis, s_axis_weights_V_keep_V, pointer</column>
+<column name="s_axis_weights_TSTRB">in, 4, axis, s_axis_weights_V_strb_V, pointer</column>
+<column name="s_axis_weights_TUSER">in, 1, axis, s_axis_weights_V_user_V, pointer</column>
+<column name="s_axis_weights_TLAST">in, 1, axis, s_axis_weights_V_last_V, pointer</column>
+<column name="s_axis_weights_TID">in, 1, axis, s_axis_weights_V_id_V, pointer</column>
+<column name="m_axis_spikes_TDATA">out, 32, axis, m_axis_spikes_V_data_V, pointer</column>
+<column name="m_axis_spikes_TVALID">out, 1, axis, m_axis_spikes_V_dest_V, pointer</column>
+<column name="m_axis_spikes_TREADY">in, 1, axis, m_axis_spikes_V_dest_V, pointer</column>
+<column name="m_axis_spikes_TDEST">out, 1, axis, m_axis_spikes_V_dest_V, pointer</column>
+<column name="m_axis_spikes_TKEEP">out, 4, axis, m_axis_spikes_V_keep_V, pointer</column>
+<column name="m_axis_spikes_TSTRB">out, 4, axis, m_axis_spikes_V_strb_V, pointer</column>
+<column name="m_axis_spikes_TUSER">out, 1, axis, m_axis_spikes_V_user_V, pointer</column>
+<column name="m_axis_spikes_TLAST">out, 1, axis, m_axis_spikes_V_last_V, pointer</column>
+<column name="m_axis_spikes_TID">out, 1, axis, m_axis_spikes_V_id_V, pointer</column>
+<column name="m_axis_weights_TDATA">out, 32, axis, m_axis_weights_V_data_V, pointer</column>
+<column name="m_axis_weights_TVALID">out, 1, axis, m_axis_weights_V_dest_V, pointer</column>
+<column name="m_axis_weights_TREADY">in, 1, axis, m_axis_weights_V_dest_V, pointer</column>
+<column name="m_axis_weights_TDEST">out, 1, axis, m_axis_weights_V_dest_V, pointer</column>
+<column name="m_axis_weights_TKEEP">out, 4, axis, m_axis_weights_V_keep_V, pointer</column>
+<column name="m_axis_weights_TSTRB">out, 4, axis, m_axis_weights_V_strb_V, pointer</column>
+<column name="m_axis_weights_TUSER">out, 1, axis, m_axis_weights_V_user_V, pointer</column>
+<column name="m_axis_weights_TLAST">out, 1, axis, m_axis_weights_V_last_V, pointer</column>
+<column name="m_axis_weights_TID">out, 1, axis, m_axis_weights_V_id_V, pointer</column>
+<column name="spike_in_valid">out, 1, ap_none, spike_in_valid, pointer</column>
+<column name="spike_in_neuron_id">out, 11, ap_none, spike_in_neuron_id, pointer</column>
+<column name="spike_in_weight">out, 8, ap_none, spike_in_weight, pointer</column>
+<column name="spike_in_ready">in, 1, ap_none, spike_in_ready, scalar</column>
+<column name="spike_out_valid">in, 1, ap_none, spike_out_valid, scalar</column>
+<column name="spike_out_neuron_id">in, 11, ap_none, spike_out_neuron_id, scalar</column>
+<column name="spike_out_weight">in, 8, ap_none, spike_out_weight, scalar</column>
+<column name="spike_out_ready">out, 1, ap_none, spike_out_ready, pointer</column>
+<column name="learn_weight_valid">out, 1, ap_none, learn_weight_valid, pointer</column>
+<column name="learn_weight_group">out, 4, ap_none, learn_weight_group, pointer</column>
+<column name="learn_weight_src">out, 7, ap_none, learn_weight_src, pointer</column>
+<column name="learn_weight_dst">out, 7, ap_none, learn_weight_dst, pointer</column>
+<column name="learn_weight_data">out, 8, ap_none, learn_weight_data, pointer</column>
+<column name="learn_weight_exc">out, 1, ap_none, learn_weight_exc, pointer</column>
+<column name="learn_weight_is_inter">out, 1, ap_none, learn_weight_is_inter, pointer</column>
+<column name="learn_weight_dst_group">out, 4, ap_none, learn_weight_dst_group, pointer</column>
+<column name="learn_weight_fanout_idx">out, 4, ap_none, learn_weight_fanout_idx, pointer</column>
+<column name="learn_weight_ready">in, 1, ap_none, learn_weight_ready, scalar</column>
+<column name="snn_enable">out, 1, ap_none, snn_enable, pointer</column>
+<column name="snn_reset">out, 1, ap_none, snn_reset, pointer</column>
+<column name="threshold_out">out, 16, ap_none, threshold_out, pointer</column>
+<column name="leak_rate_out">out, 16, ap_none, leak_rate_out, pointer</column>
+<column name="snn_ready">in, 1, ap_none, snn_ready, scalar</column>
+<column name="snn_busy">in, 1, ap_none, snn_busy, scalar</column>
+</table>
+</item>
+</section>
+</profile>

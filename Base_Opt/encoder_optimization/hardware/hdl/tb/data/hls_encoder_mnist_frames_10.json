@@ -1,0 +1,10 @@
+{
+  "images": 10,
+  "frame_words_per_image": 196,
+  "total_frame_words": 1960,
+  "frame_file": "C:\\Users\\96898\\Desktop\\Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA-hls-rtl-sim\\hardware\\hdl\\tb\\data\\hls_encoder_mnist_frames_10.mem",
+  "label_file": "C:\\Users\\96898\\Desktop\\Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA-hls-rtl-sim\\hardware\\hdl\\tb\\data\\hls_encoder_mnist_labels_10.mem",
+  "avg_pixels_ge_64": 109.2,
+  "avg_pixels_ge_96": 100.2,
+  "purpose": "raw MNIST frame stimulus for HLS encoder RTL benchmarking"
+}

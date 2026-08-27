@@ -1,0 +1,161 @@
+<ENTRY>
+{
+ "thisFile": "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_component\\hls_component.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "07/31/26 14:15:22",
+ "timestampMillis": "1785478522824",
+ "buildStep": {
+  "cmdId": "1bb30c8f-5138-431b-aa94-172b41bcf040",
+  "name": "vitis-run",
+  "logFile": "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_component\\logs\\hls_component.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_config.cfg --work_dir hls_component ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_config.cfg",
+   "--work_dir",
+   "hls_component"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/31/26 14:15:22",
+ "timestampMillis": "1785478522828",
+ "status": {
+  "cmdId": "1bb30c8f-5138-431b-aa94-172b41bcf040",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "07/31/26 14:15:36",
+ "timestampMillis": "1785478536817",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "snn_top_hls",
+     "file": "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_component\\snn_top_hls.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hardware\\hls\\src\\snn_top_hls.cpp",
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hardware\\hls\\include\\snn_params.h",
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hardware\\hls\\include\\snn_top_hls.h",
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\config\\generated\\snn_params.h",
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\config\\generated\\snn_params.py",
+     "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\config\\generated\\snn_params.vh"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "07/31/26 14:15:36",
+ "timestampMillis": "1785478536827",
+ "buildStep": {
+  "cmdId": "6b5de516-fa25-42bf-9751-84759ec36e58",
+  "name": "",
+  "logFile": "C:/Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component\\hls_component\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Users\\USER-PC\\Downloads\\Base_Opt\\Base_Opt\\encoder_optimization\\hls_component"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/31/26 14:15:36",
+ "timestampMillis": "1785478536829",
+ "status": {
+  "cmdId": "6b5de516-fa25-42bf-9751-84759ec36e58",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/31/26 14:16:14",
+ "timestampMillis": "1785478574785",
+ "status": {
+  "cmdId": "6b5de516-fa25-42bf-9751-84759ec36e58",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/31/26 14:16:15",
+ "timestampMillis": "1785478575149",
+ "status": {
+  "cmdId": "1bb30c8f-5138-431b-aa94-172b41bcf040",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "07/31/26 14:16:15",
+ "timestampMillis": "1785478575154",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "07/31/26 14:16:15",
+ "timestampMillis": "1785478575155",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

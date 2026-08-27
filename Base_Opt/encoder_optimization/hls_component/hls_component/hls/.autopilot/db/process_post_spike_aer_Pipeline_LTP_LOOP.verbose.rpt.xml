@@ -1,0 +1,191 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'process_post_spike_aer_Pipeline_LTP_LOOP'" level="0">
+<item name = "Date">Fri Jul 31 13:07:38 2026
+</item>
+<item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
+<item name = "Project">hls_component</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplus</item>
+<item name = "Target device">xck26-sfvc784-2LV-c</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 4.266 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">2355, 12291, 23.550 us, 0.123 ms, 2354, 12290, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- LTP_LOOP">2353, 12289, 14, 12, 1, 196 ~ 1024, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 236, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, 3, 0, 0, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 151, -</column>
+<column name="Register">-, -, 163, -, -</column>
+<specialColumn name="Available">288, 1248, 234240, 117120, 64</specialColumn>
+<specialColumn name="Utilization (%)">0, ~0, ~0, ~0, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="mul_12ns_16s_28_4_1_U92">mul_12ns_16s_28_4_1, 0, 1, 0, 0, 0</column>
+<column name="mul_12s_16s_28_4_1_U93">mul_12s_16s_28_4_1, 0, 1, 0, 0, 0</column>
+<column name="mul_4ns_8ns_12_3_1_U91">mul_4ns_8ns_12_3_1, 0, 1, 0, 0, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln353_fu_279_p2">+, 0, 0, 18, 11, 1</column>
+<column name="add_ln397_fu_409_p2">+, 0, 0, 29, 22, 22</column>
+<column name="pre_id_fu_289_p2">+, 0, 0, 20, 13, 13</column>
+<column name="w_fu_479_p2">+, 0, 0, 23, 16, 16</column>
+<column name="distance_fu_419_p2">-, 0, 0, 12, 3, 4</column>
+<column name="mag_3_fu_548_p2">-, 0, 0, 12, 1, 4</column>
+<column name="and_ln164_fu_328_p2">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln132_fu_495_p2">icmp, 0, 0, 20, 13, 1</column>
+<column name="icmp_ln133_fu_501_p2">icmp, 0, 0, 23, 16, 5</column>
+<column name="icmp_ln169_fu_343_p2">icmp, 0, 0, 9, 2, 1</column>
+<column name="icmp_ln353_fu_273_p2">icmp, 0, 0, 18, 11, 11</column>
+<column name="icmp_ln364_fu_313_p2">icmp, 0, 0, 15, 8, 1</column>
+<column name="learn_bridge_is_inter">icmp, 0, 0, 12, 4, 4</column>
+<column name="or_ln132_fu_519_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln169_fu_349_p2">or, 0, 0, 2, 1, 1</column>
+<column name="learn_bridge_data">select, 0, 0, 4, 1, 4</column>
+<column name="select_ln132_fu_511_p3">select, 0, 0, 5, 1, 3</column>
+<column name="updated_fu_525_p3">select, 0, 0, 4, 1, 4</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+<column name="learn_bridge_exc">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln164_fu_323_p2">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">65, 13, 1, 13</column>
+<column name="ap_done_int">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter0">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter0_reg">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="ap_sig_allocacmp_ii_1">9, 2, 11, 22</column>
+<column name="ii_fu_152">9, 2, 11, 22</column>
+<column name="learn_bridge_valid_o">9, 2, 1, 2</column>
+<column name="weight_memory_address0_local">14, 3, 20, 60</column>
+<column name="widx_fu_156">9, 2, 22, 44</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="CONNECTION_TABLE_dst_size_load_cast3_cast_reg_610">11, 0, 22, 11</column>
+<column name="ap_CS_fsm">12, 0, 12, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter0_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="current_w_reg_654">4, 0, 4, 0</column>
+<column name="icmp_ln353_reg_620">1, 0, 1, 0</column>
+<column name="icmp_ln364_reg_641">1, 0, 1, 0</column>
+<column name="ii_fu_152">11, 0, 11, 0</column>
+<column name="or_ln169_reg_650">1, 0, 1, 0</column>
+<column name="params_a_plus_val_cast_cast_reg_605">28, 0, 28, 0</column>
+<column name="params_learning_rate_val_cast_cast_reg_615">28, 0, 28, 0</column>
+<column name="pre_id_reg_624">13, 0, 13, 0</column>
+<column name="pre_trace_val_reg_636">8, 0, 8, 0</column>
+<column name="weight_memory_addr_reg_645">20, 0, 20, 0</column>
+<column name="widx_fu_156">22, 0, 22, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, process_post_spike_aer_Pipeline_LTP_LOOP, return value</column>
+<column name="sext_ln353">in, 21, ap_none, sext_ln353, scalar</column>
+<column name="CONNECTION_TABLE_src_size_load">in, 11, ap_none, CONNECTION_TABLE_src_size_load, scalar</column>
+<column name="CONNECTION_TABLE_dst_size_load_cast3">in, 11, ap_none, CONNECTION_TABLE_dst_size_load_cast3, scalar</column>
+<column name="zext_ln353">in, 12, ap_none, zext_ln353, scalar</column>
+<column name="params_a_plus_val_cast">in, 16, ap_none, params_a_plus_val_cast, scalar</column>
+<column name="params_learning_rate_val_cast">in, 16, ap_none, params_learning_rate_val_cast, scalar</column>
+<column name="learn_weight_ready">in, 1, ap_none, learn_weight_ready, scalar</column>
+<column name="post_id">in, 7, ap_none, post_id, scalar</column>
+<column name="dst_group">in, 4, ap_none, dst_group, scalar</column>
+<column name="pre_traces_address0">out, 13, ap_memory, pre_traces, array</column>
+<column name="pre_traces_ce0">out, 1, ap_memory, pre_traces, array</column>
+<column name="pre_traces_q0">in, 8, ap_memory, pre_traces, array</column>
+<column name="weight_memory_address0">out, 20, ap_memory, weight_memory, array</column>
+<column name="weight_memory_ce0">out, 1, ap_memory, weight_memory, array</column>
+<column name="weight_memory_we0">out, 1, ap_memory, weight_memory, array</column>
+<column name="weight_memory_d0">out, 4, ap_memory, weight_memory, array</column>
+<column name="weight_memory_q0">in, 4, ap_memory, weight_memory, array</column>
+<column name="learn_bridge_valid_i">in, 1, ap_ovld, learn_bridge_valid, pointer</column>
+<column name="learn_bridge_valid_o">out, 1, ap_ovld, learn_bridge_valid, pointer</column>
+<column name="learn_bridge_valid_o_ap_vld">out, 1, ap_ovld, learn_bridge_valid, pointer</column>
+<column name="learn_bridge_group">out, 4, ap_vld, learn_bridge_group, pointer</column>
+<column name="learn_bridge_group_ap_vld">out, 1, ap_vld, learn_bridge_group, pointer</column>
+<column name="learn_bridge_src">out, 7, ap_vld, learn_bridge_src, pointer</column>
+<column name="learn_bridge_src_ap_vld">out, 1, ap_vld, learn_bridge_src, pointer</column>
+<column name="learn_bridge_dst">out, 7, ap_vld, learn_bridge_dst, pointer</column>
+<column name="learn_bridge_dst_ap_vld">out, 1, ap_vld, learn_bridge_dst, pointer</column>
+<column name="learn_bridge_data">out, 4, ap_vld, learn_bridge_data, pointer</column>
+<column name="learn_bridge_data_ap_vld">out, 1, ap_vld, learn_bridge_data, pointer</column>
+<column name="learn_bridge_exc">out, 1, ap_vld, learn_bridge_exc, pointer</column>
+<column name="learn_bridge_exc_ap_vld">out, 1, ap_vld, learn_bridge_exc, pointer</column>
+<column name="learn_bridge_is_inter">out, 1, ap_vld, learn_bridge_is_inter, pointer</column>
+<column name="learn_bridge_is_inter_ap_vld">out, 1, ap_vld, learn_bridge_is_inter, pointer</column>
+<column name="learn_bridge_dst_group">out, 4, ap_vld, learn_bridge_dst_group, pointer</column>
+<column name="learn_bridge_dst_group_ap_vld">out, 1, ap_vld, learn_bridge_dst_group, pointer</column>
+</table>
+</item>
+</section>
+</profile>

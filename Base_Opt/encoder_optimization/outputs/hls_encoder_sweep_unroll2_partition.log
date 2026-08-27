@@ -1,0 +1,641 @@
+
+****** Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.1 (64-bit)
+  **** SW Build 5069499 on May 21 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Tue Jun  2 18:19:46 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source C:/Xilinx/Vitis_HLS/2024.1/scripts/vitis_hls/hls.tcl -notrace
+INFO: [HLS 200-10] For user '96898' on host 'laptop-k63vgfq9' (Windows NT_amd64 version 10.0) on Tue Jun 02 18:19:48 +0800 2026
+INFO: [HLS 200-10] In directory 'C:/Users/96898/Desktop/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA-unroll-array-partition/hardware/hls'
+WARNING: [HLS 200-2053] The vitis_hls executable is deprecated. Consider using vitis-run --mode hls --tcl
+Sourcing Tcl script 'encoder_sweep_sources\unroll2_partition\synth.tcl'
+INFO: [HLS 200-1510] Running: open_project -reset C:/hls_encoder_sweep/unroll2_partition 
+INFO: [HLS 200-10] Creating and opening project 'C:/hls_encoder_sweep/unroll2_partition'.
+INFO: [HLS 200-1510] Running: set_top snn_top_hls 
+INFO: [HLS 200-1510] Running: add_files C:/hls_encoder_sweep/unroll2_partition/src/snn_top_hls.cpp 
+INFO: [HLS 200-10] Adding design file 'C:/hls_encoder_sweep/unroll2_partition/src/snn_top_hls.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution -reset solution1 -flow_target vivado 
+INFO: [HLS 200-10] Creating and opening solution 'C:/hls_encoder_sweep/unroll2_partition/solution1'.
+INFO: [HLS 200-10] Cleaning up the solution database.
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.177 seconds; current allocated memory: 157.805 MB.
+INFO: [HLS 200-10] Analyzing design file 'unroll2_partition/src/snn_top_hls.cpp' ... 
+WARNING: [HLS 207-5292] unused parameter 'current_time' (unroll2_partition/src/snn_top_hls.cpp:238:17)
+WARNING: [HLS 207-5292] unused parameter 'current_time' (unroll2_partition/src/snn_top_hls.cpp:325:17)
+WARNING: [HLS 207-5292] unused parameter 'current_time' (unroll2_partition/src/snn_top_hls.cpp:414:17)
+WARNING: [HLS 207-5292] unused parameter 'params' (unroll2_partition/src/snn_top_hls.cpp:503:63)
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 10.946 seconds; current allocated memory: 162.348 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 18,421 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,858 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,369 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,352 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,348 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,395 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,287 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,291 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,367 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,442 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,439 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,423 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,328 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,325 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,234 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 1,278 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: C:/hls_encoder_sweep/unroll2_partition/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 214-131] Inlining function 'find_neuron_group(ap_uint<13>)' into 'weight_index(ap_uint<13>, ap_uint<13>)' (unroll2_partition/src/../include/snn_top_hls.h:396:14)
+INFO: [HLS 214-131] Inlining function 'find_connection(int, int)' into 'weight_index(ap_uint<13>, ap_uint<13>)' (unroll2_partition/src/../include/snn_top_hls.h:400:20)
+INFO: [HLS 214-131] Inlining function 'find_neuron_group(ap_uint<13>)' into 'weight_index(ap_uint<13>, ap_uint<13>)' (unroll2_partition/src/../include/snn_top_hls.h:397:17)
+INFO: [HLS 214-131] Inlining function 'encoder_write_axis_spike(int, ap_int<8>, ap_uint<32>, hls::stream<encoder_axis_word_t, 0>&, ap_uint<32>&)' into 'encoder_delta_sigma(int, ap_uint<8>, ap_uint<32>, encoder_config_t const&, hls::stream<encoder_axis_word_t, 0>&, ap_uint<32>&)' (unroll2_partition/src/snn_top_hls.cpp:78:9)
+INFO: [HLS 214-131] Inlining function 'encoder_delta_sigma(int, ap_uint<8>, ap_uint<32>, encoder_config_t const&, hls::stream<encoder_axis_word_t, 0>&, ap_uint<32>&)' into 'run_encoder_once(bool, encoder_config_t const&, ap_uint<32>, hls::stream<encoder_axis_word_t, 0>&, ap_uint<32>&)' (unroll2_partition/src/snn_top_hls.cpp:101:13)
+INFO: [HLS 214-131] Inlining function 'enqueue_learn_weight_update(ap_uint<13>, ap_uint<13>, ap_int<4>, learn_weight_bridge_t&, ap_uint<1>)' into 'process_pre_spike_aer(ap_uint<13>, ap_uint<16>, learning_params_t const&, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:302:17)
+INFO: [HLS 214-131] Inlining function 'clip_weight(ap_int<16>)' into 'process_pre_spike_aer(ap_uint<13>, ap_uint<16>, learning_params_t const&, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:300:43)
+INFO: [HLS 214-131] Inlining function 'enqueue_learn_weight_update(ap_uint<13>, ap_uint<13>, ap_int<4>, learn_weight_bridge_t&, ap_uint<1>)' into 'process_post_spike_aer(ap_uint<13>, ap_uint<16>, learning_params_t const&, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:389:17)
+INFO: [HLS 214-131] Inlining function 'clip_weight(ap_int<16>)' into 'process_post_spike_aer(ap_uint<13>, ap_uint<16>, learning_params_t const&, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:387:43)
+INFO: [HLS 214-131] Inlining function 'enqueue_learn_weight_update(ap_uint<13>, ap_uint<13>, ap_int<4>, learn_weight_bridge_t&, ap_uint<1>)' into 'apply_rstdp_reward(ap_int<8>, learning_params_t const&, ap_uint<16>, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:485:21)
+INFO: [HLS 214-131] Inlining function 'clip_weight(ap_int<16>)' into 'apply_rstdp_reward(ap_int<8>, learning_params_t const&, ap_uint<16>, learn_weight_bridge_t&, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:483:47)
+INFO: [HLS 214-131] Inlining function 'update_eligibility_on_post_spike(ap_uint<13>)' into 'snn_top_hls(ap_uint<32>, ap_uint<32>, ap_uint<32>, ap_uint<32>, learning_params_t, encoder_config_t, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, ap_int<8>, ap_uint<1>&, ap_uint<11>&, ap_int<8>&, ap_uint<1>, ap_uint<1>, ap_uint<11>, ap_int<8>, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<7>&, ap_uint<7>&, ap_uint<8>&, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<4>&, ap_uint<1>, ap_uint<1>&, ap_uint<1>&, ap_uint<16>&, ap_uint<16>&, ap_uint<1>, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:1023:21)
+INFO: [HLS 214-131] Inlining function 'update_eligibility_on_pre_spike(ap_uint<13>)' into 'snn_top_hls(ap_uint<32>, ap_uint<32>, ap_uint<32>, ap_uint<32>, learning_params_t, encoder_config_t, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, ap_int<8>, ap_uint<1>&, ap_uint<11>&, ap_int<8>&, ap_uint<1>, ap_uint<1>, ap_uint<11>, ap_int<8>, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<7>&, ap_uint<7>&, ap_uint<8>&, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<4>&, ap_uint<1>, ap_uint<1>&, ap_uint<1>&, ap_uint<16>&, ap_uint<16>&, ap_uint<1>, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:946:21)
+INFO: [HLS 214-131] Inlining function 'run_encoder_once(bool, encoder_config_t const&, ap_uint<32>, hls::stream<encoder_axis_word_t, 0>&, ap_uint<32>&)' into 'snn_top_hls(ap_uint<32>, ap_uint<32>, ap_uint<32>, ap_uint<32>, learning_params_t, encoder_config_t, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, ap_int<8>, ap_uint<1>&, ap_uint<11>&, ap_int<8>&, ap_uint<1>, ap_uint<1>, ap_uint<11>, ap_int<8>, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<7>&, ap_uint<7>&, ap_uint<8>&, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<4>&, ap_uint<1>, ap_uint<1>&, ap_uint<1>&, ap_uint<16>&, ap_uint<16>&, ap_uint<1>, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:903:13)
+INFO: [HLS 214-131] Inlining function 'clip_weight(ap_int<16>)' into 'snn_top_hls(ap_uint<32>, ap_uint<32>, ap_uint<32>, ap_uint<32>, learning_params_t, encoder_config_t, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, ap_int<8>, ap_uint<1>&, ap_uint<11>&, ap_int<8>&, ap_uint<1>, ap_uint<1>, ap_uint<11>, ap_int<8>, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<7>&, ap_uint<7>&, ap_uint<8>&, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<4>&, ap_uint<1>, ap_uint<1>&, ap_uint<1>&, ap_uint<16>&, ap_uint<16>&, ap_uint<1>, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:832:35)
+INFO: [HLS 214-131] Inlining function 'weight_index(ap_uint<13>, ap_uint<13>)' into 'snn_top_hls(ap_uint<32>, ap_uint<32>, ap_uint<32>, ap_uint<32>, learning_params_t, encoder_config_t, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, ap_uint<32>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 1ul, 1ul, (unsigned char)56, false>, 0>&, ap_int<8>, ap_uint<1>&, ap_uint<11>&, ap_int<8>&, ap_uint<1>, ap_uint<1>, ap_uint<11>, ap_int<8>, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<7>&, ap_uint<7>&, ap_uint<8>&, ap_uint<1>&, ap_uint<1>&, ap_uint<4>&, ap_uint<4>&, ap_uint<1>, ap_uint<1>&, ap_uint<1>&, ap_uint<16>&, ap_uint<16>&, ap_uint<1>, ap_uint<1>)' (unroll2_partition/src/snn_top_hls.cpp:829:20)
+INFO: [HLS 214-377] Adding 'encoder_frame' into disaggregation list because there's array-partition pragma applied on the struct field (unroll2_partition/src/snn_top_hls.cpp:698:9)
+INFO: [HLS 214-210] Disaggregating variable 'encoder_frame' (unroll2_partition/src/snn_top_hls.cpp:33:0)
+Resolution: For help on HLS 214-210 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=214-210.html
+INFO: [HLS 214-188] Unrolling loop 'ENCODER_LOOP' (unroll2_partition/src/snn_top_hls.cpp:93:19) in function 'snn_top_hls' partially with a factor of 2 (unroll2_partition/src/snn_top_hls.cpp:611:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_382_1' (unroll2_partition/src/../include/snn_top_hls.h:382:20) in function 'snn_top_hls' completely with a factor of 8 (unroll2_partition/src/snn_top_hls.cpp:611:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_369_1' (unroll2_partition/src/../include/snn_top_hls.h:369:20) in function 'snn_top_hls' completely with a factor of 9 (unroll2_partition/src/snn_top_hls.cpp:611:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL13encoder_frame': Cyclic partitioning with factor 2 on dimension 1. (unroll2_partition/src/snn_top_hls.cpp:33:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZL17encoder_phase_acc': Cyclic partitioning with factor 2 on dimension 1. (unroll2_partition/src/snn_top_hls.cpp:32:0)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'encoder_spikes' with compact=bit mode in 41-bits (unroll2_partition/src/snn_top_hls.cpp:880:38)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 12.262 seconds; current allocated memory: 164.047 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.005 seconds; current allocated memory: 164.051 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.286 seconds; current allocated memory: 171.766 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.388 seconds; current allocated memory: 176.734 MB.
+WARNING: [XFORM 203-561] Updating loop upper bound from 4096 to 1024 for loop 'LTD_LOOP' (unroll2_partition/src/snn_top_hls.cpp:268:9) in function 'process_pre_spike_aer'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 1024) < AVE (= 2053)) for loop 'LTD_LOOP' (unroll2_partition/src/snn_top_hls.cpp:268:9) in function 'process_pre_spike_aer'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 0 to 8 for loop 'LTD_CONN_LOOP' (unroll2_partition/src/snn_top_hls.cpp:255:29) in function 'process_pre_spike_aer'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 4096 to 1024 for loop 'LTP_LOOP' (unroll2_partition/src/snn_top_hls.cpp:355:9) in function 'process_post_spike_aer'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 10 to 196 for loop 'LTP_LOOP' (unroll2_partition/src/snn_top_hls.cpp:355:9) in function 'process_post_spike_aer'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 1024) < AVE (= 2053)) for loop 'LTP_LOOP' (unroll2_partition/src/snn_top_hls.cpp:355:9) in function 'process_post_spike_aer'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 0 to 8 for loop 'LTP_CONN_LOOP' (unroll2_partition/src/snn_top_hls.cpp:342:29) in function 'process_post_spike_aer'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 4096 to 1024 for loop 'RSTDP_INNER' (unroll2_partition/src/snn_top_hls.cpp:454:9) in function 'apply_rstdp_reward'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 1024) < AVE (= 2053)) for loop 'RSTDP_INNER' (unroll2_partition/src/snn_top_hls.cpp:454:9) in function 'apply_rstdp_reward'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 4096 to 1024 for loop 'RSTDP_OUTER' (unroll2_partition/src/snn_top_hls.cpp:443:9) in function 'apply_rstdp_reward'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 10 to 196 for loop 'RSTDP_OUTER' (unroll2_partition/src/snn_top_hls.cpp:443:9) in function 'apply_rstdp_reward'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 1024) < AVE (= 2053)) for loop 'RSTDP_OUTER' (unroll2_partition/src/snn_top_hls.cpp:443:9) in function 'apply_rstdp_reward'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 0 to 8 for loop 'RSTDP_CONN_LOOP' (unroll2_partition/src/snn_top_hls.cpp:437:31) in function 'apply_rstdp_reward'.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (unroll2_partition/src/snn_top_hls.cpp:1047:31) to (unroll2_partition/src/snn_top_hls.cpp:1078:9) in function 'snn_top_hls'... converting 5 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (unroll2_partition/src/snn_top_hls.cpp:824:46) to (unroll2_partition/src/snn_top_hls.cpp:830:13) in function 'snn_top_hls'... converting 29 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.216 seconds; current allocated memory: 203.520 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.788 seconds; current allocated memory: 367.711 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'snn_top_hls' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_RESET_ELIG' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'RESET_ELIG'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'RESET_ELIG'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.63 seconds; current allocated memory: 371.828 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.168 seconds; current allocated memory: 372.973 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_RESET_TRACES' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'RESET_TRACES'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'RESET_TRACES'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.227 seconds; current allocated memory: 373.074 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.126 seconds; current allocated memory: 373.141 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_RESET_ENCODER' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'RESET_ENCODER'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'RESET_ENCODER'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.168 seconds; current allocated memory: 373.535 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.122 seconds; current allocated memory: 373.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_INIT_WEIGHT' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'INIT_WEIGHT'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'INIT_WEIGHT'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.228 seconds; current allocated memory: 373.621 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.155 seconds; current allocated memory: 373.629 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_LOAD_FRAME' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'LOAD_FRAME'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 1, loop 'LOAD_FRAME'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.211 seconds; current allocated memory: 373.938 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.16 seconds; current allocated memory: 374.301 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_all_traces_Pipeline_DECAY_PRE_TRACE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'DECAY_PRE_TRACE'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'DECAY_PRE_TRACE'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.158 seconds; current allocated memory: 374.461 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.112 seconds; current allocated memory: 374.562 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_all_traces_Pipeline_DECAY_POST_TRACE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'DECAY_POST_TRACE'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'DECAY_POST_TRACE'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.197 seconds; current allocated memory: 374.910 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.112 seconds; current allocated memory: 374.977 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_all_traces' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.1 seconds; current allocated memory: 375.090 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.106 seconds; current allocated memory: 375.195 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_ENCODER_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'ENCODER_LOOP'.
+WARNING: [HLS 200-880] The II Violation in module 'snn_top_hls_Pipeline_ENCODER_LOOP' (loop 'ENCODER_LOOP'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between fifo write operation ('encoder_spikes_write_ln54', unroll2_partition/src/snn_top_hls.cpp:54->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) on port 'encoder_spikes' (unroll2_partition/src/snn_top_hls.cpp:54->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) and fifo request operation ('tmp_1', unroll2_partition/src/snn_top_hls.cpp:44->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) on port 'encoder_spikes' (unroll2_partition/src/snn_top_hls.cpp:44->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903).
+Resolution: For help on HLS 200-880 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 5, loop 'ENCODER_LOOP'
+WARNING: [HLS 200-871] Estimated clock period (7.316 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'snn_top_hls_Pipeline_ENCODER_LOOP' consists of the following:
+	'phi' operation 32 bit ('encoder_spike_counter_loc_7', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) with incoming values : ('encoder_spike_counter_loc_3_load', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) ('add_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [88]  (0.000 ns)
+	'add' operation 32 bit ('add_ln55_1', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [116]  (2.552 ns)
+	multiplexor before 'phi' operation 32 bit ('encoder_spike_counter_new_9', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) with incoming values : ('encoder_spike_counter_new_3_load') ('add_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) ('add_ln55_1', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [120]  (1.588 ns)
+	'phi' operation 32 bit ('encoder_spike_counter_new_9', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) with incoming values : ('encoder_spike_counter_new_3_load') ('add_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) ('add_ln55_1', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [120]  (0.000 ns)
+	multiplexor before 'phi' operation 32 bit ('encoder_spike_counter_new_12', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) with incoming values : ('encoder_spike_counter_new_3_load') ('add_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) ('add_ln55_1', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [127]  (1.588 ns)
+	'phi' operation 32 bit ('encoder_spike_counter_new_12', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) with incoming values : ('encoder_spike_counter_new_3_load') ('add_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) ('add_ln55_1', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) [127]  (0.000 ns)
+	'store' operation 0 bit ('encoder_spike_counter_new_3_write_ln55', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903) of variable 'encoder_spike_counter_new_12', unroll2_partition/src/snn_top_hls.cpp:55->unroll2_partition/src/snn_top_hls.cpp:78->unroll2_partition/src/snn_top_hls.cpp:101->unroll2_partition/src/snn_top_hls.cpp:903 on local variable 'encoder_spike_counter_new_3' [130]  (1.588 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.239 seconds; current allocated memory: 376.691 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.134 seconds; current allocated memory: 377.078 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'process_pre_spike_aer_Pipeline_LTD_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'LTD_LOOP'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, loop 'LTD_LOOP'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.203 seconds; current allocated memory: 377.266 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.111 seconds; current allocated memory: 377.473 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'process_pre_spike_aer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=base_offset) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.142 seconds; current allocated memory: 377.852 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.122 seconds; current allocated memory: 378.035 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'process_post_spike_aer_Pipeline_LTP_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'LTP_LOOP'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'LTP_LOOP'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.189 seconds; current allocated memory: 378.488 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.12 seconds; current allocated memory: 378.531 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'process_post_spike_aer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.125 seconds; current allocated memory: 378.703 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.111 seconds; current allocated memory: 378.922 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'apply_rstdp_reward_Pipeline_RSTDP_INNER' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'RSTDP_INNER'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'RSTDP_INNER'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.156 seconds; current allocated memory: 379.238 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.118 seconds; current allocated memory: 379.246 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'apply_rstdp_reward' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln452) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.179 seconds; current allocated memory: 380.031 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.177 seconds; current allocated memory: 380.164 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_eligibility_traces_Pipeline_DECAY_PRE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'DECAY_PRE'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'DECAY_PRE'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.369 seconds; current allocated memory: 380.324 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.173 seconds; current allocated memory: 380.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_eligibility_traces_Pipeline_DECAY_POST' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'DECAY_POST'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'DECAY_POST'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.187 seconds; current allocated memory: 380.711 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.142 seconds; current allocated memory: 380.711 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'decay_eligibility_traces' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.163 seconds; current allocated memory: 380.711 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.186 seconds; current allocated memory: 380.711 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls_Pipeline_WEIGHT_SUM' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'WEIGHT_SUM'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 4, loop 'WEIGHT_SUM'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.236 seconds; current allocated memory: 380.871 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.175 seconds; current allocated memory: 380.934 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'snn_top_hls' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln406) to 3 in order to utilize available DSP registers.
+WARNING: [HLS 200-871] Estimated clock period (7.984 ns) exceeds the target (target clock period: 10.000 ns, clock uncertainty: 2.700 ns, effective delay budget: 7.300 ns).
+Resolution: For help on HLS 200-871 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'snn_top_hls' consists of the following:
+	'call' operation 0 bit ('_ln0') to 'snn_top_hls_Pipeline_LOAD_FRAME' [507]  (7.984 ns)
+
+Resolution: For help on HLS 200-1016 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.1%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.627 seconds; current allocated memory: 387.152 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.397 seconds; current allocated memory: 387.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_RESET_ELIG' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_RESET_ELIG'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.391 seconds; current allocated memory: 389.125 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_RESET_TRACES' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_RESET_TRACES'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.168 seconds; current allocated memory: 390.422 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_RESET_ENCODER' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_RESET_ENCODER'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.156 seconds; current allocated memory: 391.301 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_INIT_WEIGHT' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_top_hls_Pipeline_INIT_WEIGHT' pipeline 'INIT_WEIGHT' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_INIT_WEIGHT'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.229 seconds; current allocated memory: 391.867 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_LOAD_FRAME' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_LOAD_FRAME'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.185 seconds; current allocated memory: 392.578 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_all_traces_Pipeline_DECAY_PRE_TRACE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'decay_all_traces_Pipeline_DECAY_PRE_TRACE' pipeline 'DECAY_PRE_TRACE' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_8ns_8ns_16_3_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_all_traces_Pipeline_DECAY_PRE_TRACE'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.246 seconds; current allocated memory: 393.594 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_all_traces_Pipeline_DECAY_POST_TRACE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'decay_all_traces_Pipeline_DECAY_POST_TRACE' pipeline 'DECAY_POST_TRACE' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_8ns_8ns_16_3_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_all_traces_Pipeline_DECAY_POST_TRACE'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.208 seconds; current allocated memory: 394.250 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_all_traces' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_all_traces'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.17 seconds; current allocated memory: 394.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_ENCODER_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_top_hls_Pipeline_ENCODER_LOOP' pipeline 'ENCODER_LOOP' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_ENCODER_LOOP'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.278 seconds; current allocated memory: 396.391 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'process_pre_spike_aer_Pipeline_LTD_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'process_pre_spike_aer_Pipeline_LTD_LOOP' pipeline 'LTD_LOOP' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'process_pre_spike_aer_Pipeline_LTD_LOOP'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.605 seconds; current allocated memory: 398.832 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'process_pre_spike_aer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_14s_11ns_20ns_24_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'process_pre_spike_aer'.
+INFO: [RTMG 210-279] Implementing memory 'snn_top_hls_process_pre_spike_aer_CONNECTION_TABLE_src_id_start_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_top_hls_process_pre_spike_aer_CONNECTION_TABLE_weight_offset_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_top_hls_process_pre_spike_aer_CONNECTION_TABLE_dst_size_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_top_hls_process_pre_spike_aer_CONNECTION_TABLE_dst_id_start_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.536 seconds; current allocated memory: 400.492 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'process_post_spike_aer_Pipeline_LTP_LOOP' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'process_post_spike_aer_Pipeline_LTP_LOOP' pipeline 'LTP_LOOP' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'process_post_spike_aer_Pipeline_LTP_LOOP'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.371 seconds; current allocated memory: 402.496 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'process_post_spike_aer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'process_post_spike_aer'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.427 seconds; current allocated memory: 403.758 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'apply_rstdp_reward_Pipeline_RSTDP_INNER' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'apply_rstdp_reward_Pipeline_RSTDP_INNER' pipeline 'RSTDP_INNER' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'apply_rstdp_reward_Pipeline_RSTDP_INNER'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.396 seconds; current allocated memory: 404.957 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'apply_rstdp_reward' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_11ns_10ns_20ns_21_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'apply_rstdp_reward'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.295 seconds; current allocated memory: 406.906 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_eligibility_traces_Pipeline_DECAY_PRE' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'decay_eligibility_traces_Pipeline_DECAY_PRE' pipeline 'DECAY_PRE' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_eligibility_traces_Pipeline_DECAY_PRE'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.298 seconds; current allocated memory: 408.293 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_eligibility_traces_Pipeline_DECAY_POST' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'decay_eligibility_traces_Pipeline_DECAY_POST' pipeline 'DECAY_POST' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_eligibility_traces_Pipeline_DECAY_POST'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.203 seconds; current allocated memory: 408.828 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'decay_eligibility_traces' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'decay_eligibility_traces'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.187 seconds; current allocated memory: 409.309 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls_Pipeline_WEIGHT_SUM' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'snn_top_hls_Pipeline_WEIGHT_SUM' pipeline 'WEIGHT_SUM' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls_Pipeline_WEIGHT_SUM'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.172 seconds; current allocated memory: 410.141 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'snn_top_hls' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/ctrl_reg' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/config_reg' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/mode_reg' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/time_steps_reg' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learning_params' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/encoder_config' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/status_reg' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_count_reg' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/weight_sum_reg' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/version_reg' to 's_axilite & ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_spikes_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_data_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/s_axis_weights_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_spikes_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_id_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/m_axis_weights_V_dest_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/reward_signal' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_in_valid' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'spike_in_valid' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_in_neuron_id' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'spike_in_neuron_id' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_in_weight' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'spike_in_weight' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_in_ready' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_out_valid' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_out_neuron_id' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_out_weight' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/spike_out_ready' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'spike_out_ready' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_valid' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_valid' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_group' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_group' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_src' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_src' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_dst' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_dst' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_data' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_data' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_exc' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_exc' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_is_inter' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_is_inter' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_dst_group' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_dst_group' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_fanout_idx' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'learn_weight_fanout_idx' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/learn_weight_ready' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/snn_enable' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'snn_enable' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/snn_reset' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'snn_reset' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/threshold_out' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'threshold_out' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/leak_rate_out' to 'ap_none'.
+WARNING: [RTGEN 206-101] Port 'leak_rate_out' with mode 'ap_none' may require an associated data valid signal to correctly communicate with other blocks or a test bench; automatic C/RTL co-simulation may not be able to verify such a port.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/snn_ready' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'snn_top_hls/snn_busy' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'snn_top_hls' to 's_axilite & ap_ctrl_hs'.
+WARNING: [RTGEN 206-101] Register 'initialized' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'encoder_spike_counter' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'last_mode' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'encoder_frame_loaded' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'timestamp' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'spike_counter' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'update_counter' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'checkpoint_idx' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'checkpoint_chunk_pos' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_valid' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_group' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_src' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_dst' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_exc' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_is_inter' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'learn_bridge_dst_group' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'first_spike_sent' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'first_spike_pending' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'first_spike_pending_id' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'first_spike_pending_weight' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'spike_out_ack_toggle' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'weight_sum_shadow' is power-on initialization.
+INFO: [RTGEN 206-100] Bundling port 'ctrl_reg', 'config_reg', 'mode_reg', 'time_steps_reg', 'learning_params', 'encoder_config', 'status_reg', 'spike_count_reg', 'weight_sum_reg', 'version_reg', 'reward_signal' and 'return' to AXI-Lite port ctrl.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_14s_11ns_14s_25_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_17_7_3_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_19_8_4_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'snn_top_hls'.
+INFO: [RTMG 210-278] Implementing memory 'snn_top_hls_pre_eligibility_RAM_2P_LUTRAM_1R1W' using distributed RAMs.
+INFO: [RTMG 210-278] Implementing memory 'snn_top_hls_p_ZL17encoder_phase_acc_0_RAM_2P_LUTRAM_1R1W' using distributed RAMs.
+INFO: [RTMG 210-278] Implementing memory 'snn_top_hls_weight_memory_RAM_T2P_BRAM_3R2W' using block RAMs.
+INFO: [RTMG 210-278] Implementing memory 'snn_top_hls_p_ZL13encoder_frame_0_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-279] Implementing memory 'snn_top_hls_CONNECTION_TABLE_src_size_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-285] Implementing FIFO 'encoder_spikes_U(snn_top_hls_fifo_w41_d32_A)' using Vivado Default RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 4.3 seconds; current allocated memory: 422.488 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.177 seconds; current allocated memory: 430.199 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 4 seconds. CPU system time: 0 seconds. Elapsed time: 5.448 seconds; current allocated memory: 443.355 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for snn_top_hls.
+INFO: [VLOG 209-307] Generating Verilog RTL for snn_top_hls.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were NOT satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 125.25 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:52; Allocated memory: 286.215 MB.
+INFO: [HLS 200-112] Total CPU user time: 20 seconds. Total CPU system time: 7 seconds. Total elapsed time: 57.831 seconds; peak allocated memory: 443.871 MB.

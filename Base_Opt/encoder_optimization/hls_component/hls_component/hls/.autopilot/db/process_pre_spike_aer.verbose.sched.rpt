@@ -1,0 +1,264 @@
+
+
+================================================================
+== Vitis HLS Report for 'process_pre_spike_aer'
+================================================================
+* Date:           Fri Jul 31 13:07:25 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        hls_component
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplus
+* Target device:  xck26-sfvc784-2LV-c
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  4.266 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+------+---------+
+    |  Latency (cycles) |  Latency (absolute)  |  Interval  | Pipeline|
+    |   min   |   max   |    min   |    max    | min |  max |   Type  |
+    +---------+---------+----------+-----------+-----+------+---------+
+    |       26|     8370|  0.260 us|  83.700 us|   26|  8370|       no|
+    +---------+---------+----------+-----------+-----+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                 |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |    Loop Name    |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- LTD_CONN_LOOP  |       24|     8368|  3 ~ 1046|          -|          -|     8|        no|
+        +-----------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 10
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 10 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 3 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.67>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 11 'alloca' 'c' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%pre_id_read = read i13 @_ssdm_op_Read.ap_auto.i13, i13 %pre_id"   --->   Operation 12 'read' 'pre_id_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%empty = trunc i13 %pre_id_read"   --->   Operation 13 'trunc' 'empty' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln246 = zext i13 %pre_id_read" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 14 'zext' 'zext_ln246' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%pre_traces_addr = getelementptr i8 %pre_traces, i64 0, i64 %zext_ln246" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 15 'getelementptr' 'pre_traces_addr' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [2/2] (0.67ns)   --->   "%pre_traces_load = load i13 %pre_traces_addr" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 16 'load' 'pre_traces_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM_2P_LUTRAM">   --->   Core 92 'RAM_2P_LUTRAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 4890> <RAM>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%tmp_23 = partselect i2 @_ssdm_op_PartSelect.i2.i13.i32.i32, i13 %pre_id_read, i32 11, i32 12"   --->   Operation 17 'partselect' 'tmp_23' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%src_group = partselect i4 @_ssdm_op_PartSelect.i4.i13.i32.i32, i13 %pre_id_read, i32 7, i32 10"   --->   Operation 18 'partselect' 'src_group' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.42ns)   --->   "%store_ln255 = store i4 0, i4 %c" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 19 'store' 'store_ln255' <Predicate = true> <Delay = 0.42>
+
+State 2 <SV = 1> <Delay = 2.52>
+ST_2 : Operation 20 [1/1] (0.00ns)   --->   "%learn_weight_ready_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %learn_weight_ready"   --->   Operation 20 'read' 'learn_weight_ready_read' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%params_learning_rate_val_read = read i16 @_ssdm_op_Read.ap_auto.i16, i16 %params_learning_rate_val"   --->   Operation 21 'read' 'params_learning_rate_val_read' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%params_a_minus_val_read = read i16 @_ssdm_op_Read.ap_auto.i16, i16 %params_a_minus_val"   --->   Operation 22 'read' 'params_a_minus_val_read' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i8 %post_traces, i64 666, i64 23, i64 18446744073709551615"   --->   Operation 23 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 24 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i8 %pre_traces, i64 666, i64 23, i64 18446744073709551615"   --->   Operation 24 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 25 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i4 %weight_memory, i64 666, i64 30, i64 3"   --->   Operation 25 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 26 [1/2] ( I:0.67ns O:0.67ns )   --->   "%pre_traces_load = load i13 %pre_traces_addr" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 26 'load' 'pre_traces_load' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM_2P_LUTRAM">   --->   Core 92 'RAM_2P_LUTRAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 4890> <RAM>
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%zext_ln246_1 = zext i8 %pre_traces_load" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 27 'zext' 'zext_ln246_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (0.77ns)   --->   "%new_trace = add i9 %zext_ln246_1, i9 128" [../hardware/hls/src/snn_top_hls.cpp:246]   --->   Operation 28 'add' 'new_trace' <Predicate = true> <Delay = 0.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i9.i32, i9 %new_trace, i32 8" [../hardware/hls/src/snn_top_hls.cpp:247]   --->   Operation 29 'bitselect' 'tmp' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%trunc_ln247 = trunc i9 %new_trace" [../hardware/hls/src/snn_top_hls.cpp:247]   --->   Operation 30 'trunc' 'trunc_ln247' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 31 [1/1] (0.39ns)   --->   "%select_ln247 = select i1 %tmp, i8 255, i8 %trunc_ln247" [../hardware/hls/src/snn_top_hls.cpp:247]   --->   Operation 31 'select' 'select_ln247' <Predicate = true> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_2 : Operation 32 [1/1] ( I:0.67ns O:0.67ns )   --->   "%store_ln247 = store i8 %select_ln247, i13 %pre_traces_addr" [../hardware/hls/src/snn_top_hls.cpp:247]   --->   Operation 32 'store' 'store_ln247' <Predicate = true> <Delay = 0.67> <CoreInst = "RAM_2P_LUTRAM">   --->   Core 92 'RAM_2P_LUTRAM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 8> <Depth = 4890> <RAM>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%pre_id_cast = zext i13 %pre_id_read"   --->   Operation 33 'zext' 'pre_id_cast' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln255 = br void %for.body" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 34 'br' 'br_ln255' <Predicate = true> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 0.79>
+ST_3 : Operation 35 [1/1] (0.00ns)   --->   "%c_1 = load i4 %c" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 35 'load' 'c_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 36 [1/1] (0.79ns)   --->   "%icmp_ln255 = icmp_eq  i4 %c_1, i4 8" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 36 'icmp' 'icmp_ln255' <Predicate = true> <Delay = 0.79> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 37 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 8, i64 8, i64 8"   --->   Operation 37 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 38 [1/1] (0.79ns)   --->   "%add_ln255 = add i4 %c_1, i4 1" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 38 'add' 'add_ln255' <Predicate = true> <Delay = 0.79> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.79> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln255 = br i1 %icmp_ln255, void %for.body.split, void %for.end61" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 39 'br' 'br_ln255' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 40 [1/1] (0.00ns)   --->   "%zext_ln255 = zext i4 %c_1" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 40 'zext' 'zext_ln255' <Predicate = (!icmp_ln255)> <Delay = 0.00>
+ST_3 : Operation 41 [1/1] (0.00ns)   --->   "%CONNECTION_TABLE_src_id_start_addr = getelementptr i12 %CONNECTION_TABLE_src_id_start, i64 0, i64 %zext_ln255" [../hardware/hls/src/snn_top_hls.cpp:258]   --->   Operation 41 'getelementptr' 'CONNECTION_TABLE_src_id_start_addr' <Predicate = (!icmp_ln255)> <Delay = 0.00>
+ST_3 : Operation 42 [2/2] (0.67ns)   --->   "%src_start = load i3 %CONNECTION_TABLE_src_id_start_addr" [../hardware/hls/src/snn_top_hls.cpp:258]   --->   Operation 42 'load' 'src_start' <Predicate = (!icmp_ln255)> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 8> <ROM>
+ST_3 : Operation 43 [1/1] (0.00ns)   --->   "%CONNECTION_TABLE_src_size_addr = getelementptr i11 %CONNECTION_TABLE_src_size, i64 0, i64 %zext_ln255" [../hardware/hls/src/snn_top_hls.cpp:259]   --->   Operation 43 'getelementptr' 'CONNECTION_TABLE_src_size_addr' <Predicate = (!icmp_ln255)> <Delay = 0.00>
+ST_3 : Operation 44 [2/2] (0.67ns)   --->   "%CONNECTION_TABLE_src_size_load = load i3 %CONNECTION_TABLE_src_size_addr" [../hardware/hls/src/snn_top_hls.cpp:259]   --->   Operation 44 'load' 'CONNECTION_TABLE_src_size_load' <Predicate = (!icmp_ln255)> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 8> <ROM>
+ST_3 : Operation 45 [1/1] (0.00ns)   --->   "%ret_ln313 = ret" [../hardware/hls/src/snn_top_hls.cpp:313]   --->   Operation 45 'ret' 'ret_ln313' <Predicate = (icmp_ln255)> <Delay = 0.00>
+
+State 4 <SV = 3> <Delay = 2.59>
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%specloopname_ln255 = specloopname void @_ssdm_op_SpecLoopName, void @empty_43" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 46 'specloopname' 'specloopname_ln255' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 47 [1/2] ( I:0.67ns O:0.67ns )   --->   "%src_start = load i3 %CONNECTION_TABLE_src_id_start_addr" [../hardware/hls/src/snn_top_hls.cpp:258]   --->   Operation 47 'load' 'src_start' <Predicate = true> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 8> <ROM>
+ST_4 : Operation 48 [1/1] (0.00ns)   --->   "%zext_ln258 = zext i12 %src_start" [../hardware/hls/src/snn_top_hls.cpp:258]   --->   Operation 48 'zext' 'zext_ln258' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 49 [1/1] (0.00ns)   --->   "%zext_ln258_1 = zext i12 %src_start" [../hardware/hls/src/snn_top_hls.cpp:258]   --->   Operation 49 'zext' 'zext_ln258_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 50 [1/2] ( I:0.67ns O:0.67ns )   --->   "%CONNECTION_TABLE_src_size_load = load i3 %CONNECTION_TABLE_src_size_addr" [../hardware/hls/src/snn_top_hls.cpp:259]   --->   Operation 50 'load' 'CONNECTION_TABLE_src_size_load' <Predicate = true> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 8> <ROM>
+ST_4 : Operation 51 [1/1] (0.00ns)   --->   "%zext_ln259 = zext i11 %CONNECTION_TABLE_src_size_load" [../hardware/hls/src/snn_top_hls.cpp:259]   --->   Operation 51 'zext' 'zext_ln259' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 52 [1/1] (0.80ns)   --->   "%src_end = add i13 %zext_ln259, i13 %zext_ln258_1" [../hardware/hls/src/snn_top_hls.cpp:259]   --->   Operation 52 'add' 'src_end' <Predicate = true> <Delay = 0.80> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 53 [1/1] (0.82ns)   --->   "%icmp_ln260 = icmp_ugt  i13 %zext_ln258_1, i13 %pre_id_read" [../hardware/hls/src/snn_top_hls.cpp:260]   --->   Operation 53 'icmp' 'icmp_ln260' <Predicate = true> <Delay = 0.82> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 54 [1/1] (0.82ns)   --->   "%icmp_ln260_1 = icmp_ult  i13 %pre_id_read, i13 %src_end" [../hardware/hls/src/snn_top_hls.cpp:260]   --->   Operation 54 'icmp' 'icmp_ln260_1' <Predicate = true> <Delay = 0.82> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 55 [1/1] (0.00ns) (grouped into LUT with out node or_ln260)   --->   "%xor_ln260 = xor i1 %icmp_ln260_1, i1 1" [../hardware/hls/src/snn_top_hls.cpp:260]   --->   Operation 55 'xor' 'xor_ln260' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 56 [1/1] (0.28ns) (out node of the LUT)   --->   "%or_ln260 = or i1 %icmp_ln260, i1 %xor_ln260" [../hardware/hls/src/snn_top_hls.cpp:260]   --->   Operation 56 'or' 'or_ln260' <Predicate = true> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 57 [1/1] (0.00ns)   --->   "%br_ln260 = br i1 %or_ln260, void %LTD_LOOP, void %cleanup" [../hardware/hls/src/snn_top_hls.cpp:260]   --->   Operation 57 'br' 'br_ln260' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 58 [1/1] (0.82ns)   --->   "%local_src = sub i14 %pre_id_cast, i14 %zext_ln258" [../hardware/hls/src/snn_top_hls.cpp:262]   --->   Operation 58 'sub' 'local_src' <Predicate = (!or_ln260)> <Delay = 0.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 59 [1/1] (0.00ns)   --->   "%CONNECTION_TABLE_weight_offset_addr = getelementptr i20 %CONNECTION_TABLE_weight_offset, i64 0, i64 %zext_ln255" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 59 'getelementptr' 'CONNECTION_TABLE_weight_offset_addr' <Predicate = (!or_ln260)> <Delay = 0.00>
+ST_4 : Operation 60 [2/2] (0.67ns)   --->   "%CONNECTION_TABLE_weight_offset_load = load i3 %CONNECTION_TABLE_weight_offset_addr" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 60 'load' 'CONNECTION_TABLE_weight_offset_load' <Predicate = (!or_ln260)> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 20> <Depth = 8> <ROM>
+ST_4 : Operation 61 [1/1] (0.00ns)   --->   "%CONNECTION_TABLE_dst_size_addr = getelementptr i11 %CONNECTION_TABLE_dst_size, i64 0, i64 %zext_ln255" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 61 'getelementptr' 'CONNECTION_TABLE_dst_size_addr' <Predicate = (!or_ln260)> <Delay = 0.00>
+ST_4 : Operation 62 [2/2] (0.67ns)   --->   "%CONNECTION_TABLE_dst_size_load = load i3 %CONNECTION_TABLE_dst_size_addr" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 62 'load' 'CONNECTION_TABLE_dst_size_load' <Predicate = (!or_ln260)> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 8> <ROM>
+ST_4 : Operation 63 [1/1] (0.00ns)   --->   "%CONNECTION_TABLE_dst_id_start_addr = getelementptr i13 %CONNECTION_TABLE_dst_id_start, i64 0, i64 %zext_ln255" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 63 'getelementptr' 'CONNECTION_TABLE_dst_id_start_addr' <Predicate = (!or_ln260)> <Delay = 0.00>
+ST_4 : Operation 64 [2/2] (0.67ns)   --->   "%CONNECTION_TABLE_dst_id_start_load = load i3 %CONNECTION_TABLE_dst_id_start_addr" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 64 'load' 'CONNECTION_TABLE_dst_id_start_load' <Predicate = (!or_ln260)> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 13> <Depth = 8> <ROM>
+
+State 5 <SV = 4> <Delay = 1.67>
+ST_5 : Operation 65 [1/1] (0.00ns)   --->   "%sext_ln263 = sext i14 %local_src" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 65 'sext' 'sext_ln263' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 66 [1/2] ( I:0.67ns O:0.67ns )   --->   "%CONNECTION_TABLE_weight_offset_load = load i3 %CONNECTION_TABLE_weight_offset_addr" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 66 'load' 'CONNECTION_TABLE_weight_offset_load' <Predicate = true> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 20> <Depth = 8> <ROM>
+ST_5 : Operation 67 [1/2] ( I:0.67ns O:0.67ns )   --->   "%CONNECTION_TABLE_dst_size_load = load i3 %CONNECTION_TABLE_dst_size_addr" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 67 'load' 'CONNECTION_TABLE_dst_size_load' <Predicate = true> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 8> <ROM>
+ST_5 : Operation 68 [1/1] (0.00ns)   --->   "%zext_ln263_1 = zext i11 %CONNECTION_TABLE_dst_size_load" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 68 'zext' 'zext_ln263_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 69 [3/3] (0.99ns) (grouped into DSP with root node base_offset)   --->   "%mul_ln263 = mul i24 %zext_ln263_1, i24 %sext_ln263" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 69 'mul' 'mul_ln263' <Predicate = true> <Delay = 0.99> <CoreInst = "DSP48">   --->   Core 124 'DSP48' <Latency = 3> <II = 1> <Delay = 0.53> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 70 [1/2] ( I:0.67ns O:0.67ns )   --->   "%CONNECTION_TABLE_dst_id_start_load = load i3 %CONNECTION_TABLE_dst_id_start_addr" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 70 'load' 'CONNECTION_TABLE_dst_id_start_load' <Predicate = true> <Delay = 0.67> <CoreInst = "ROM">   --->   Core 100 'ROM' <Latency = 1> <II = 1> <Delay = 0.67> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 13> <Depth = 8> <ROM>
+
+State 6 <SV = 5> <Delay = 0.99>
+ST_6 : Operation 71 [2/3] (0.99ns) (grouped into DSP with root node base_offset)   --->   "%mul_ln263 = mul i24 %zext_ln263_1, i24 %sext_ln263" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 71 'mul' 'mul_ln263' <Predicate = true> <Delay = 0.99> <CoreInst = "DSP48">   --->   Core 124 'DSP48' <Latency = 3> <II = 1> <Delay = 0.53> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 7 <SV = 6> <Delay = 0.64>
+ST_7 : Operation 72 [1/1] (0.00ns)   --->   "%zext_ln263 = zext i20 %CONNECTION_TABLE_weight_offset_load" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 72 'zext' 'zext_ln263' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 73 [1/3] (0.00ns) (grouped into DSP with root node base_offset)   --->   "%mul_ln263 = mul i24 %zext_ln263_1, i24 %sext_ln263" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 73 'mul' 'mul_ln263' <Predicate = true> <Delay = 0.00> <CoreInst = "DSP48">   --->   Core 124 'DSP48' <Latency = 3> <II = 1> <Delay = 0.53> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_7 : Operation 74 [2/2] (0.64ns) (root node of the DSP)   --->   "%base_offset = add i24 %zext_ln263, i24 %mul_ln263" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 74 'add' 'base_offset' <Predicate = true> <Delay = 0.64> <CoreInst = "DSP48">   --->   Core 124 'DSP48' <Latency = 3> <II = 1> <Delay = 0.53> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+
+State 8 <SV = 7> <Delay = 1.57>
+ST_8 : Operation 75 [1/2] (0.64ns) (root node of the DSP)   --->   "%base_offset = add i24 %zext_ln263, i24 %mul_ln263" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 75 'add' 'base_offset' <Predicate = true> <Delay = 0.64> <CoreInst = "DSP48">   --->   Core 124 'DSP48' <Latency = 3> <II = 1> <Delay = 0.53> <IPBlock> <Opcode : '' 'add' 'sub' 'mul' 'select'> <InPorts = 0> <OutPorts = 1> <Sync> <CReg>
+ST_8 : Operation 76 [1/1] (0.93ns)   --->   "%add_ln266 = add i24 %base_offset, i24 %zext_ln263_1" [../hardware/hls/src/snn_top_hls.cpp:266]   --->   Operation 76 'add' 'add_ln266' <Predicate = true> <Delay = 0.93> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.93> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+
+State 9 <SV = 8> <Delay = 0.42>
+ST_9 : Operation 77 [2/2] (0.42ns)   --->   "%call_ln263 = call void @process_pre_spike_aer_Pipeline_LTD_LOOP, i24 %base_offset, i24 %add_ln266, i13 %CONNECTION_TABLE_dst_id_start_load, i16 %params_a_minus_val_read, i16 %params_learning_rate_val_read, i1 %learn_weight_ready_read, i7 %empty, i4 %src_group, i2 %tmp_23, i8 %post_traces, i4 %weight_memory, i1 %learn_bridge_valid, i4 %learn_bridge_group, i7 %learn_bridge_src, i7 %learn_bridge_dst, i4 %learn_bridge_data, i1 %learn_bridge_exc, i1 %learn_bridge_is_inter, i4 %learn_bridge_dst_group" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 77 'call' 'call_ln263' <Predicate = true> <Delay = 0.42> <CoreType = "Generic">   --->   Generic Core
+
+State 10 <SV = 9> <Delay = 0.42>
+ST_10 : Operation 78 [1/2] (0.00ns)   --->   "%call_ln263 = call void @process_pre_spike_aer_Pipeline_LTD_LOOP, i24 %base_offset, i24 %add_ln266, i13 %CONNECTION_TABLE_dst_id_start_load, i16 %params_a_minus_val_read, i16 %params_learning_rate_val_read, i1 %learn_weight_ready_read, i7 %empty, i4 %src_group, i2 %tmp_23, i8 %post_traces, i4 %weight_memory, i1 %learn_bridge_valid, i4 %learn_bridge_group, i7 %learn_bridge_src, i7 %learn_bridge_dst, i4 %learn_bridge_data, i1 %learn_bridge_exc, i1 %learn_bridge_is_inter, i4 %learn_bridge_dst_group" [../hardware/hls/src/snn_top_hls.cpp:263]   --->   Operation 78 'call' 'call_ln263' <Predicate = (!or_ln260)> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_10 : Operation 79 [1/1] (0.00ns)   --->   "%br_ln0 = br void %cleanup"   --->   Operation 79 'br' 'br_ln0' <Predicate = (!or_ln260)> <Delay = 0.00>
+ST_10 : Operation 80 [1/1] (0.42ns)   --->   "%store_ln255 = store i4 %add_ln255, i4 %c" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 80 'store' 'store_ln255' <Predicate = true> <Delay = 0.42>
+ST_10 : Operation 81 [1/1] (0.00ns)   --->   "%br_ln255 = br void %for.body" [../hardware/hls/src/snn_top_hls.cpp:255]   --->   Operation 81 'br' 'br_ln255' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 0.677ns
+The critical path consists of the following:
+	wire read operation ('pre_id_read') on port 'pre_id' [25]  (0.000 ns)
+	'getelementptr' operation 13 bit ('pre_traces_addr', ../hardware/hls/src/snn_top_hls.cpp:246) [31]  (0.000 ns)
+	'load' operation 8 bit ('pre_traces_load', ../hardware/hls/src/snn_top_hls.cpp:246) on array 'pre_traces' [32]  (0.677 ns)
+
+ <State 2>: 2.523ns
+The critical path consists of the following:
+	'load' operation 8 bit ('pre_traces_load', ../hardware/hls/src/snn_top_hls.cpp:246) on array 'pre_traces' [32]  (0.677 ns)
+	'add' operation 9 bit ('new_trace', ../hardware/hls/src/snn_top_hls.cpp:246) [34]  (0.776 ns)
+	'select' operation 8 bit ('select_ln247', ../hardware/hls/src/snn_top_hls.cpp:247) [37]  (0.393 ns)
+	'store' operation 0 bit ('store_ln247', ../hardware/hls/src/snn_top_hls.cpp:247) of variable 'select_ln247', ../hardware/hls/src/snn_top_hls.cpp:247 on array 'pre_traces' [38]  (0.677 ns)
+
+ <State 3>: 0.797ns
+The critical path consists of the following:
+	'load' operation 4 bit ('c', ../hardware/hls/src/snn_top_hls.cpp:255) on local variable 'c', ../hardware/hls/src/snn_top_hls.cpp:255 [45]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln255', ../hardware/hls/src/snn_top_hls.cpp:255) [46]  (0.797 ns)
+
+ <State 4>: 2.593ns
+The critical path consists of the following:
+	'load' operation 12 bit ('src_start', ../hardware/hls/src/snn_top_hls.cpp:258) on array 'CONNECTION_TABLE_src_id_start' [54]  (0.677 ns)
+	'add' operation 13 bit ('src_end', ../hardware/hls/src/snn_top_hls.cpp:259) [60]  (0.809 ns)
+	'icmp' operation 1 bit ('icmp_ln260_1', ../hardware/hls/src/snn_top_hls.cpp:260) [62]  (0.820 ns)
+	'xor' operation 1 bit ('xor_ln260', ../hardware/hls/src/snn_top_hls.cpp:260) [63]  (0.000 ns)
+	'or' operation 1 bit ('or_ln260', ../hardware/hls/src/snn_top_hls.cpp:260) [64]  (0.287 ns)
+
+ <State 5>: 1.673ns
+The critical path consists of the following:
+	'load' operation 11 bit ('CONNECTION_TABLE_dst_size_load', ../hardware/hls/src/snn_top_hls.cpp:263) on array 'CONNECTION_TABLE_dst_size' [73]  (0.677 ns)
+	'mul' operation 24 bit of DSP[76] ('mul_ln263', ../hardware/hls/src/snn_top_hls.cpp:263) [75]  (0.996 ns)
+
+ <State 6>: 0.996ns
+The critical path consists of the following:
+	'mul' operation 24 bit of DSP[76] ('mul_ln263', ../hardware/hls/src/snn_top_hls.cpp:263) [75]  (0.996 ns)
+
+ <State 7>: 0.645ns
+The critical path consists of the following:
+	'add' operation 24 bit of DSP[76] ('base_offset', ../hardware/hls/src/snn_top_hls.cpp:263) [76]  (0.645 ns)
+
+ <State 8>: 1.579ns
+The critical path consists of the following:
+	'add' operation 24 bit of DSP[76] ('base_offset', ../hardware/hls/src/snn_top_hls.cpp:263) [76]  (0.645 ns)
+	'add' operation 24 bit ('add_ln266', ../hardware/hls/src/snn_top_hls.cpp:266) [79]  (0.934 ns)
+
+ <State 9>: 0.427ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln263', ../hardware/hls/src/snn_top_hls.cpp:263) to 'process_pre_spike_aer_Pipeline_LTD_LOOP' [80]  (0.427 ns)
+
+ <State 10>: 0.427ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln255', ../hardware/hls/src/snn_top_hls.cpp:255) of variable 'add_ln255', ../hardware/hls/src/snn_top_hls.cpp:255 on local variable 'c', ../hardware/hls/src/snn_top_hls.cpp:255 [83]  (0.427 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

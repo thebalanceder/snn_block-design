@@ -1,0 +1,788 @@
+
+
+================================================================
+== Synthesis Summary Report of 'snn_top_hls'
+================================================================
++ General Information: 
+    * Date:           Fri Jul 31 13:07:52 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        hls_component
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplus
+    * Target device:  xck26-sfvc784-2LV-c
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +---------------------------------------------------+------+------+--------------+-----------+----------+--------------+--------+----------+-----------+---------+-----------+------------+-----+
+    |                      Modules                      | Issue|      |   Latency    |  Latency  | Iteration|              |  Trip  |          |           |         |           |            |     |
+    |                      & Loops                      | Type | Slack|   (cycles)   |    (ns)   |  Latency |   Interval   |  Count | Pipelined|   BRAM    |   DSP   |     FF    |     LUT    | URAM|
+    +---------------------------------------------------+------+------+--------------+-----------+----------+--------------+--------+----------+-----------+---------+-----------+------------+-----+
+    |+ snn_top_hls                                      |     -|  1.32|  564955081163|  5.650e+12|         -|  564955081164|       -|        no|  211 (73%)|  13 (1%)|  4648 (1%)|  11098 (9%)|    -|
+    | + snn_top_hls_Pipeline_RESET_ELIG                 |     -|  5.38|          4892|  4.892e+04|         -|          4892|       -|        no|          -|        -|   15 (~0%)|    67 (~0%)|    -|
+    |  o RESET_ELIG                                     |     -|  7.30|          4890|  4.890e+04|         1|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    | + snn_top_hls_Pipeline_RESET_TRACES               |     -|  5.38|          4892|  4.892e+04|         -|          4892|       -|        no|          -|        -|   15 (~0%)|    67 (~0%)|    -|
+    |  o RESET_TRACES                                   |     -|  7.30|          4890|  4.890e+04|         1|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    | + snn_top_hls_Pipeline_RESET_ENCODER              |     -|  5.41|           786|  7.860e+03|         -|           786|       -|        no|          -|        -|   12 (~0%)|    61 (~0%)|    -|
+    |  o RESET_ENCODER                                  |     -|  7.30|           784|  7.840e+03|         1|             1|     784|       yes|          -|        -|          -|           -|    -|
+    | + snn_top_hls_Pipeline_INIT_WEIGHT                |     -|  4.74|        843778|  8.438e+06|         -|        843778|       -|        no|          -|        -|   23 (~0%)|    92 (~0%)|    -|
+    |  o INIT_WEIGHT                                    |     -|  7.30|        843776|  8.438e+06|         2|             1|  843776|       yes|          -|        -|          -|           -|    -|
+    | + snn_top_hls_Pipeline_LOAD_FRAME                 |     -|  5.06|           198|  1.980e+03|         -|           198|       -|        no|          -|        -|   10 (~0%)|    74 (~0%)|    -|
+    |  o LOAD_FRAME                                     |     -|  7.30|           196|  1.960e+03|         1|             1|     196|       yes|          -|        -|          -|           -|    -|
+    | + snn_top_hls_Pipeline_WEIGHT_SUM                 |     -|  5.51|            68|    680.000|         -|            68|       -|        no|          -|        -|   26 (~0%)|    93 (~0%)|    -|
+    |  o WEIGHT_SUM                                     |     -|  7.30|            66|    660.000|         4|             1|      64|       yes|          -|        -|          -|           -|    -|
+    | o TIME_LOOP                                       |     -|  7.30|  564954232215|  5.650e+12|   8620649|             -|   65535|        no|          -|        -|          -|           -|    -|
+    |  + decay_all_traces                               |     -|  4.52|          4895|  4.895e+04|         -|          4895|       -|        no|          -|  2 (~0%)|  246 (~0%)|   266 (~0%)|    -|
+    |   + decay_all_traces_Pipeline_DECAY_PRE_TRACE     |     -|  4.52|          4894|  4.894e+04|         -|          4894|       -|        no|          -|  1 (~0%)|  121 (~0%)|   125 (~0%)|    -|
+    |    o DECAY_PRE_TRACE                              |     -|  7.30|          4892|  4.892e+04|         4|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    |   + decay_all_traces_Pipeline_DECAY_POST_TRACE    |     -|  4.52|          4894|  4.894e+04|         -|          4894|       -|        no|          -|  1 (~0%)|  121 (~0%)|   125 (~0%)|    -|
+    |    o DECAY_POST_TRACE                             |     -|  7.30|          4892|  4.892e+04|         4|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    |  + snn_top_hls_Pipeline_ENCODER_LOOP              |     -|  3.15|           788|  7.880e+03|         -|           788|       -|        no|          -|        -|  299 (~0%)|   778 (~0%)|    -|
+    |   o ENCODER_LOOP                                  |    II|  7.30|           786|  7.860e+03|         4|             2|     392|       yes|          -|        -|          -|           -|    -|
+    |  + process_pre_spike_aer                          |     -|  3.03|          8370|  8.370e+04|         -|          8370|       -|        no|          -|  4 (~0%)|  829 (~0%)|   802 (~0%)|    -|
+    |   o LTD_CONN_LOOP                                 |     -|  7.30|          8368|  8.368e+04|      1046|             -|       8|        no|          -|        -|          -|           -|    -|
+    |    + process_pre_spike_aer_Pipeline_LTD_LOOP      |     -|  3.03|          1038|  1.038e+04|         -|          1038|       -|        no|          -|  3 (~0%)|  575 (~0%)|   487 (~0%)|    -|
+    |     o LTD_LOOP                                    |     -|  7.30|          1036|  1.036e+04|        14|             1|    1024|       yes|          -|        -|          -|           -|    -|
+    |  + process_post_spike_aer                         |     -|  3.03|         98362|  9.836e+05|         -|         98362|       -|        no|          -|  3 (~0%)|  379 (~0%)|   675 (~0%)|    -|
+    |   o LTP_CONN_LOOP                                 |     -|  7.30|         98360|  9.836e+05|     12295|             -|       8|        no|          -|        -|          -|           -|    -|
+    |    + process_post_spike_aer_Pipeline_LTP_LOOP     |     -|  3.03|         12291|  1.229e+05|         -|         12291|       -|        no|          -|  3 (~0%)|  163 (~0%)|   387 (~0%)|    -|
+    |     o LTP_LOOP                                    |    II|  7.30|         12289|  1.229e+05|        14|            12|    1024|       yes|          -|        -|          -|           -|    -|
+    |  + apply_rstdp_reward                             |     -|  1.76|       8503321|  8.503e+07|         -|       8503321|       -|        no|          -|  3 (~0%)|  692 (~0%)|   884 (~0%)|    -|
+    |   o RSTDP_CONN_LOOP                               |     -|  7.30|       8503320|  8.503e+07|   1062915|             -|       8|        no|          -|        -|          -|           -|    -|
+    |    o RSTDP_OUTER                                  |     -|  7.30|       1062912|  1.063e+07|      1038|             -|    1024|        no|          -|        -|          -|           -|    -|
+    |     + apply_rstdp_reward_Pipeline_RSTDP_INNER     |     -|  1.76|          1031|  1.031e+04|         -|          1031|       -|        no|          -|  2 (~0%)|  397 (~0%)|   505 (~0%)|    -|
+    |      o RSTDP_INNER                                |     -|  7.30|          1029|  1.029e+04|         7|             1|    1024|       yes|          -|        -|          -|           -|    -|
+    |  + decay_eligibility_traces                       |     -|  5.18|          4893|  4.893e+04|         -|          4893|       -|        no|          -|        -|   62 (~0%)|   202 (~0%)|    -|
+    |   + decay_eligibility_traces_Pipeline_DECAY_PRE   |     -|  5.18|          4892|  4.892e+04|         -|          4892|       -|        no|          -|        -|   29 (~0%)|    93 (~0%)|    -|
+    |    o DECAY_PRE                                    |     -|  7.30|          4890|  4.890e+04|         2|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    |   + decay_eligibility_traces_Pipeline_DECAY_POST  |     -|  5.18|          4892|  4.892e+04|         -|          4892|       -|        no|          -|        -|   29 (~0%)|    93 (~0%)|    -|
+    |    o DECAY_POST                                   |     -|  7.30|          4890|  4.890e+04|         2|             1|    4890|       yes|          -|        -|          -|           -|    -|
+    +---------------------------------------------------+------+------+--------------+-----------+----------+--------------+--------+----------+-----------+---------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++------------+------------+---------------+--------+----------+
+| Interface  | Data Width | Address Width | Offset | Register |
++------------+------------+---------------+--------+----------+
+| s_axi_ctrl | 32         | 8             | 16     | 0        |
++------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++------------+----------------------+--------+-------+--------+-----------------------------------+----------------------------------------------------------------------+
+| Interface  | Register             | Offset | Width | Access | Description                       | Bit Fields                                                           |
++------------+----------------------+--------+-------+--------+-----------------------------------+----------------------------------------------------------------------+
+| s_axi_ctrl | CTRL                 | 0x00   | 32    | RW     | Control signals                   | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_ctrl | GIER                 | 0x04   | 32    | RW     | Global Interrupt Enable Register  | 0=Enable                                                             |
+| s_axi_ctrl | IP_IER               | 0x08   | 32    | RW     | IP Interrupt Enable Register      | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_ctrl | IP_ISR               | 0x0c   | 32    | RW     | IP Interrupt Status Register      | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_ctrl | ctrl_reg             | 0x10   | 32    | W      | Data signal of ctrl_reg           |                                                                      |
+| s_axi_ctrl | config_reg           | 0x18   | 32    | W      | Data signal of config_reg         |                                                                      |
+| s_axi_ctrl | mode_reg             | 0x20   | 32    | W      | Data signal of mode_reg           |                                                                      |
+| s_axi_ctrl | time_steps_reg       | 0x28   | 32    | W      | Data signal of time_steps_reg     |                                                                      |
+| s_axi_ctrl | learning_params_1    | 0x30   | 32    | W      | Data signal of learning_params    |                                                                      |
+| s_axi_ctrl | learning_params_2    | 0x34   | 32    | W      | Data signal of learning_params    |                                                                      |
+| s_axi_ctrl | learning_params_3    | 0x38   | 32    | W      | Data signal of learning_params    |                                                                      |
+| s_axi_ctrl | learning_params_4    | 0x3c   | 32    | W      | Data signal of learning_params    |                                                                      |
+| s_axi_ctrl | learning_params_5    | 0x40   | 32    | W      | Data signal of learning_params    |                                                                      |
+| s_axi_ctrl | encoder_config_1     | 0x48   | 32    | W      | Data signal of encoder_config     |                                                                      |
+| s_axi_ctrl | encoder_config_2     | 0x4c   | 32    | W      | Data signal of encoder_config     |                                                                      |
+| s_axi_ctrl | encoder_config_3     | 0x50   | 32    | W      | Data signal of encoder_config     |                                                                      |
+| s_axi_ctrl | status_reg           | 0x58   | 32    | R      | Data signal of status_reg         |                                                                      |
+| s_axi_ctrl | status_reg_ctrl      | 0x5c   | 32    | R      | Control signal of status_reg      | 0=status_reg_ap_vld                                                  |
+| s_axi_ctrl | spike_count_reg      | 0x68   | 32    | R      | Data signal of spike_count_reg    |                                                                      |
+| s_axi_ctrl | spike_count_reg_ctrl | 0x6c   | 32    | R      | Control signal of spike_count_reg | 0=spike_count_reg_ap_vld                                             |
+| s_axi_ctrl | weight_sum_reg       | 0x78   | 32    | R      | Data signal of weight_sum_reg     |                                                                      |
+| s_axi_ctrl | weight_sum_reg_ctrl  | 0x7c   | 32    | R      | Control signal of weight_sum_reg  | 0=weight_sum_reg_ap_vld                                              |
+| s_axi_ctrl | version_reg          | 0x88   | 32    | R      | Data signal of version_reg        |                                                                      |
+| s_axi_ctrl | version_reg_ctrl     | 0x8c   | 32    | R      | Control signal of version_reg     | 0=version_reg_ap_vld                                                 |
+| s_axi_ctrl | reward_signal        | 0x98   | 32    | W      | Data signal of reward_signal      |                                                                      |
++------------+----------------------+--------+-------+--------+-----------------------------------+----------------------------------------------------------------------+
+
+* AXIS
++----------------+-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+| Interface      | Direction | Register Mode | TDATA | TDEST | TID | TKEEP | TLAST | TREADY | TSTRB | TUSER | TVALID |
++----------------+-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+| m_axis_spikes  | out       | both          | 32    | 1     | 1   | 4     | 1     | 1      | 4     | 1     | 1      |
+| m_axis_weights | out       | both          | 32    | 1     | 1   | 4     | 1     | 1      | 4     | 1     | 1      |
+| s_axis_data    | in        | both          | 32    | 1     | 1   | 4     | 1     | 1      | 4     | 1     | 1      |
+| s_axis_spikes  | in        | both          | 32    | 1     | 1   | 4     | 1     | 1      | 4     | 1     | 1      |
+| s_axis_weights | in        | both          | 32    | 1     | 1   | 4     | 1     | 1      | 4     | 1     | 1      |
++----------------+-----------+---------------+-------+-------+-----+-------+-------+--------+-------+-------+--------+
+
+* Other Ports
++-------------------------+---------+-----------+----------+
+| Port                    | Mode    | Direction | Bitwidth |
++-------------------------+---------+-----------+----------+
+| leak_rate_out           | ap_none | out       | 16       |
+| learn_weight_data       | ap_none | out       | 8        |
+| learn_weight_dst        | ap_none | out       | 7        |
+| learn_weight_dst_group  | ap_none | out       | 4        |
+| learn_weight_exc        | ap_none | out       | 1        |
+| learn_weight_fanout_idx | ap_none | out       | 4        |
+| learn_weight_group      | ap_none | out       | 4        |
+| learn_weight_is_inter   | ap_none | out       | 1        |
+| learn_weight_ready      | ap_none | in        | 1        |
+| learn_weight_src        | ap_none | out       | 7        |
+| learn_weight_valid      | ap_none | out       | 1        |
+| snn_busy                | ap_none | in        | 1        |
+| snn_enable              | ap_none | out       | 1        |
+| snn_ready               | ap_none | in        | 1        |
+| snn_reset               | ap_none | out       | 1        |
+| spike_in_neuron_id      | ap_none | out       | 11       |
+| spike_in_ready          | ap_none | in        | 1        |
+| spike_in_valid          | ap_none | out       | 1        |
+| spike_in_weight         | ap_none | out       | 8        |
+| spike_out_neuron_id     | ap_none | in        | 11       |
+| spike_out_ready         | ap_none | out       | 1        |
+| spike_out_valid         | ap_none | in        | 1        |
+| spike_out_weight        | ap_none | in        | 8        |
+| threshold_out           | ap_none | out       | 16       |
++-------------------------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++-------------------------+-----------+---------------------------------------------------------+
+| Argument                | Direction | Datatype                                                |
++-------------------------+-----------+---------------------------------------------------------+
+| ctrl_reg                | in        | ap_uint<32>                                             |
+| config_reg              | in        | ap_uint<32>                                             |
+| mode_reg                | in        | ap_uint<32>                                             |
+| time_steps_reg          | in        | ap_uint<32>                                             |
+| learning_params         | in        | learning_params_t                                       |
+| encoder_config          | in        | encoder_config_t                                        |
+| status_reg              | out       | ap_uint<32>&                                            |
+| spike_count_reg         | out       | ap_uint<32>&                                            |
+| weight_sum_reg          | out       | ap_uint<32>&                                            |
+| version_reg             | out       | ap_uint<32>&                                            |
+| s_axis_spikes           | in        | stream<hls::axis<ap_uint<32>, 1, 1, 1, '8', false>, 0>& |
+| s_axis_data             | in        | stream<hls::axis<ap_uint<32>, 1, 1, 1, '8', false>, 0>& |
+| s_axis_weights          | in        | stream<hls::axis<ap_uint<32>, 1, 1, 1, '8', false>, 0>& |
+| m_axis_spikes           | out       | stream<hls::axis<ap_uint<32>, 1, 1, 1, '8', false>, 0>& |
+| m_axis_weights          | out       | stream<hls::axis<ap_uint<32>, 1, 1, 1, '8', false>, 0>& |
+| reward_signal           | in        | ap_int<8>                                               |
+| spike_in_valid          | out       | ap_uint<1>&                                             |
+| spike_in_neuron_id      | out       | ap_uint<11>&                                            |
+| spike_in_weight         | out       | ap_int<8>&                                              |
+| spike_in_ready          | in        | ap_uint<1>                                              |
+| spike_out_valid         | in        | ap_uint<1>                                              |
+| spike_out_neuron_id     | in        | ap_uint<11>                                             |
+| spike_out_weight        | in        | ap_int<8>                                               |
+| spike_out_ready         | out       | ap_uint<1>&                                             |
+| learn_weight_valid      | out       | ap_uint<1>&                                             |
+| learn_weight_group      | out       | ap_uint<4>&                                             |
+| learn_weight_src        | out       | ap_uint<7>&                                             |
+| learn_weight_dst        | out       | ap_uint<7>&                                             |
+| learn_weight_data       | out       | ap_uint<8>&                                             |
+| learn_weight_exc        | out       | ap_uint<1>&                                             |
+| learn_weight_is_inter   | out       | ap_uint<1>&                                             |
+| learn_weight_dst_group  | out       | ap_uint<4>&                                             |
+| learn_weight_fanout_idx | out       | ap_uint<4>&                                             |
+| learn_weight_ready      | in        | ap_uint<1>                                              |
+| snn_enable              | out       | ap_uint<1>&                                             |
+| snn_reset               | out       | ap_uint<1>&                                             |
+| threshold_out           | out       | ap_uint<16>&                                            |
+| leak_rate_out           | out       | ap_uint<16>&                                            |
+| snn_ready               | in        | ap_uint<1>                                              |
+| snn_busy                | in        | ap_uint<1>                                              |
++-------------------------+-----------+---------------------------------------------------------+
+
+* SW-to-HW Mapping
++-------------------------+-------------------------+-----------+------------------------------------------------+
+| Argument                | HW Interface            | HW Type   | HW Info                                        |
++-------------------------+-------------------------+-----------+------------------------------------------------+
+| ctrl_reg                | s_axi_ctrl              | register  | name=ctrl_reg offset=0x10 range=32             |
+| config_reg              | s_axi_ctrl              | register  | name=config_reg offset=0x18 range=32           |
+| mode_reg                | s_axi_ctrl              | register  | name=mode_reg offset=0x20 range=32             |
+| time_steps_reg          | s_axi_ctrl              | register  | name=time_steps_reg offset=0x28 range=32       |
+| learning_params         | s_axi_ctrl              | register  | name=learning_params_1 offset=0x30 range=32    |
+| learning_params         | s_axi_ctrl              | register  | name=learning_params_2 offset=0x34 range=32    |
+| learning_params         | s_axi_ctrl              | register  | name=learning_params_3 offset=0x38 range=32    |
+| learning_params         | s_axi_ctrl              | register  | name=learning_params_4 offset=0x3c range=32    |
+| learning_params         | s_axi_ctrl              | register  | name=learning_params_5 offset=0x40 range=32    |
+| encoder_config          | s_axi_ctrl              | register  | name=encoder_config_1 offset=0x48 range=32     |
+| encoder_config          | s_axi_ctrl              | register  | name=encoder_config_2 offset=0x4c range=32     |
+| encoder_config          | s_axi_ctrl              | register  | name=encoder_config_3 offset=0x50 range=32     |
+| status_reg              | s_axi_ctrl              | register  | name=status_reg offset=0x58 range=32           |
+| status_reg              | s_axi_ctrl              | register  | name=status_reg_ctrl offset=0x5c range=32      |
+| spike_count_reg         | s_axi_ctrl              | register  | name=spike_count_reg offset=0x68 range=32      |
+| spike_count_reg         | s_axi_ctrl              | register  | name=spike_count_reg_ctrl offset=0x6c range=32 |
+| weight_sum_reg          | s_axi_ctrl              | register  | name=weight_sum_reg offset=0x78 range=32       |
+| weight_sum_reg          | s_axi_ctrl              | register  | name=weight_sum_reg_ctrl offset=0x7c range=32  |
+| version_reg             | s_axi_ctrl              | register  | name=version_reg offset=0x88 range=32          |
+| version_reg             | s_axi_ctrl              | register  | name=version_reg_ctrl offset=0x8c range=32     |
+| s_axis_spikes           | s_axis_spikes           | interface |                                                |
+| s_axis_data             | s_axis_data             | interface |                                                |
+| s_axis_weights          | s_axis_weights          | interface |                                                |
+| m_axis_spikes           | m_axis_spikes           | interface |                                                |
+| m_axis_weights          | m_axis_weights          | interface |                                                |
+| reward_signal           | s_axi_ctrl              | register  | name=reward_signal offset=0x98 range=32        |
+| spike_in_valid          | spike_in_valid          | port      |                                                |
+| spike_in_neuron_id      | spike_in_neuron_id      | port      |                                                |
+| spike_in_weight         | spike_in_weight         | port      |                                                |
+| spike_in_ready          | spike_in_ready          | port      |                                                |
+| spike_out_valid         | spike_out_valid         | port      |                                                |
+| spike_out_neuron_id     | spike_out_neuron_id     | port      |                                                |
+| spike_out_weight        | spike_out_weight        | port      |                                                |
+| spike_out_ready         | spike_out_ready         | port      |                                                |
+| learn_weight_valid      | learn_weight_valid      | port      |                                                |
+| learn_weight_group      | learn_weight_group      | port      |                                                |
+| learn_weight_src        | learn_weight_src        | port      |                                                |
+| learn_weight_dst        | learn_weight_dst        | port      |                                                |
+| learn_weight_data       | learn_weight_data       | port      |                                                |
+| learn_weight_exc        | learn_weight_exc        | port      |                                                |
+| learn_weight_is_inter   | learn_weight_is_inter   | port      |                                                |
+| learn_weight_dst_group  | learn_weight_dst_group  | port      |                                                |
+| learn_weight_fanout_idx | learn_weight_fanout_idx | port      |                                                |
+| learn_weight_ready      | learn_weight_ready      | port      |                                                |
+| snn_enable              | snn_enable              | port      |                                                |
+| snn_reset               | snn_reset               | port      |                                                |
+| threshold_out           | threshold_out           | port      |                                                |
+| leak_rate_out           | leak_rate_out           | port      |                                                |
+| snn_ready               | snn_ready               | port      |                                                |
+| snn_busy                | snn_busy                | port      |                                                |
++-------------------------+-------------------------+-----------+------------------------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------------------------+-----+--------+---------------------------+-----------+------------------------+---------+
+| Name                                             | DSP | Pragma | Variable                  | Op        | Impl                   | Latency |
++--------------------------------------------------+-----+--------+---------------------------+-----------+------------------------+---------+
+| + snn_top_hls                                    | 13  |        |                           |           |                        |         |
+|   checkpoint_mode_fu_1833_p2                     |     |        | checkpoint_mode           | seteq     | auto                   | 0       |
+|   stdp_mode_fu_1839_p2                           |     |        | stdp_mode                 | seteq     | auto                   | 0       |
+|   stdp_active_fu_1845_p2                         |     |        | stdp_active               | and       | auto                   | 0       |
+|   icmp_ln740_fu_1851_p2                          |     |        | icmp_ln740                | seteq     | auto                   | 0       |
+|   time_steps_1_fu_1861_p3                        |     |        | time_steps_1              | select    | auto_sel               | 0       |
+|   xor_ln759_fu_1897_p2                           |     |        | xor_ln759                 | xor       | auto                   | 0       |
+|   or_ln759_fu_1903_p2                            |     |        | or_ln759                  | or        | auto                   | 0       |
+|   icmp_ln371_fu_2047_p2                          |     |        | icmp_ln371                | setlt     | auto                   | 0       |
+|   icmp_ln371_1_fu_2053_p2                        |     |        | icmp_ln371_1              | setlt     | auto                   | 0       |
+|   icmp_ln371_2_fu_2059_p2                        |     |        | icmp_ln371_2              | setlt     | auto                   | 0       |
+|   icmp_ln371_3_fu_2065_p2                        |     |        | icmp_ln371_3              | setlt     | auto                   | 0       |
+|   icmp_ln371_4_fu_2071_p2                        |     |        | icmp_ln371_4              | setlt     | auto                   | 0       |
+|   icmp_ln371_5_fu_2077_p2                        |     |        | icmp_ln371_5              | setlt     | auto                   | 0       |
+|   icmp_ln371_6_fu_2083_p2                        |     |        | icmp_ln371_6              | setlt     | auto                   | 0       |
+|   icmp_ln371_7_fu_2089_p2                        |     |        | icmp_ln371_7              | setlt     | auto                   | 0       |
+|   icmp_ln371_8_fu_2095_p2                        |     |        | icmp_ln371_8              | setlt     | auto                   | 0       |
+|   g_0_i_i8_fu_2213_p18                           |     |        | select_ln371              | select    | auto_sel               | 0       |
+|   xor_ln371_fu_2109_p2                           |     |        | xor_ln371                 | xor       | auto                   | 0       |
+|   and_ln371_fu_2115_p2                           |     |        | and_ln371                 | and       | auto                   | 0       |
+|   xor_ln371_1_fu_2121_p2                         |     |        | xor_ln371_1               | xor       | auto                   | 0       |
+|   and_ln371_1_fu_2127_p2                         |     |        | and_ln371_1               | and       | auto                   | 0       |
+|   xor_ln371_2_fu_2133_p2                         |     |        | xor_ln371_2               | xor       | auto                   | 0       |
+|   and_ln371_2_fu_2139_p2                         |     |        | and_ln371_2               | and       | auto                   | 0       |
+|   xor_ln371_3_fu_2145_p2                         |     |        | xor_ln371_3               | xor       | auto                   | 0       |
+|   and_ln371_3_fu_2151_p2                         |     |        | and_ln371_3               | and       | auto                   | 0       |
+|   xor_ln371_4_fu_2157_p2                         |     |        | xor_ln371_4               | xor       | auto                   | 0       |
+|   and_ln371_4_fu_2163_p2                         |     |        | and_ln371_4               | and       | auto                   | 0       |
+|   xor_ln371_5_fu_2169_p2                         |     |        | xor_ln371_5               | xor       | auto                   | 0       |
+|   and_ln371_5_fu_2175_p2                         |     |        | and_ln371_5               | and       | auto                   | 0       |
+|   xor_ln371_6_fu_2181_p2                         |     |        | xor_ln371_6               | xor       | auto                   | 0       |
+|   and_ln371_6_fu_2187_p2                         |     |        | and_ln371_6               | and       | auto                   | 0       |
+|   sparsemux_19_8_4_1_1_U182                      |     |        | g_0_i_i8                  | sparsemux | onehotencoding_realdef | 0       |
+|   src_g_fu_2261_p3                               |     |        | src_g                     | select    | auto_sel               | 0       |
+|   icmp_ln371_9_fu_2269_p2                        |     |        | icmp_ln371_9              | setlt     | auto                   | 0       |
+|   icmp_ln371_10_fu_2275_p2                       |     |        | icmp_ln371_10             | setlt     | auto                   | 0       |
+|   icmp_ln371_11_fu_2281_p2                       |     |        | icmp_ln371_11             | setlt     | auto                   | 0       |
+|   icmp_ln371_12_fu_2287_p2                       |     |        | icmp_ln371_12             | setlt     | auto                   | 0       |
+|   icmp_ln371_13_fu_2293_p2                       |     |        | icmp_ln371_13             | setlt     | auto                   | 0       |
+|   icmp_ln371_14_fu_2299_p2                       |     |        | icmp_ln371_14             | setlt     | auto                   | 0       |
+|   icmp_ln371_15_fu_2305_p2                       |     |        | icmp_ln371_15             | setlt     | auto                   | 0       |
+|   icmp_ln371_16_fu_2311_p2                       |     |        | icmp_ln371_16             | setlt     | auto                   | 0       |
+|   icmp_ln371_17_fu_2317_p2                       |     |        | icmp_ln371_17             | setlt     | auto                   | 0       |
+|   g_0_i23_i6_fu_2435_p18                         |     |        | select_ln371_1            | select    | auto_sel               | 0       |
+|   xor_ln371_7_fu_2331_p2                         |     |        | xor_ln371_7               | xor       | auto                   | 0       |
+|   and_ln371_7_fu_2337_p2                         |     |        | and_ln371_7               | and       | auto                   | 0       |
+|   xor_ln371_8_fu_2343_p2                         |     |        | xor_ln371_8               | xor       | auto                   | 0       |
+|   and_ln371_8_fu_2349_p2                         |     |        | and_ln371_8               | and       | auto                   | 0       |
+|   xor_ln371_9_fu_2355_p2                         |     |        | xor_ln371_9               | xor       | auto                   | 0       |
+|   and_ln371_9_fu_2361_p2                         |     |        | and_ln371_9               | and       | auto                   | 0       |
+|   xor_ln371_10_fu_2367_p2                        |     |        | xor_ln371_10              | xor       | auto                   | 0       |
+|   and_ln371_10_fu_2373_p2                        |     |        | and_ln371_10              | and       | auto                   | 0       |
+|   xor_ln371_11_fu_2379_p2                        |     |        | xor_ln371_11              | xor       | auto                   | 0       |
+|   and_ln371_11_fu_2385_p2                        |     |        | and_ln371_11              | and       | auto                   | 0       |
+|   xor_ln371_12_fu_2391_p2                        |     |        | xor_ln371_12              | xor       | auto                   | 0       |
+|   and_ln371_12_fu_2397_p2                        |     |        | and_ln371_12              | and       | auto                   | 0       |
+|   xor_ln371_13_fu_2403_p2                        |     |        | xor_ln371_13              | xor       | auto                   | 0       |
+|   and_ln371_13_fu_2409_p2                        |     |        | and_ln371_13              | and       | auto                   | 0       |
+|   sparsemux_19_8_4_1_1_U183                      |     |        | g_0_i23_i6                | sparsemux | onehotencoding_realdef | 0       |
+|   dst_g_fu_2483_p3                               |     |        | dst_g                     | select    | auto_sel               | 0       |
+|   icmp_ln384_fu_2491_p2                          |     |        | icmp_ln384                | seteq     | auto                   | 0       |
+|   icmp_ln385_fu_2497_p2                          |     |        | icmp_ln385                | seteq     | auto                   | 0       |
+|   and_ln384_fu_2503_p2                           |     |        | and_ln384                 | and       | auto                   | 0       |
+|   icmp_ln384_1_fu_2509_p2                        |     |        | icmp_ln384_1              | seteq     | auto                   | 0       |
+|   icmp_ln385_1_fu_2515_p2                        |     |        | icmp_ln385_1              | seteq     | auto                   | 0       |
+|   and_ln384_1_fu_2521_p2                         |     |        | and_ln384_1               | and       | auto                   | 0       |
+|   icmp_ln384_2_fu_2527_p2                        |     |        | icmp_ln384_2              | seteq     | auto                   | 0       |
+|   icmp_ln385_2_fu_2533_p2                        |     |        | icmp_ln385_2              | seteq     | auto                   | 0       |
+|   and_ln384_2_fu_2539_p2                         |     |        | and_ln384_2               | and       | auto                   | 0       |
+|   icmp_ln384_3_fu_2545_p2                        |     |        | icmp_ln384_3              | seteq     | auto                   | 0       |
+|   icmp_ln385_3_fu_2551_p2                        |     |        | icmp_ln385_3              | seteq     | auto                   | 0       |
+|   and_ln384_3_fu_2557_p2                         |     |        | and_ln384_3               | and       | auto                   | 0       |
+|   icmp_ln384_4_fu_2563_p2                        |     |        | icmp_ln384_4              | seteq     | auto                   | 0       |
+|   icmp_ln385_4_fu_2569_p2                        |     |        | icmp_ln385_4              | seteq     | auto                   | 0       |
+|   and_ln384_4_fu_2575_p2                         |     |        | and_ln384_4               | and       | auto                   | 0       |
+|   icmp_ln384_5_fu_2581_p2                        |     |        | icmp_ln384_5              | seteq     | auto                   | 0       |
+|   and_ln384_5_fu_2587_p2                         |     |        | and_ln384_5               | and       | auto                   | 0       |
+|   icmp_ln384_6_fu_2593_p2                        |     |        | icmp_ln384_6              | seteq     | auto                   | 0       |
+|   and_ln384_6_fu_2599_p2                         |     |        | and_ln384_6               | and       | auto                   | 0       |
+|   icmp_ln384_7_fu_2605_p2                        |     |        | icmp_ln384_7              | seteq     | auto                   | 0       |
+|   and_ln384_7_fu_2611_p2                         |     |        | and_ln384_7               | and       | auto                   | 0       |
+|   and_ln384_8_fu_2617_p2                         |     |        | and_ln384_8               | and       | auto                   | 0       |
+|   xor_ln384_fu_2623_p2                           |     |        | xor_ln384                 | xor       | auto                   | 0       |
+|   and_ln384_9_fu_2629_p2                         |     |        | and_ln384_9               | and       | auto                   | 0       |
+|   or_ln384_fu_2635_p2                            |     |        | or_ln384                  | or        | auto                   | 0       |
+|   xor_ln384_1_fu_2641_p2                         |     |        | xor_ln384_1               | xor       | auto                   | 0       |
+|   and_ln384_10_fu_2647_p2                        |     |        | and_ln384_10              | and       | auto                   | 0       |
+|   or_ln384_1_fu_2653_p2                          |     |        | or_ln384_1                | or        | auto                   | 0       |
+|   xor_ln384_2_fu_2659_p2                         |     |        | xor_ln384_2               | xor       | auto                   | 0       |
+|   and_ln384_11_fu_2665_p2                        |     |        | and_ln384_11              | and       | auto                   | 0       |
+|   or_ln384_2_fu_2671_p2                          |     |        | or_ln384_2                | or        | auto                   | 0       |
+|   xor_ln384_3_fu_2677_p2                         |     |        | xor_ln384_3               | xor       | auto                   | 0       |
+|   and_ln384_12_fu_2683_p2                        |     |        | and_ln384_12              | and       | auto                   | 0       |
+|   or_ln384_3_fu_2689_p2                          |     |        | or_ln384_3                | or        | auto                   | 0       |
+|   xor_ln384_4_fu_2695_p2                         |     |        | xor_ln384_4               | xor       | auto                   | 0       |
+|   and_ln384_13_fu_2701_p2                        |     |        | and_ln384_13              | and       | auto                   | 0       |
+|   or_ln384_4_fu_2707_p2                          |     |        | or_ln384_4                | or        | auto                   | 0       |
+|   xor_ln384_5_fu_2713_p2                         |     |        | xor_ln384_5               | xor       | auto                   | 0       |
+|   and_ln384_14_fu_2719_p2                        |     |        | and_ln384_14              | and       | auto                   | 0       |
+|   sparsemux_17_7_3_1_1_U184                      |     |        | conn_idx                  | sparsemux | onehotencoding_realdef | 0       |
+|   local_src_fu_2825_p2                           |     |        | local_src                 | sub       | fabric                 | 0       |
+|   local_dst_fu_2839_p2                           |     |        | local_dst                 | sub       | fabric                 | 0       |
+|   mac_muladd_14s_11ns_14s_24_4_1_U185            | 1   |        | mul_ln406                 | mul       | dsp_slice              | 3       |
+|   mac_muladd_14s_11ns_14s_24_4_1_U185            | 1   |        | add_ln406                 | add       | dsp_slice              | 3       |
+|   add_ln406_1_fu_2855_p2                         |     |        | add_ln406_1               | add       | fabric                 | 0       |
+|   or_ln384_5_fu_2791_p2                          |     |        | or_ln384_5                | or        | auto                   | 0       |
+|   or_ln384_6_fu_2797_p2                          |     |        | or_ln384_6                | or        | auto                   | 0       |
+|   and_ln384_15_fu_2803_p2                        |     |        | and_ln384_15              | and       | auto                   | 0       |
+|   and_ln384_16_fu_2809_p2                        |     |        | and_ln384_16              | and       | auto                   | 0       |
+|   widx_fu_2860_p3                                |     |        | widx                      | select    | auto_sel               | 0       |
+|   icmp_ln132_fu_2888_p2                          |     |        | icmp_ln132                | setne     | auto                   | 0       |
+|   icmp_ln133_fu_2894_p2                          |     |        | icmp_ln133                | setlt     | auto                   | 0       |
+|   select_ln132_1_fu_2908_p3                      |     |        | select_ln132_1            | select    | auto_sel               | 0       |
+|   or_ln132_fu_2916_p2                            |     |        | or_ln132                  | or        | auto                   | 0       |
+|   select_ln132_fu_2922_p3                        |     |        | select_ln132              | select    | auto_sel               | 0       |
+|   xor_ln859_fu_2976_p2                           |     |        | xor_ln859                 | xor       | auto                   | 0       |
+|   or_ln859_fu_2981_p2                            |     |        | or_ln859                  | or        | auto                   | 0       |
+|   icmp_ln875_fu_2987_p2                          |     |        | icmp_ln875                | setne     | auto                   | 0       |
+|   and_ln875_fu_2992_p2                           |     |        | and_ln875                 | and       | auto                   | 0       |
+|   icmp_ln886_fu_3016_p2                          |     |        | icmp_ln886                | seteq     | auto                   | 0       |
+|   p_not59_fu_3021_p2                             |     |        | p_not59                   | xor       | auto                   | 0       |
+|   spike_in_ready_0_0_0_not_fu_3026_p2            |     |        | spike_in_ready_0_0_0_not  | xor       | auto                   | 0       |
+|   brmerge60_fu_3031_p2                           |     |        | brmerge60                 | or        | auto                   | 0       |
+|   p_not62_fu_3037_p2                             |     |        | p_not62                   | xor       | auto                   | 0       |
+|   brmerge63_fu_3042_p2                           |     |        | brmerge63                 | or        | auto                   | 0       |
+|   spike_out_valid_0_0_0_not_fu_3048_p2           |     |        | spike_out_valid_0_0_0_not | xor       | auto                   | 0       |
+|   brmerge65_fu_3053_p2                           |     |        | brmerge65                 | or        | auto                   | 0       |
+|   brmerge68_demorgan_fu_3059_p2                  |     |        | brmerge68_demorgan        | and       | auto                   | 0       |
+|   brmerge68_fu_3063_p2                           |     |        | brmerge68                 | xor       | auto                   | 0       |
+|   brmerge69_fu_3069_p2                           |     |        | brmerge69                 | or        | auto                   | 0       |
+|   learning_params_6_not_fu_3073_p2               |     |        | learning_params_6_not     | xor       | auto                   | 0       |
+|   brmerge14_fu_3078_p2                           |     |        | brmerge14                 | or        | auto                   | 0       |
+|   xor_ln902_fu_3084_p2                           |     |        | xor_ln902                 | xor       | auto                   | 0       |
+|   or_ln902_fu_3090_p2                            |     |        | or_ln902                  | or        | auto                   | 0       |
+|   cmp_i_i_not_fu_3095_p2                         |     |        | cmp_i_i_not               | setne     | auto                   | 0       |
+|   not_brmerge71_fu_3100_p2                       |     |        | not_brmerge71             | and       | auto                   | 0       |
+|   icmp_ln886_1_fu_3132_p2                        |     |        | icmp_ln886_1              | seteq     | auto                   | 0       |
+|   t_2_fu_3137_p2                                 |     |        | t_2                       | add       | fabric                 | 0       |
+|   and_ln890_fu_3143_p2                           |     |        | and_ln890                 | and       | auto                   | 0       |
+|   new_elig_fu_3287_p2                            |     |        | new_elig                  | add       | fabric                 | 0       |
+|   icmp_ln534_fu_3303_p2                          |     |        | icmp_ln534                | seteq     | auto                   | 0       |
+|   select_ln534_fu_3313_p3                        |     |        | select_ln534              | select    | auto_sel               | 0       |
+|   grp_fu_1665_p2                                 |     |        | add_ln947                 | add       | fabric                 | 0       |
+|   add_ln950_fu_3322_p2                           |     |        | add_ln950                 | add       | fabric                 | 0       |
+|   xor_ln1013_fu_3415_p2                          |     |        | xor_ln1013                | xor       | auto                   | 0       |
+|   new_elig_1_fu_3436_p2                          |     |        | new_elig_1                | add       | fabric                 | 0       |
+|   icmp_ln541_fu_3452_p2                          |     |        | icmp_ln541                | seteq     | auto                   | 0       |
+|   select_ln541_fu_3462_p3                        |     |        | select_ln541              | select    | auto_sel               | 0       |
+|   grp_fu_1665_p2                                 |     |        | add_ln1024                | add       | fabric                 | 0       |
+|   and_ln1030_fu_3471_p2                          |     |        | and_ln1030                | and       | auto                   | 0       |
+|   full_last_fu_3500_p2                           |     |        | full_last                 | setgt     | auto                   | 0       |
+|   next_pos_fu_3510_p2                            |     |        | next_pos                  | add       | fabric                 | 0       |
+|   icmp_ln1061_fu_3516_p2                         |     |        | icmp_ln1061               | setlt     | auto                   | 0       |
+|   chunk_last_fu_3521_p2                          |     |        | chunk_last                | xor       | auto                   | 0       |
+|   chunk_last_1_fu_3527_p2                        |     |        | chunk_last_1              | and       | auto                   | 0       |
+|   w_pkt_last_fu_3532_p2                          |     |        | w_pkt_last                | or        | auto                   | 0       |
+|   add_ln1069_fu_3538_p2                          |     |        | add_ln1069                | add       | fabric                 | 0       |
+|   icmp_ln1070_fu_3544_p2                         |     |        | icmp_ln1070               | setgt     | auto                   | 0       |
+|   select_ln1070_fu_3550_p3                       |     |        | select_ln1070             | select    | auto_sel               | 0       |
+|   select_ln1073_fu_3564_p3                       |     |        | select_ln1073             | select    | auto_sel               | 0       |
+|   add_ln1081_fu_3594_p2                          |     |        | add_ln1081                | add       | fabric                 | 0       |
+|   or_ln1108_fu_3184_p2                           |     |        | or_ln1108                 | or        | auto                   | 0       |
+|   and_ln1108_fu_3190_p2                          |     |        | and_ln1108                | and       | auto                   | 0       |
+|  + snn_top_hls_Pipeline_RESET_ELIG               | 0   |        |                           |           |                        |         |
+|    icmp_ln784_fu_86_p2                           |     |        | icmp_ln784                | seteq     | auto                   | 0       |
+|    add_ln784_fu_92_p2                            |     |        | add_ln784                 | add       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_RESET_TRACES             | 0   |        |                           |           |                        |         |
+|    icmp_ln792_fu_86_p2                           |     |        | icmp_ln792                | seteq     | auto                   | 0       |
+|    add_ln792_fu_92_p2                            |     |        | add_ln792                 | add       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_RESET_ENCODER            | 0   |        |                           |           |                        |         |
+|    icmp_ln799_fu_90_p2                           |     |        | icmp_ln799                | seteq     | auto                   | 0       |
+|    add_ln799_fu_96_p2                            |     |        | add_ln799                 | add       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_INIT_WEIGHT              | 0   |        |                           |           |                        |         |
+|    icmp_ln806_fu_62_p2                           |     |        | icmp_ln806                | seteq     | auto                   | 0       |
+|    add_ln806_fu_68_p2                            |     |        | add_ln806                 | add       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_LOAD_FRAME               | 0   |        |                           |           |                        |         |
+|    add_ln860_fu_174_p2                           |     |        | add_ln860                 | add       | fabric                 | 0       |
+|    xor_ln869_fu_248_p2                           |     |        | xor_ln869                 | xor       | auto                   | 0       |
+|    icmp_ln860_fu_254_p2                          |     |        | icmp_ln860                | setlt     | auto                   | 0       |
+|    or_cond75_fu_260_p2                           |     |        | or_cond75                 | and       | auto                   | 0       |
+|  + decay_all_traces                              | 2   |        |                           |           |                        |         |
+|   + decay_all_traces_Pipeline_DECAY_PRE_TRACE    | 1   |        |                           |           |                        |         |
+|     icmp_ln210_fu_97_p2                          |     |        | icmp_ln210                | seteq     | auto                   | 0       |
+|     add_ln210_fu_103_p2                          |     |        | add_ln210                 | add       | fabric                 | 0       |
+|     mul_8ns_8ns_16_3_1_U17                       | 1   | yes    | mul_decay_pre             | mul       | dsp                    | 0       |
+|     sub_ln216_fu_138_p2                          |     |        | sub_ln216                 | sub       | fabric                 | 0       |
+|   + decay_all_traces_Pipeline_DECAY_POST_TRACE   | 1   |        |                           |           |                        |         |
+|     icmp_ln218_fu_97_p2                          |     |        | icmp_ln218                | seteq     | auto                   | 0       |
+|     add_ln218_fu_103_p2                          |     |        | add_ln218                 | add       | fabric                 | 0       |
+|     mul_8ns_8ns_16_3_1_U21                       | 1   | yes    | mul_decay_post            | mul       | dsp                    | 0       |
+|     sub_ln224_fu_138_p2                          |     |        | sub_ln224                 | sub       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_WEIGHT_SUM               | 0   |        |                           |           |                        |         |
+|    icmp_ln1137_fu_81_p2                          |     |        | icmp_ln1137               | seteq     | auto                   | 0       |
+|    add_ln1137_fu_87_p2                           |     |        | add_ln1137                | add       | fabric                 | 0       |
+|    weight_sum_1_fu_110_p2                        |     |        | weight_sum_1              | add       | fabric                 | 0       |
+|  + snn_top_hls_Pipeline_ENCODER_LOOP             | 0   |        |                           |           |                        |         |
+|    cmp_i_i13_i_fu_410_p2                         |     |        | cmp_i_i13_i               | seteq     | auto                   | 0       |
+|    icmp_ln93_fu_434_p2                           |     |        | icmp_ln93                 | setlt     | auto                   | 0       |
+|    icmp_ln96_fu_462_p2                           |     |        | icmp_ln96                 | setlt     | auto                   | 0       |
+|    add_ln69_fu_490_p2                            |     |        | add_ln69                  | add       | fabric                 | 0       |
+|    icmp_ln72_fu_496_p2                           |     |        | icmp_ln72                 | setgt     | auto                   | 0       |
+|    sub_ln73_fu_501_p2                            |     |        | sub_ln73                  | sub       | fabric                 | 0       |
+|    select_ln72_fu_506_p3                         |     |        | select_ln72               | select    | auto_sel               | 0       |
+|    icmp_ln77_fu_515_p2                           |     |        | icmp_ln77                 | setlt     | auto                   | 0       |
+|    add_ln55_fu_598_p2                            |     |        | add_ln55                  | add       | fabric                 | 0       |
+|    sub_ln79_fu_520_p2                            |     |        | sub_ln79                  | sub       | fabric                 | 0       |
+|    icmp_ln96_1_fu_480_p2                         |     |        | icmp_ln96_1               | setlt     | auto                   | 0       |
+|    add_ln69_1_fu_529_p2                          |     |        | add_ln69_1                | add       | fabric                 | 0       |
+|    icmp_ln72_1_fu_535_p2                         |     |        | icmp_ln72_1               | setgt     | auto                   | 0       |
+|    sub_ln73_1_fu_540_p2                          |     |        | sub_ln73_1                | sub       | fabric                 | 0       |
+|    select_ln72_1_fu_545_p3                       |     |        | select_ln72_1             | select    | auto_sel               | 0       |
+|    icmp_ln77_1_fu_554_p2                         |     |        | icmp_ln77_1               | setlt     | auto                   | 0       |
+|    add_ln55_1_fu_622_p2                          |     |        | add_ln55_1                | add       | fabric                 | 0       |
+|    sub_ln79_1_fu_559_p2                          |     |        | sub_ln79_1                | sub       | fabric                 | 0       |
+|    ch_3_fu_564_p2                                |     |        | ch_3                      | add       | fabric                 | 0       |
+|  + process_pre_spike_aer                         | 4   |        |                           |           |                        |         |
+|    new_trace_fu_281_p2                           |     |        | new_trace                 | add       | fabric                 | 0       |
+|    select_ln247_fu_299_p3                        |     |        | select_ln247              | select    | auto_sel               | 0       |
+|    icmp_ln255_fu_314_p2                          |     |        | icmp_ln255                | seteq     | auto                   | 0       |
+|    add_ln255_fu_320_p2                           |     |        | add_ln255                 | add       | fabric                 | 0       |
+|    src_end_fu_344_p2                             |     |        | src_end                   | add       | fabric                 | 0       |
+|    icmp_ln260_fu_350_p2                          |     |        | icmp_ln260                | setgt     | auto                   | 0       |
+|    icmp_ln260_1_fu_355_p2                        |     |        | icmp_ln260_1              | setlt     | auto                   | 0       |
+|    xor_ln260_fu_360_p2                           |     |        | xor_ln260                 | xor       | auto                   | 0       |
+|    or_ln260_fu_366_p2                            |     |        | or_ln260                  | or        | auto                   | 0       |
+|    local_src_fu_372_p2                           |     |        | local_src                 | sub       | fabric                 | 0       |
+|    mac_muladd_14s_11ns_20ns_24_4_1_U69           | 1   |        | mul_ln263                 | mul       | dsp_slice              | 3       |
+|    mac_muladd_14s_11ns_20ns_24_4_1_U69           | 1   |        | base_offset               | add       | dsp_slice              | 3       |
+|    add_ln266_fu_387_p2                           |     |        | add_ln266                 | add       | fabric                 | 0       |
+|   + process_pre_spike_aer_Pipeline_LTD_LOOP      | 3   |        |                           |           |                        |         |
+|     icmp_ln266_fu_276_p2                         |     |        | icmp_ln266                | seteq     | auto                   | 0       |
+|     add_ln266_fu_281_p2                          |     |        | add_ln266                 | add       | fabric                 | 0       |
+|     post_id_fu_291_p2                            |     |        | post_id                   | add       | fabric                 | 0       |
+|     icmp_ln277_fu_321_p2                         |     |        | icmp_ln277                | seteq     | auto                   | 0       |
+|     xor_ln283_fu_421_p2                          |     |        | xor_ln283                 | xor       | auto                   | 0       |
+|     mul_4ns_8ns_12_3_1_U44                       | 1   | yes    | mul_dt                    | mul       | dsp                    | 0       |
+|     mul_12ns_16s_28_4_1_U45                      | 1   | yes    | mul_a                     | mul       | dsp                    | 0       |
+|     mul_12s_16s_28_4_1_U46                       | 1   | yes    | mul_ln295                 | mul       | dsp                    | 0       |
+|     w_fu_493_p2                                  |     |        | w                         | sub       | fabric                 | 0       |
+|     icmp_ln132_fu_509_p2                         |     |        | icmp_ln132                | setgt     | auto                   | 0       |
+|     icmp_ln133_fu_515_p2                         |     |        | icmp_ln133                | setlt     | auto                   | 0       |
+|     select_ln132_fu_525_p3                       |     |        | select_ln132              | select    | auto_sel               | 0       |
+|     or_ln132_fu_533_p2                           |     |        | or_ln132                  | or        | auto                   | 0       |
+|     updated_fu_539_p3                            |     |        | updated                   | select    | auto_sel               | 0       |
+|     xor_ln164_fu_331_p2                          |     |        | xor_ln164                 | xor       | auto                   | 0       |
+|     or_ln164_fu_337_p2                           |     |        | or_ln164                  | or        | auto                   | 0       |
+|     or_ln169_fu_351_p2                           |     |        | or_ln169                  | or        | auto                   | 0       |
+|     icmp_ln169_fu_356_p2                         |     |        | icmp_ln169                | seteq     | auto                   | 0       |
+|     learn_bridge_exc                             |     |        | exc                       | xor       | auto                   | 0       |
+|     mag_1_fu_562_p2                              |     |        | mag_1                     | sub       | fabric                 | 0       |
+|     learn_bridge_data                            |     |        | mag_2                     | select    | auto_sel               | 0       |
+|     learn_bridge_is_inter                        |     |        | icmp_ln192                | setne     | auto                   | 0       |
+|     add_ln310_fu_301_p2                          |     |        | add_ln310                 | add       | fabric                 | 0       |
+|  + process_post_spike_aer                        | 3   |        |                           |           |                        |         |
+|    new_trace_fu_267_p2                           |     |        | new_trace                 | add       | fabric                 | 0       |
+|    select_ln334_fu_285_p3                        |     |        | select_ln334              | select    | auto_sel               | 0       |
+|    icmp_ln342_fu_303_p2                          |     |        | icmp_ln342                | seteq     | auto                   | 0       |
+|    add_ln342_fu_309_p2                           |     |        | add_ln342                 | add       | fabric                 | 0       |
+|    dst_end_fu_329_p2                             |     |        | dst_end                   | add       | fabric                 | 0       |
+|    icmp_ln347_fu_335_p2                          |     |        | icmp_ln347                | setgt     | auto                   | 0       |
+|    icmp_ln347_1_fu_340_p2                        |     |        | icmp_ln347_1              | setlt     | auto                   | 0       |
+|    xor_ln347_fu_345_p2                           |     |        | xor_ln347                 | xor       | auto                   | 0       |
+|    or_ln347_fu_351_p2                            |     |        | or_ln347                  | or        | auto                   | 0       |
+|    local_dst_fu_357_p2                           |     |        | local_dst                 | sub       | fabric                 | 0       |
+|    widx_fu_369_p2                                |     |        | widx                      | add       | fabric                 | 0       |
+|   + process_post_spike_aer_Pipeline_LTP_LOOP     | 3   |        |                           |           |                        |         |
+|     icmp_ln353_fu_273_p2                         |     |        | icmp_ln353                | seteq     | auto                   | 0       |
+|     add_ln353_fu_279_p2                          |     |        | add_ln353                 | add       | fabric                 | 0       |
+|     pre_id_fu_289_p2                             |     |        | pre_id                    | add       | fabric                 | 0       |
+|     icmp_ln364_fu_313_p2                         |     |        | icmp_ln364                | seteq     | auto                   | 0       |
+|     distance_fu_419_p2                           |     |        | distance                  | sub       | fabric                 | 0       |
+|     mul_4ns_8ns_12_3_1_U91                       | 1   | yes    | mul_dt                    | mul       | dsp                    | 0       |
+|     mul_12ns_16s_28_4_1_U92                      | 1   | yes    | mul_a                     | mul       | dsp                    | 0       |
+|     mul_12s_16s_28_4_1_U93                       | 1   | yes    | mul_ln382                 | mul       | dsp                    | 0       |
+|     w_fu_479_p2                                  |     |        | w                         | add       | fabric                 | 0       |
+|     icmp_ln132_fu_495_p2                         |     |        | icmp_ln132                | setgt     | auto                   | 0       |
+|     icmp_ln133_fu_501_p2                         |     |        | icmp_ln133                | setlt     | auto                   | 0       |
+|     select_ln132_fu_511_p3                       |     |        | select_ln132              | select    | auto_sel               | 0       |
+|     or_ln132_fu_519_p2                           |     |        | or_ln132                  | or        | auto                   | 0       |
+|     updated_fu_525_p3                            |     |        | updated                   | select    | auto_sel               | 0       |
+|     xor_ln164_fu_323_p2                          |     |        | xor_ln164                 | xor       | auto                   | 0       |
+|     and_ln164_fu_328_p2                          |     |        | and_ln164                 | and       | auto                   | 0       |
+|     icmp_ln169_fu_343_p2                         |     |        | icmp_ln169                | setne     | auto                   | 0       |
+|     or_ln169_fu_349_p2                           |     |        | or_ln169                  | or        | auto                   | 0       |
+|     learn_bridge_exc                             |     |        | exc                       | xor       | auto                   | 0       |
+|     mag_3_fu_548_p2                              |     |        | mag_3                     | sub       | fabric                 | 0       |
+|     learn_bridge_data                            |     |        | mag_4                     | select    | auto_sel               | 0       |
+|     learn_bridge_is_inter                        |     |        | icmp_ln192                | setne     | auto                   | 0       |
+|     add_ln397_fu_409_p2                          |     |        | add_ln397                 | add       | fabric                 | 0       |
+|  + apply_rstdp_reward                            | 3   |        |                           |           |                        |         |
+|    icmp_ln420_fu_297_p2                          |     |        | icmp_ln420                | setne     | auto                   | 0       |
+|    and_ln420_fu_303_p2                           |     |        | and_ln420                 | and       | auto                   | 0       |
+|    reward_mag_fu_317_p2                          |     |        | reward_mag                | sub       | fabric                 | 0       |
+|    reward_mag_1_fu_323_p3                        |     |        | reward_mag_1              | select    | auto_sel               | 0       |
+|    icmp_ln427_fu_341_p2                          |     |        | icmp_ln427                | setne     | auto                   | 0       |
+|    icmp_ln428_fu_357_p2                          |     |        | icmp_ln428                | setne     | auto                   | 0       |
+|    icmp_ln429_fu_373_p2                          |     |        | icmp_ln429                | setne     | auto                   | 0       |
+|    shift_sel_fu_407_p6                           |     |        | select_ln429              | select    | auto_sel               | 0       |
+|    xor_ln427_fu_387_p2                           |     |        | xor_ln427                 | xor       | auto                   | 0       |
+|    and_ln428_fu_393_p2                           |     |        | and_ln428                 | and       | auto                   | 0       |
+|    sparsemux_7_2_2_1_1_U156                      |     |        | shift_sel                 | sparsemux | onehotencoding_realdef | 0       |
+|    icmp_ln437_fu_435_p2                          |     |        | icmp_ln437                | seteq     | auto                   | 0       |
+|    add_ln437_fu_441_p2                           |     |        | add_ln437                 | add       | fabric                 | 0       |
+|    icmp_ln441_fu_468_p2                          |     |        | icmp_ln441                | seteq     | auto                   | 0       |
+|    add_ln441_fu_473_p2                           |     |        | add_ln441                 | add       | fabric                 | 0       |
+|    add_ln441_1_fu_501_p2                         |     |        | add_ln441_1               | add       | fabric                 | 0       |
+|    add_ln445_fu_483_p2                           |     |        | add_ln445                 | add       | fabric                 | 0       |
+|    icmp_ln447_fu_506_p2                          |     |        | icmp_ln447                | seteq     | auto                   | 0       |
+|    mac_muladd_11ns_10ns_20ns_21_4_1_U157         | 1   |        | mul_ln452                 | mul       | dsp_slice              | 3       |
+|    mac_muladd_11ns_10ns_20ns_21_4_1_U157         | 1   |        | add_ln452                 | add       | dsp_slice              | 3       |
+|   + apply_rstdp_reward_Pipeline_RSTDP_INNER      | 2   |        |                           |           |                        |         |
+|     icmp_ln452_fu_309_p2                         |     |        | icmp_ln452                | seteq     | auto                   | 0       |
+|     add_ln452_1_fu_315_p2                        |     |        | add_ln452_1               | add       | fabric                 | 0       |
+|     post_id_fu_325_p2                            |     |        | post_id                   | add       | fabric                 | 0       |
+|     icmp_ln458_fu_356_p2                         |     |        | icmp_ln458                | seteq     | auto                   | 0       |
+|     mul_8s_8s_16_3_1_U129                        | 1   | yes    | mul_elig                  | mul       | dsp                    | 0       |
+|     icmp_ln466_fu_509_p2                         |     |        | icmp_ln466                | seteq     | auto                   | 0       |
+|     icmp_ln466_1_fu_514_p2                       |     |        | icmp_ln466_1              | seteq     | auto                   | 0       |
+|     icmp_ln466_2_fu_519_p2                       |     |        | icmp_ln466_2              | seteq     | auto                   | 0       |
+|     sparsemux_9_3_7_1_1_U130                     |     |        | base_scaled_4             | sparsemux | onehotencoding_realdef | 0       |
+|     mul_7s_16s_23_3_1_U131                       | 1   | yes    | mul_rs                    | mul       | dsp                    | 0       |
+|     delta_fu_581_p2                              |     |        | delta                     | sub       | fabric                 | 0       |
+|     delta_1_fu_587_p3                            |     |        | delta_1                   | select    | auto_sel               | 0       |
+|     w_fu_598_p2                                  |     |        | w                         | add       | fabric                 | 0       |
+|     icmp_ln132_fu_614_p2                         |     |        | icmp_ln132                | setgt     | auto                   | 0       |
+|     icmp_ln133_fu_620_p2                         |     |        | icmp_ln133                | setlt     | auto                   | 0       |
+|     select_ln132_fu_630_p3                       |     |        | select_ln132              | select    | auto_sel               | 0       |
+|     or_ln132_fu_638_p2                           |     |        | or_ln132                  | or        | auto                   | 0       |
+|     updated_fu_644_p3                            |     |        | updated                   | select    | auto_sel               | 0       |
+|     xor_ln164_fu_375_p2                          |     |        | xor_ln164                 | xor       | auto                   | 0       |
+|     or_ln164_fu_381_p2                           |     |        | or_ln164                  | or        | auto                   | 0       |
+|     or_ln169_fu_395_p2                           |     |        | or_ln169                  | or        | auto                   | 0       |
+|     icmp_ln169_fu_400_p2                         |     |        | icmp_ln169                | seteq     | auto                   | 0       |
+|     learn_bridge_exc                             |     |        | exc                       | xor       | auto                   | 0       |
+|     mag_5_fu_667_p2                              |     |        | mag_5                     | sub       | fabric                 | 0       |
+|     learn_bridge_data                            |     |        | mag_6                     | select    | auto_sel               | 0       |
+|     learn_bridge_is_inter                        |     |        | icmp_ln192                | setne     | auto                   | 0       |
+|     add_ln493_fu_336_p2                          |     |        | add_ln493                 | add       | fabric                 | 0       |
+|  + decay_eligibility_traces                      | 0   |        |                           |           |                        |         |
+|   + decay_eligibility_traces_Pipeline_DECAY_PRE  | 0   |        |                           |           |                        |         |
+|     icmp_ln507_fu_69_p2                          |     |        | icmp_ln507                | seteq     | auto                   | 0       |
+|     add_ln507_fu_75_p2                           |     |        | add_ln507                 | add       | fabric                 | 0       |
+|     sub_ln513_fu_105_p2                          |     |        | sub_ln513                 | sub       | fabric                 | 0       |
+|   + decay_eligibility_traces_Pipeline_DECAY_POST | 0   |        |                           |           |                        |         |
+|     icmp_ln517_fu_69_p2                          |     |        | icmp_ln517                | seteq     | auto                   | 0       |
+|     add_ln517_fu_75_p2                           |     |        | add_ln517                 | add       | fabric                 | 0       |
+|     sub_ln522_fu_105_p2                          |     |        | sub_ln522                 | sub       | fabric                 | 0       |
++--------------------------------------------------+-----+--------+---------------------------+-----------+------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++-------------------------------------+------------+-----------+------+------+--------+--------------------------------+--------+---------+------------------+
+| Name                                | Usage      | Type      | BRAM | URAM | Pragma | Variable                       | Impl   | Latency | Bitwidth, Depth, |
+|                                     |            |           |      |      |        |                                |        |         | Banks            |
++-------------------------------------+------------+-----------+------+------+--------+--------------------------------+--------+---------+------------------+
+| + snn_top_hls                       |            |           | 211  | 0    |        |                                |        |         |                  |
+|   ctrl_s_axi_U                      | interface  | s_axilite |      |      |        |                                |        |         |                  |
+|   encoder_spikes_fifo_U             | fifo array |           | 3    |      |        | encoder_spikes                 | memory | 0       | 41, 32, 1        |
+|   pre_eligibility_U                 | ram_2p     |           |      |      | pragma | pre_eligibility                | lutram | 1       | 8, 4890, 1       |
+|   post_eligibility_U                | ram_2p     |           |      |      | pragma | post_eligibility               | lutram | 1       | 8, 4890, 1       |
+|   pre_traces_U                      | ram_2p     |           |      |      | pragma | pre_traces                     | lutram | 1       | 8, 4890, 1       |
+|   post_traces_U                     | ram_2p     |           |      |      | pragma | post_traces                    | lutram | 1       | 8, 4890, 1       |
+|   p_ZL17encoder_phase_acc_0_U       | ram_2p     |           |      |      | pragma | p_ZL17encoder_phase_acc_0      | lutram | 1       | 16, 392, 1       |
+|   p_ZL17encoder_phase_acc_1_U       | ram_2p     |           |      |      | pragma | p_ZL17encoder_phase_acc_1      | lutram | 1       | 16, 392, 1       |
+|   weight_memory_U                   | ram_t2p    |           | 206  |      | pragma | weight_memory                  | bram   | 1       | 4, 843776, 1     |
+|   CONNECTION_TABLE_src_id_start_U   | rom_1p     |           |      |      |        | CONNECTION_TABLE_src_id_start  | auto   | 1       | 12, 8, 1         |
+|   CONNECTION_TABLE_dst_id_start_U   | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_id_start  | auto   | 1       | 13, 8, 1         |
+|   CONNECTION_TABLE_weight_offset_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_weight_offset | auto   | 1       | 20, 8, 1         |
+|   CONNECTION_TABLE_dst_size_U       | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_size      | auto   | 1       | 11, 8, 1         |
+|   p_ZL13encoder_frame_0_U           | ram_t2p    |           | 1    |      |        | p_ZL13encoder_frame_0          | auto   | 1       | 8, 392, 1        |
+|   p_ZL13encoder_frame_1_U           | ram_t2p    |           | 1    |      |        | p_ZL13encoder_frame_1          | auto   | 1       | 8, 392, 1        |
+|   CONNECTION_TABLE_src_size_U       | rom_1p     |           |      |      |        | CONNECTION_TABLE_src_size      | auto   | 1       | 11, 8, 1         |
+|  + process_pre_spike_aer            |            |           | 0    | 0    |        |                                |        |         |                  |
+|    CONNECTION_TABLE_src_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_src_id_start  | auto   | 1       | 12, 8, 1         |
+|    CONNECTION_TABLE_weight_offset_U | rom_1p     |           |      |      |        | CONNECTION_TABLE_weight_offset | auto   | 1       | 20, 8, 1         |
+|    CONNECTION_TABLE_dst_size_U      | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_size      | auto   | 1       | 11, 8, 1         |
+|    CONNECTION_TABLE_dst_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_id_start  | auto   | 1       | 13, 8, 1         |
+|  + process_post_spike_aer           |            |           | 0    | 0    |        |                                |        |         |                  |
+|    CONNECTION_TABLE_dst_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_id_start  | auto   | 1       | 13, 8, 1         |
+|    CONNECTION_TABLE_dst_size_U      | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_size      | auto   | 1       | 11, 8, 1         |
+|    CONNECTION_TABLE_weight_offset_U | rom_1p     |           |      |      |        | CONNECTION_TABLE_weight_offset | auto   | 1       | 20, 8, 1         |
+|    CONNECTION_TABLE_src_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_src_id_start  | auto   | 1       | 12, 8, 1         |
+|  + apply_rstdp_reward               |            |           | 0    | 0    |        |                                |        |         |                  |
+|    CONNECTION_TABLE_src_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_src_id_start  | auto   | 1       | 12, 8, 1         |
+|    CONNECTION_TABLE_weight_offset_U | rom_1p     |           |      |      |        | CONNECTION_TABLE_weight_offset | auto   | 1       | 20, 8, 1         |
+|    CONNECTION_TABLE_dst_size_U      | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_size      | auto   | 1       | 11, 8, 1         |
+|    CONNECTION_TABLE_dst_id_start_U  | rom_1p     |           |      |      |        | CONNECTION_TABLE_dst_id_start  | auto   | 1       | 13, 8, 1         |
++-------------------------------------+------------+-----------+------+------+--------+--------------------------------+--------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+---------------------------------------------------------+---------------------------------------------------------------------------------+
+| Type            | Options                                                 | Location                                                                        |
++-----------------+---------------------------------------------------------+---------------------------------------------------------------------------------+
+| inline          |                                                         | ../hardware/hls/src/../include/snn_top_hls.h:368 in find_neuron_group           |
+| unroll          |                                                         | ../hardware/hls/src/../include/snn_top_hls.h:370 in find_neuron_group           |
+| inline          |                                                         | ../hardware/hls/src/../include/snn_top_hls.h:381 in find_connection             |
+| unroll          |                                                         | ../hardware/hls/src/../include/snn_top_hls.h:383 in find_connection             |
+| inline          |                                                         | ../hardware/hls/src/../include/snn_top_hls.h:395 in weight_index                |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:43 in encoder_write_axis_spike              |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:66 in encoder_delta_sigma                   |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:90 in run_encoder_once                      |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:94 in run_encoder_once                      |
+| unroll          | factor=2                                                | ../hardware/hls/src/snn_top_hls.cpp:95 in run_encoder_once                      |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:131 in clip_weight                          |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:162 in enqueue_learn_weight_update          |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:205 in decay_all_traces                     |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:211 in decay_all_traces                     |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:212 in decay_all_traces                     |
+| bind_op         | variable=mul_decay_pre op=mul impl=dsp latency=2        | ../hardware/hls/src/snn_top_hls.cpp:215 in decay_all_traces, mul_decay_pre      |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:219 in decay_all_traces                     |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:220 in decay_all_traces                     |
+| bind_op         | variable=mul_decay_post op=mul impl=dsp latency=2       | ../hardware/hls/src/snn_top_hls.cpp:223 in decay_all_traces, mul_decay_post     |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:243 in process_pre_spike_aer                |
+| loop_flatten    | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:256 in process_pre_spike_aer                |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:267 in process_pre_spike_aer                |
+| loop_tripcount  | min=10 max=4096                                         | ../hardware/hls/src/snn_top_hls.cpp:268 in process_pre_spike_aer                |
+| bind_op         | variable=mul_dt op=mul impl=dsp latency=2               | ../hardware/hls/src/snn_top_hls.cpp:287 in process_pre_spike_aer, mul_dt        |
+| bind_op         | variable=mul_a op=mul impl=dsp latency=3                | ../hardware/hls/src/snn_top_hls.cpp:291 in process_pre_spike_aer, mul_a         |
+| bind_op         | variable=mul_lr op=mul impl=dsp latency=3               | ../hardware/hls/src/snn_top_hls.cpp:296 in process_pre_spike_aer, mul_lr        |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:330 in process_post_spike_aer               |
+| loop_flatten    | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:343 in process_post_spike_aer               |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:354 in process_post_spike_aer               |
+| loop_tripcount  | min=10 max=4096                                         | ../hardware/hls/src/snn_top_hls.cpp:355 in process_post_spike_aer               |
+| bind_op         | variable=mul_dt op=mul impl=dsp latency=2               | ../hardware/hls/src/snn_top_hls.cpp:374 in process_post_spike_aer, mul_dt       |
+| bind_op         | variable=mul_a op=mul impl=dsp latency=3                | ../hardware/hls/src/snn_top_hls.cpp:378 in process_post_spike_aer, mul_a        |
+| bind_op         | variable=mul_lr op=mul impl=dsp latency=3               | ../hardware/hls/src/snn_top_hls.cpp:383 in process_post_spike_aer, mul_lr       |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:418 in apply_rstdp_reward                   |
+| loop_flatten    | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:438 in apply_rstdp_reward                   |
+| loop_flatten    | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:442 in apply_rstdp_reward                   |
+| loop_tripcount  | min=10 max=4096                                         | ../hardware/hls/src/snn_top_hls.cpp:443 in apply_rstdp_reward                   |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:453 in apply_rstdp_reward                   |
+| loop_tripcount  | min=10 max=4096                                         | ../hardware/hls/src/snn_top_hls.cpp:454 in apply_rstdp_reward                   |
+| bind_op         | variable=mul_elig op=mul impl=dsp latency=2             | ../hardware/hls/src/snn_top_hls.cpp:461 in apply_rstdp_reward, mul_elig         |
+| bind_op         | variable=mul_rs op=mul impl=dsp latency=2               | ../hardware/hls/src/snn_top_hls.cpp:475 in apply_rstdp_reward, mul_rs           |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:504 in decay_eligibility_traces             |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:508 in decay_eligibility_traces             |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:509 in decay_eligibility_traces             |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:518 in decay_eligibility_traces             |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:519 in decay_eligibility_traces             |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:531 in update_eligibility_on_pre_spike      |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:538 in update_eligibility_on_post_spike     |
+| interface       | s_axilite port=ctrl_reg bundle=ctrl                     | ../hardware/hls/src/snn_top_hls.cpp:616 in snn_top_hls, ctrl_reg                |
+| interface       | s_axilite port=config_reg bundle=ctrl                   | ../hardware/hls/src/snn_top_hls.cpp:617 in snn_top_hls, config_reg              |
+| interface       | s_axilite port=mode_reg bundle=ctrl                     | ../hardware/hls/src/snn_top_hls.cpp:618 in snn_top_hls, mode_reg                |
+| interface       | s_axilite port=time_steps_reg bundle=ctrl               | ../hardware/hls/src/snn_top_hls.cpp:619 in snn_top_hls, time_steps_reg          |
+| interface       | s_axilite port=learning_params bundle=ctrl              | ../hardware/hls/src/snn_top_hls.cpp:620 in snn_top_hls, learning_params         |
+| interface       | s_axilite port=encoder_config bundle=ctrl               | ../hardware/hls/src/snn_top_hls.cpp:621 in snn_top_hls, encoder_config          |
+| interface       | s_axilite port=status_reg bundle=ctrl                   | ../hardware/hls/src/snn_top_hls.cpp:622 in snn_top_hls, status_reg              |
+| interface       | s_axilite port=spike_count_reg bundle=ctrl              | ../hardware/hls/src/snn_top_hls.cpp:623 in snn_top_hls, spike_count_reg         |
+| interface       | s_axilite port=weight_sum_reg bundle=ctrl               | ../hardware/hls/src/snn_top_hls.cpp:624 in snn_top_hls, weight_sum_reg          |
+| interface       | s_axilite port=version_reg bundle=ctrl                  | ../hardware/hls/src/snn_top_hls.cpp:625 in snn_top_hls, version_reg             |
+| interface       | s_axilite port=reward_signal bundle=ctrl                | ../hardware/hls/src/snn_top_hls.cpp:626 in snn_top_hls, reward_signal           |
+| interface       | s_axilite port=return bundle=ctrl                       | ../hardware/hls/src/snn_top_hls.cpp:627 in snn_top_hls, return                  |
+| interface       | axis port=s_axis_spikes                                 | ../hardware/hls/src/snn_top_hls.cpp:630 in snn_top_hls, s_axis_spikes           |
+| interface       | axis port=s_axis_data                                   | ../hardware/hls/src/snn_top_hls.cpp:631 in snn_top_hls, s_axis_data             |
+| interface       | axis port=s_axis_weights                                | ../hardware/hls/src/snn_top_hls.cpp:632 in snn_top_hls, s_axis_weights          |
+| interface       | axis port=m_axis_spikes                                 | ../hardware/hls/src/snn_top_hls.cpp:633 in snn_top_hls, m_axis_spikes           |
+| interface       | axis port=m_axis_weights                                | ../hardware/hls/src/snn_top_hls.cpp:634 in snn_top_hls, m_axis_weights          |
+| interface       | ap_none port=spike_in_valid                             | ../hardware/hls/src/snn_top_hls.cpp:637 in snn_top_hls, spike_in_valid          |
+| interface       | ap_none port=spike_in_neuron_id                         | ../hardware/hls/src/snn_top_hls.cpp:638 in snn_top_hls, spike_in_neuron_id      |
+| interface       | ap_none port=spike_in_weight                            | ../hardware/hls/src/snn_top_hls.cpp:639 in snn_top_hls, spike_in_weight         |
+| interface       | ap_none port=spike_in_ready                             | ../hardware/hls/src/snn_top_hls.cpp:640 in snn_top_hls, spike_in_ready          |
+| interface       | ap_none port=spike_out_valid                            | ../hardware/hls/src/snn_top_hls.cpp:641 in snn_top_hls, spike_out_valid         |
+| interface       | ap_none port=spike_out_neuron_id                        | ../hardware/hls/src/snn_top_hls.cpp:642 in snn_top_hls, spike_out_neuron_id     |
+| interface       | ap_none port=spike_out_weight                           | ../hardware/hls/src/snn_top_hls.cpp:643 in snn_top_hls, spike_out_weight        |
+| interface       | ap_none port=spike_out_ready                            | ../hardware/hls/src/snn_top_hls.cpp:644 in snn_top_hls, spike_out_ready         |
+| interface       | ap_none port=learn_weight_valid                         | ../hardware/hls/src/snn_top_hls.cpp:645 in snn_top_hls, learn_weight_valid      |
+| interface       | ap_none port=learn_weight_group                         | ../hardware/hls/src/snn_top_hls.cpp:646 in snn_top_hls, learn_weight_group      |
+| interface       | ap_none port=learn_weight_src                           | ../hardware/hls/src/snn_top_hls.cpp:647 in snn_top_hls, learn_weight_src        |
+| interface       | ap_none port=learn_weight_dst                           | ../hardware/hls/src/snn_top_hls.cpp:648 in snn_top_hls, learn_weight_dst        |
+| interface       | ap_none port=learn_weight_data                          | ../hardware/hls/src/snn_top_hls.cpp:649 in snn_top_hls, learn_weight_data       |
+| interface       | ap_none port=learn_weight_exc                           | ../hardware/hls/src/snn_top_hls.cpp:650 in snn_top_hls, learn_weight_exc        |
+| interface       | ap_none port=learn_weight_is_inter                      | ../hardware/hls/src/snn_top_hls.cpp:651 in snn_top_hls, learn_weight_is_inter   |
+| interface       | ap_none port=learn_weight_dst_group                     | ../hardware/hls/src/snn_top_hls.cpp:652 in snn_top_hls, learn_weight_dst_group  |
+| interface       | ap_none port=learn_weight_fanout_idx                    | ../hardware/hls/src/snn_top_hls.cpp:653 in snn_top_hls, learn_weight_fanout_idx |
+| interface       | ap_none port=learn_weight_ready                         | ../hardware/hls/src/snn_top_hls.cpp:654 in snn_top_hls, learn_weight_ready      |
+| interface       | ap_none port=snn_enable                                 | ../hardware/hls/src/snn_top_hls.cpp:655 in snn_top_hls, snn_enable              |
+| interface       | ap_none port=snn_reset                                  | ../hardware/hls/src/snn_top_hls.cpp:656 in snn_top_hls, snn_reset               |
+| interface       | ap_none port=threshold_out                              | ../hardware/hls/src/snn_top_hls.cpp:657 in snn_top_hls, threshold_out           |
+| interface       | ap_none port=leak_rate_out                              | ../hardware/hls/src/snn_top_hls.cpp:658 in snn_top_hls, leak_rate_out           |
+| interface       | ap_none port=snn_ready                                  | ../hardware/hls/src/snn_top_hls.cpp:659 in snn_top_hls, snn_ready               |
+| interface       | ap_none port=snn_busy                                   | ../hardware/hls/src/snn_top_hls.cpp:660 in snn_top_hls, snn_busy                |
+| bind_storage    | variable=weight_memory type=RAM_T2P impl=BRAM latency=3 | ../hardware/hls/src/snn_top_hls.cpp:672 in snn_top_hls, weight_memory           |
+| bind_storage    | variable=pre_eligibility type=RAM_2P impl=LUTRAM        | ../hardware/hls/src/snn_top_hls.cpp:677 in snn_top_hls, pre_eligibility         |
+| bind_storage    | variable=post_eligibility type=RAM_2P impl=LUTRAM       | ../hardware/hls/src/snn_top_hls.cpp:678 in snn_top_hls, post_eligibility        |
+| bind_storage    | variable=pre_traces type=RAM_2P impl=LUTRAM             | ../hardware/hls/src/snn_top_hls.cpp:687 in snn_top_hls, pre_traces              |
+| bind_storage    | variable=post_traces type=RAM_2P impl=LUTRAM            | ../hardware/hls/src/snn_top_hls.cpp:688 in snn_top_hls, post_traces             |
+| bind_storage    | variable=encoder_phase_acc type=RAM_2P impl=LUTRAM      | ../hardware/hls/src/snn_top_hls.cpp:696 in snn_top_hls, encoder_phase_acc       |
+| array_partition | variable=encoder_phase_acc cyclic factor=2              | ../hardware/hls/src/snn_top_hls.cpp:697 in snn_top_hls, encoder_phase_acc       |
+| array_partition | variable=encoder_frame.pixels cyclic factor=2           | ../hardware/hls/src/snn_top_hls.cpp:698 in snn_top_hls, encoder_frame.pixels    |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:785 in snn_top_hls                          |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:786 in snn_top_hls                          |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:793 in snn_top_hls                          |
+| loop_tripcount  | min=4890 max=4890                                       | ../hardware/hls/src/snn_top_hls.cpp:794 in snn_top_hls                          |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:800 in snn_top_hls                          |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:807 in snn_top_hls                          |
+| loop_tripcount  | min=843776 max=843776                                   | ../hardware/hls/src/snn_top_hls.cpp:808 in snn_top_hls                          |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:861 in snn_top_hls                          |
+| stream          | variable=encoder_spikes depth=32                        | ../hardware/hls/src/snn_top_hls.cpp:881 in snn_top_hls, encoder_spikes          |
+| loop_flatten    | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:887 in snn_top_hls                          |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:1138 in snn_top_hls                         |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:1156 in write_weight                        |
+| inline          |                                                         | ../hardware/hls/src/snn_top_hls.cpp:1167 in read_weight                         |
+| inline          | off                                                     | ../hardware/hls/src/snn_top_hls.cpp:1183 in load_weights_from_stream            |
+| pipeline        | II=1                                                    | ../hardware/hls/src/snn_top_hls.cpp:1186 in load_weights_from_stream            |
++-----------------+---------------------------------------------------------+---------------------------------------------------------------------------------+
+
+

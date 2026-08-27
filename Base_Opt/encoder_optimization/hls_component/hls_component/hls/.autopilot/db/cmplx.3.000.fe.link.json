@@ -1,0 +1,308 @@
+{
+  "0": {
+    "basicblocks": 182,
+    "calls": "20 6 4 16 14 15 3 8 1 9",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 547,
+    "instructions": 1811,
+    "loads": {
+      "G": 36,
+      "L": 114
+    },
+    "name": "snn_top_hls",
+    "stores": {
+      "G": 68,
+      "L": 54,
+      "T": 42
+    },
+    "total_instructions": 18421
+  },
+  "1": {
+    "basicblocks": 54,
+    "calls": "6 19",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 411,
+    "instructions": 365,
+    "loads": {
+      "G": 9,
+      "L": 13
+    },
+    "name": "apply_rstdp_reward",
+    "stores": {
+      "G": 1,
+      "L": 14
+    },
+    "total_instructions": 2904
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 179,
+    "instructions": 2,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 19
+  },
+  "11": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 178,
+    "instructions": 2,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 19
+  },
+  "12": {
+    "basicblocks": 5,
+    "calls": "7",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 58,
+    "instructions": 48,
+    "loads": {
+      "L": 2
+    },
+    "name": "encoder_delta_sigma",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 544
+  },
+  "13": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 380,
+    "instructions": 28,
+    "loads": {
+      "G": 2
+    },
+    "name": "find_connection",
+    "total_instructions": 28
+  },
+  "14": {
+    "basicblocks": 24,
+    "calls": "6 19",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 236,
+    "instructions": 334,
+    "loads": {
+      "G": 10,
+      "L": 5
+    },
+    "name": "process_pre_spike_aer",
+    "stores": {
+      "G": 2,
+      "L": 5
+    },
+    "total_instructions": 3025
+  },
+  "15": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 530,
+    "instructions": 40,
+    "loads": {
+      "L": 1
+    },
+    "name": "update_eligibility_on_pre_spike",
+    "stores": {
+      "G": 1
+    },
+    "total_instructions": 306
+  },
+  "16": {
+    "basicblocks": 14,
+    "calls": "12",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 83,
+    "instructions": 33,
+    "loads": {
+      "G": 2,
+      "L": 1
+    },
+    "name": "run_encoder_once",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 625
+  },
+  "17": {
+    "basicblocks": 1,
+    "calls": "11 10 5 18",
+    "file": "snn_top_hls.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 5,
+    "name": "",
+    "total_instructions": 49
+  },
+  "18": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 214,
+    "instructions": 3,
+    "loads": {
+      "G": 1
+    },
+    "name": "__cxx_global_var_init.3",
+    "stores": {
+      "G": 1
+    },
+    "total_instructions": 3
+  },
+  "19": {
+    "basicblocks": 22,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 155,
+    "instructions": 197,
+    "loads": {
+      "L": 9
+    },
+    "name": "enqueue_learn_weight_update",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 987
+  },
+  "2": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 367,
+    "instructions": 33,
+    "loads": {
+      "G": 2
+    },
+    "name": "find_neuron_group",
+    "total_instructions": 43
+  },
+  "20": {
+    "basicblocks": 8,
+    "calls": "2 2 13",
+    "file": "snn_top_hls.h",
+    "fileloc": 394,
+    "instructions": 43,
+    "loads": {
+      "G": 4,
+      "L": 2
+    },
+    "name": "weight_index",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 167
+  },
+  "3": {
+    "basicblocks": 27,
+    "calls": "6 19",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 323,
+    "instructions": 333,
+    "loads": {
+      "G": 12,
+      "L": 5
+    },
+    "name": "process_post_spike_aer",
+    "stores": {
+      "G": 2,
+      "L": 5
+    },
+    "total_instructions": 2884
+  },
+  "4": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 204,
+    "instructions": 157,
+    "loads": {
+      "G": 2,
+      "L": 2
+    },
+    "name": "decay_all_traces",
+    "stores": {
+      "G": 2,
+      "L": 2
+    },
+    "total_instructions": 860
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "snn_top_hls.h",
+    "fileloc": 213,
+    "instructions": 3,
+    "loads": {
+      "G": 1
+    },
+    "name": "__cxx_global_var_init.2",
+    "stores": {
+      "G": 1
+    },
+    "total_instructions": 3
+  },
+  "6": {
+    "basicblocks": 6,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 130,
+    "instructions": 15,
+    "loads": {
+      "G": 2
+    },
+    "name": "clip_weight",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 74
+  },
+  "7": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 36,
+    "instructions": 83,
+    "loads": {
+      "L": 4
+    },
+    "name": "encoder_write_axis_spike",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 409
+  },
+  "8": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 537,
+    "instructions": 40,
+    "loads": {
+      "L": 1
+    },
+    "name": "update_eligibility_on_post_spike",
+    "stores": {
+      "G": 1
+    },
+    "total_instructions": 306
+  },
+  "9": {
+    "basicblocks": 13,
+    "calls": "",
+    "file": "snn_top_hls.cpp",
+    "fileloc": 503,
+    "instructions": 87,
+    "loads": {
+      "G": 2,
+      "L": 2
+    },
+    "name": "decay_eligibility_traces",
+    "stores": {
+      "G": 2,
+      "L": 2
+    },
+    "total_instructions": 415
+  }
+}

@@ -1,0 +1,13 @@
+# Vivado generated artifacts
+kv_master.cache/
+kv_master.gen/
+kv_master.hw/
+kv_master.ip_user_files/
+kv_master.runs/
+kv_master.sim/
+
+# Office temp/lock files
+~$*
+
+# Local build previews
+.codex_ppt_build/

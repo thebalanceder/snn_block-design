@@ -1,0 +1,78 @@
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2259:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2259:5: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2273:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2273:5: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2287:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:2287:5: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:3921:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:3921:7: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10210:2: warning: Added loop label VITIS_LOOP_369_1:   [xilinx-label-all-loops]
+ for (int g = 0; g < NUM_NEURON_GROUPS; g++) {
+ ^~~
+ VITIS_LOOP_369_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10210:2: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10223:2: warning: Added loop label VITIS_LOOP_382_1:   [xilinx-label-all-loops]
+ for (int c = 0; c < NUM_CONNECTIONS; c++) {
+ ^~~
+ VITIS_LOOP_382_1: 
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10223:2: note: FIX-IT applied suggested code changes
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10424:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_decay_pre op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10432:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_decay_post op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10488:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_dt op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10492:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_a op=mul impl=dsp latency=3
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10497:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_lr op=mul impl=dsp latency=3
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10567:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_dt op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10571:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_a op=mul impl=dsp latency=3
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10576:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_lr op=mul impl=dsp latency=3
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10654:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_elig op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10668:9: error: Invalid Directive: for current device, mul + dsp is invalid combination for bind_op [clang-diagnostic-error]
+#pragma HLS BIND_OP variable=mul_rs op=mul impl=dsp latency=2
+        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10859:54: error: Invalid Directive: for current device, RAM_T2P + BRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=weight_memory type=RAM_T2P impl=BRAM latency=3
+                                                     ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10864:56: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=pre_eligibility type=RAM_2P impl=LUTRAM
+                                                       ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10865:57: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=post_eligibility type=RAM_2P impl=LUTRAM
+                                                        ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10874:51: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=pre_traces type=RAM_2P impl=LUTRAM
+                                                  ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10875:52: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=post_traces type=RAM_2P impl=LUTRAM
+                                                   ^
+C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp:10883:58: error: Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
+#pragma HLS BIND_STORAGE variable=encoder_phase_acc type=RAM_2P impl=LUTRAM
+                                                         ^

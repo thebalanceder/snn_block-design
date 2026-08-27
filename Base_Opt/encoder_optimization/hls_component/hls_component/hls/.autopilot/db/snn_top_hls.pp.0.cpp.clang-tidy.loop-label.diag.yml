@@ -1,0 +1,138 @@
+---
+MainSourceFile:  'C:/Users/USER-PC/Downloads/Base_Opt/Base_Opt/encoder_optimization/hls_component/hls_component/hls/.autopilot/db/snn_top_hls.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          280036
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          280502
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          280969
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          564327
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_369_1:  '
+    FileOffset:      369
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\include\snn_top_hls.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          1067697
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_369_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_382_1:  '
+    FileOffset:      382
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\include\snn_top_hls.h'
+    Replacements:    
+      - FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hls_component\hls_component\hls\.autopilot\db\snn_top_hls.pp.0.cpp'
+        Offset:          1067974
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_382_1: '
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      215
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      223
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      287
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      291
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      296
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      374
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      378
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      383
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      461
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, mul + dsp is invalid combination for bind_op'
+    FileOffset:      475
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_T2P + BRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      672
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      677
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      678
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      687
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      688
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+  - DiagnosticName:  clang-diagnostic-error
+    Message:         'Invalid Directive: for current device, RAM_2P + LUTRAM is invalid combination for BIND_STORAGE''s option ''type + impl'''
+    FileOffset:      696
+    FilePath:        'C:\Users\USER-PC\Downloads\Base_Opt\Base_Opt\encoder_optimization\hardware\hls\src\snn_top_hls.cpp'
+    Replacements:    
+...
